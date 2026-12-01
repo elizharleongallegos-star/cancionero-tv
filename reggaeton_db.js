@@ -1,4 +1,3 @@
-// Base de datos Reggaetón & Alternativos SSoT
 window.STANDALONE_REGGAETON = [
   {
     "id": "calle_13_darle_la_vuelta_al_mundo",
@@ -42974,7 +42973,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y deja que esta pista haga te suba el traje",
+          "text": "Y deja que esta pista haga que te suba el traje",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -43076,7 +43075,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Si mala maña, la cosa se nos daña",
+          "text": "Sin mala maña, la cosa se nos daña",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -45839,7 +45838,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Algo natural, no tiene compe",
+          "text": "Cuerpo natural, no tiene compe",
           "lineType": "lyrics",
           "red": false,
           "bold": false

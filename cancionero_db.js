@@ -1,4 +1,4 @@
-// Base de datos principal SSoT v4.3.2 — Cancionero Principal (Tandas 1-2)
+// Base de Datos Cancionero Principal (Actualizado SSoT Tanda 3)
 window.STANDALONE_SONGS = [
   {
     "id": "desakato_la_cura",
@@ -156257,7 +156257,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Es que no hay derecho a ver cómo esa gente",
+          "text": "Y que no, es que no hay derecho a ver cómo esa gente",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -156275,13 +156275,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Que no, que no,",
+          "text": "Y que no, es que no hay derecho a ver",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "como esa gente se ha aprovechado de la vida que me han dado",
+          "text": "cómo esa gente se ha aprovechado de la vida que me han dado",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -222751,8 +222751,8 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "riff A",
-          "lineType": "header",
-          "red": false,
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -222763,8 +222763,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "riff B",
-          "lineType": "header",
-          "red": false,
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -222775,8 +222775,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "riff C",
-          "lineType": "header",
-          "red": false,
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -222787,8 +222787,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "riff D",
-          "lineType": "header",
-          "red": false,
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -223132,9 +223132,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Lo que quiero es tenerte",
           "lineType": "lyrics",
@@ -223160,13 +223158,73 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "E5",
-          "lineType": "chords",
-          "red": true,
+          "text": "[Coro (Bis)]",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
-          "text": "riff B",
+          "text": "No creo en el más allá,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no sé donde buscarte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y aquí no estás.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No creo en la eternidad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "necesito encontrarte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y estar en paz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Necesito terminar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "lo que un día empezamos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "a planear.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo que quiero es tenerte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y no recordar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -223178,10 +223236,30 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "riff C",
-          "lineType": "lyrics",
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "riff B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
+        }
+      ],
+      [
+        {
+          "text": "riff C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Espera donde estés",
@@ -223299,9 +223377,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "INTERMEDIO:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "",
@@ -223311,15 +223389,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "riff B",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "riff C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "G   ( E  G  A  B  D  E )x4",
@@ -223437,9 +223515,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "A   BC B   A    B    riff A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Un beso, adiós, cuídate.",
@@ -223590,6 +223668,84 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "y no recordar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro (Bis)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "No creo en el más allá,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no sé donde buscarte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y aquí no estás.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No creo en la eternidad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "necesito encontrarte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y estar en paz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Necesito terminar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "lo que un día empezamos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "a planear.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo que quiero es tenerte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "y no recordar",

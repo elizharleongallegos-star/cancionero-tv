@@ -6429,12 +6429,6 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Intro: Los toques de acorde según cuantas veces los escriba",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -6450,12 +6444,6 @@ window.STANDALONE_FALTANTES = [
           "text": "E      Am",
           "lineType": "chords",
           "red": true,
-          "bold": true
-        },
-        {
-          "text": "Las notas que acompañan a la primera guitarra son:",
-          "lineType": "header",
-          "red": false,
           "bold": true
         },
         {
@@ -6537,12 +6525,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "(punteo en Am C E)x2",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
           "text": "Te besaré, te abrazaré.",
           "lineType": "lyrics",
           "red": false,
@@ -6603,61 +6585,61 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Bla-Bla...",
-          "lineType": "lyrics",
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ya llegan elecciones...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "No nos deis la vara...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Solo de guitarra",
+          "text": "[Coro Final]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Con distorsión, delay y wah en tu pedal.",
+          "text": "Ya llegan elecciones me tienes que votar,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Este es el solo del bla, bla, bla.",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "Con ese toque de medio oriente:",
+          "text": "ya está aquí el salvador.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No nos deis la vara...",
+          "text": "Izquierdas o derechas todos quieren pastel,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "El final el bajo y la guitarra marcan:",
-          "lineType": "header",
+          "text": "cumplid con vuestro deber.",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "~JOSE*SOTO*ARIKA*CHILE~",
+          "text": "No nos deis la vara con el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "anda ponte el mono y vete al tajo a ver qué sientes.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No nos deis la vara con el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "anda ponte el mono y vete al tajo a ver qué sientes.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -8170,7 +8152,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       19
     ],
-    "totalPages": 2,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=Yq3wsi12wBM",
     "youtubeTitle": "TRONIC - Imitables",
@@ -9068,7 +9050,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       21
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=0Wk2P3TAOqM",
     "youtubeTitle": "Rutina en las venas (feat. Albertucho) (parte 1)",
@@ -9109,7 +9091,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Em - C - G - D (x2)",
+          "text": "Am - F - C - G (x2)",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -9127,145 +9109,103 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Em      C",
+          "text": "Am            F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Sin caricias nace el día",
+          "text": "A veces mis pensamientos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "G            D",
+          "text": "C                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Amenaza día cualquiera",
+          "text": "cual mendigos encostrados",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Em      C",
+          "text": "Am              F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Con la resaca de siempre",
+          "text": "se postran al suelo y reciben caricias",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "G            D",
+          "text": "C                G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y sin ninguna primavera",
+          "text": "de quien no quiere servir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Em      C",
+          "text": "Am                 F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "El aire lleva prisionero",
+          "text": "Quiero tener el poder",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "G            D",
+          "text": "C                      G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Aroma de desencanto",
+          "text": "de hacer llorar el corazón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Em      C",
+          "text": "Am                  F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Con los palos de mi espalda",
+          "text": "de la gente que no sabe que quien no arriesga no gana ni pierde,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "G            D",
+          "text": "C                                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Junto a la mierda que canto",
+          "text": "que solo a los cobardes los persiguen",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Em      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Pero ahora al verte princesa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G            D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Tu saliva no me quema",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Em              C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Y no me veo en el fondo del vaso",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G            D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Esos ojos que me condenan",
+          "text": "las agujas del reloj.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9283,49 +9223,85 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Em      C         G",
+          "text": "Am                F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y todo sabe a despedida",
+          "text": "A veces abro la puerta y veo pasar gente,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      D      Em",
+          "text": "C                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y en mis labios sabe a alcohol",
+          "text": "solo cierro de un portazo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "         C           G",
+          "text": "Am                     F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En callejones sin salida",
+          "text": "mientras observo y leo en los labios",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       D      Em",
+          "text": "C                      G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Ha caído muerto el amor",
+          "text": "que aún da miedo el rechazo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am             F          C              G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Me siento esclavo y me mata el tiempo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de quien no lleva amor en los brazos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am             F          C              G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Me siento esclavo y me mata el tiempo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de quien no lleva amor en los brazos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9341,207 +9317,107 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "red": false,
           "bold": true
-        },
+        }
+      ],
+      [
         {
-          "text": "Em       C           G",
+          "text": "Am               F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Voy de paso por la suerte",
+          "text": "Alguien que merece la pena",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "        D      Em",
+          "text": "C                      G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Nunca me ha asustado la muerte",
+          "text": "con un susurro cruza mi oído",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       C         G",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Solo quedan los escombros",
+          "text": "y ya no me siento herido.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      D      Em",
+          "text": "Am                 F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "De soñar con poder verte",
+          "text": "Me venden el tiempo en cajas de papel",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "        C      G",
+          "text": "C                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Que no tenga soga al cuello",
+          "text": "que más tarde tal vez me quiten el frío.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      D      Em",
+          "text": "Am               F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Sigo sin poder ladrar",
+          "text": "Mientras observo que mi alma siempre pide estar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "         C      G",
+          "text": "C                  G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Que siento que perdí mis sueños",
+          "text": "como esclava de la noche, mientras quede alguien en pie",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       D      Em  C  G  D",
+          "text": "Am               F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En la puerta de algún bar",
+          "text": "ahogando llagas con alcohol",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 3]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "      Em      C",
+          "text": "C                     G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "De los amigos de lo ajeno",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "          G      D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Se han llevado las emociones",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      Em      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "De las noches que recorto",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "          G      D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Pa' meterlas en canciones",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      Em      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Fuera el mundo convulsiona",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "          G      D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Mientras malgasto saliva",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      Em      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Y el tiempo que me destruye",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "          G      D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Es el que cura mis heridas",
+          "text": "hasta ver amanecer y a ver si sale un día mejor.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9559,49 +9435,121 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Em      C         G",
+          "text": "Am                F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y todo sabe a despedida",
+          "text": "A veces abro la puerta y veo pasar gente,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      D      Em",
+          "text": "C                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y en mis labios sabe a alcohol",
+          "text": "solo cierro de un portazo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "         C           G",
+          "text": "Am                     F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En callejones sin salida",
+          "text": "mientras observo y leo en los labios",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       D      Em",
+          "text": "C                      G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Ha caído muerto el amor",
+          "text": "y aunque da miedo el rechazo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am             F          C              G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me siento esclavo y me mata el tiempo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de quien no lleva amor en los brazos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am             F          C              G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me siento esclavo y me mata el tiempo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de quien no lleva amor en los brazos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Am        F         C         G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Perdí la voz cantando, juré que no,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am        F         C         G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "gritando nada será igual que antes, ¡nada volverá!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9623,7 +9571,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       22
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=SHyEvEWNIBU",
     "youtubeTitle": "Ferran Exceso - Corazón (Carlos Chaouen) #tocatealgoFerran",
@@ -9658,22 +9606,10 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Una más entre las grandes de Carlos....",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "(corrección de las \"NO CORRECTAS\" anteriores)",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -9683,9 +9619,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Emsus9",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "A veces dudas de mis buenas intenciones",
@@ -9767,9 +9703,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Emsus9",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Tengo la piel como navaja de reyerta",
@@ -9881,9 +9817,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Add9   B5",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Y viene la primavera",
@@ -9911,18 +9847,18 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Emsus9                  G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        }
+      ],
+      [
         {
           "text": "Que no se me acomode el amor pa cuando estalle",
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "  Cadd9      D",
           "lineType": "chords",
@@ -10044,7 +9980,73 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "ACORDES:",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Puente 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y yo que enciendo una hoguera, quemo mis ojeras,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me planto en una maceta a ver si me riega",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "tu llanto de arena y viene la primavera.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que no se me acomode el amor pa cuando estalle",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que me tiendas al sol en plena calle",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que el tiempo es la fragua que aprieta mis alambres",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que te calles, que te calles, que te calles.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10056,31 +10058,43 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Cadd9:x32033",
-          "lineType": "chords",
-          "red": true,
+          "text": "[Coro Final]",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
-          "text": "Asus9:x02233",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Emsus9:022033",
+          "text": "Y yo que enciendo una hoguera, quemo mis ojeras, me planto en una maceta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "a ver si me riega tu llanto de arena y viene la primavera.",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oaoa!! que no me olvido de ti wapetona!!!",
+          "text": "¿Y tú qué dices, corazón? Que no se me acomode el amor pa cuando estalle",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que me tiendas al sol en plena calle",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que el tiempo es la fragua que aprieta mis alambres",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y tú qué dices, corazón? Que te calles, que te calles, que te calles.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10102,7 +10116,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       23
     ],
-    "totalPages": 2,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=PWdc9E54vFU",
     "youtubeTitle": "Baja por diversión (feat. El Drogas)",
@@ -15658,7 +15672,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       36
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=5BiwcWDlW7k",
     "youtubeTitle": "La Rosa De Los Vientos",
@@ -15901,9 +15915,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "se confunde y es humano",
           "lineType": "lyrics",
@@ -16029,7 +16041,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "FA  SOL          DO  SOL",
           "lineType": "chords",
@@ -16143,11 +16157,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "(ESRIBILLO)",
+          "text": "(ESTRIBILLO)",
           "lineType": "header",
           "bold": true,
           "red": false
@@ -16291,64 +16303,82 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Pues aquí la tenéis, unas cosillas más:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "* Si tocáis estos acordes haciendo una arpeo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "queda mucho más bonita.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "* En la canción que pasé de mago: la costa del silencio.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en la última parte escribí unos acordes de 'Re', pues no es",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "un Re mayor sino un Re menor como el resto de la canción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "*Ah, por cierto, disculpas ya que en la canción La costa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "del silencio me puse como si fuera yo el compositor.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "*Y ya por ultimo le dedico esta canción a Cristina C.",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[ESTRIBILLO FINAL]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y que mi luz te acompañe",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(wapa :-*)",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "pues la vida es un jardín",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "donde lo bueno y lo malo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "se confunde y es humano",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no siempre saber elegir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y si te sientes perdido",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "con tus ojos no has de ver,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hazlo con los de tu alma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y encontrarás la calma,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "tu rosa de los vientos seré.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ],
@@ -16756,7 +16786,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       38
     ],
-    "totalPages": 2,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=B_kiStgeUig",
     "youtubeTitle": "Van A Rodar Cabezas",
@@ -29609,7 +29639,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       55
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=eFKhmj2jzlk",
     "youtubeTitle": "Dies irae",
@@ -29644,48 +29674,6 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Nota: Los acordes o quintas indicados entre parentesis son",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "acordes de paso, por lo que se pueden omitir o tocar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "pero se tocan pasando muy rapido al siguiente acorde.",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "* C9: x35533 o bien x32030",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "* D9: x57755 o bien xx0230",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "el resto de acordes están correctamente en los diagramas que",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "puedes consultar clicando en el icono en la esquina superior derecha.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -29693,13 +29681,13 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Armonía piano: Em C Em C Em",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Entra flauta: Em C D G D C Am B7 Em",
-          "lineType": "chords",
+          "lineType": "header",
           "red": true,
           "bold": true
         },
@@ -29789,9 +29777,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "(Entran orquestaciones): [Em (D) C B7] x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -29837,18 +29825,16 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Punteo y acordes a la vez con otra guitarra: (x3 veces)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "   G          D     Am       Em   C        G           D",
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "Em      C          B7  (B5 A5 G5 F#5 E5)",
           "lineType": "chords",
@@ -29946,61 +29932,49 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E|         G        D    Am           Em",
+          "text": "G        D    Am           Em",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "S| No te olvides de mí ahora voy hacia un lugar",
+          "text": "No te olvides de mí ahora voy hacia un lugar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "T|     C                 G     D",
+          "text": "C                 G     D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "R| En donde no existe el miedo donde no vive el adiós",
+          "text": "En donde no existe el miedo donde no vive el adiós",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "B|         G        D    Am           Em",
+          "text": "G        D    Am           Em",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "I| Me marcharé montado en la brisa del mar",
+          "text": "Me marcharé montado en la brisa del mar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "L|     C                 G     D",
+          "text": "C                 G     D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "L| Yo viviré en tu memoria y dormiré en tu corazón",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "O|",
+          "text": "Yo viviré en tu memoria y dormiré en tu corazón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -30016,7 +29990,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
+        }
+      ],
+      [
         {
           "text": "",
           "lineType": "empty",
@@ -30076,9 +30052,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "Ahora soy volcán, desastre natural, calentamiento global",
           "lineType": "lyrics",
@@ -30116,10 +30090,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "(ESTRIBILLO)",
+          "text": "[ESTRIBILLO]",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "No te olvides de mí ahora voy hacia un lugar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "en donde no existe el miedo donde no vive el adiós.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me marcharé montado en la brisa del mar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "yo viviré en tu memoria y dormiré en tu corazón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -30183,9 +30181,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Flauta y violín: (E5 B5 (D#5) E5 D5 E5) x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Solo teclados: (E5 F5 E5 C5 A#5)  x3",
@@ -30195,7 +30193,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Guitarra: E5 F5 E5 C5 A#5",
-          "lineType": "chords",
+          "lineType": "header",
           "red": true,
           "bold": true
         },
@@ -30207,19 +30205,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Flauta y violín ritmo ska: (E5 B5 (D#5) E5) x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Flauta y violin: E5 B5 (D#5) E5",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Flauta: E5 B5 F# B5 G5 F#5 B5",
-          "lineType": "chords",
+          "lineType": "header",
           "red": true,
           "bold": true
         },
@@ -30266,10 +30264,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "(ESTRIBILLO)",
+          "text": "[ESTRIBILLO]",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "No te olvides de mí ahora voy hacia un lugar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "en donde no existe el miedo donde no vive el adiós.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me marcharé montado en la brisa del mar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "yo viviré en tu memoria y dormiré en tu corazón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -30308,7 +30330,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       54
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=XZdAyB530wc",
     "youtubeTitle": "Atlantia",
@@ -30587,9 +30609,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "            F   C   Dm",
           "lineType": "chords",
@@ -30747,12 +30767,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Mientras se hoye el violin.-",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "F - Dm - C - Dm",
           "lineType": "chords",
           "red": true,
@@ -30767,12 +30781,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Esto se toca cuando empieza el funk (Sin Distorcion)",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -30817,9 +30825,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "Nos tenemos que agarrar",
           "lineType": "lyrics",
@@ -31065,9 +31071,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Y el que no llega a fin de mes",
           "lineType": "lyrics",
@@ -31279,12 +31283,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Esto se puede tocar con distorcion",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -31313,9 +31311,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "D]--7-----7-----7-------------7-----7-----7-----8-----------------",
           "lineType": "lyrics",
@@ -31343,12 +31339,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mientras entran el violin y la flauta",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -31521,12 +31511,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Dm5C5 Dm5",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Oh Oh oh oh oh",
           "lineType": "lyrics",
           "red": false,
@@ -31543,9 +31527,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "      F    C5    Dm5",
           "lineType": "chords",
@@ -31751,12 +31733,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Mientras se hoye el violin.-",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Dm5 - Dm5",
           "lineType": "chords",
           "red": true,
@@ -31779,14 +31755,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
-        {
-          "text": "Mientras se hoye el piano",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
         },
         {
           "text": "Dm5 - D#m5",
@@ -31821,12 +31789,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Este solo es la primera vuelta",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -31875,12 +31837,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Esta es la segunda vuelta",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -31975,12 +31931,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Y esta es la segunda voz",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -32015,9 +31965,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "E]----------------------------------------------------------------",
           "lineType": "lyrics",
@@ -32217,19 +32165,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "LA pirámide del SOL",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Se untó crema solar",
+          "text": "La pirámide del sol",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         }
       ],
       [
+        {
+          "text": "Se untó crema solar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
         {
           "text": "F          C5",
           "lineType": "chords",
@@ -32287,12 +32235,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dm5C5 Dm5",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -32469,9 +32411,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "          Em5",
           "lineType": "chords",
@@ -32641,12 +32581,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Mientras se hoye el violin y la flauta.-",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Em5 - Bm5 - G5 - D5 - D5 - Em5",
           "lineType": "chords",
           "red": true,
@@ -32681,9 +32615,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "E]---------------------------------------------------------------",
           "lineType": "lyrics",
@@ -32895,18 +32827,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "El Solo lo estoy sacando aun xD",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "pero se acompaña con",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Dm5 - Am5 - G5",
           "lineType": "chords",
           "red": true,
@@ -32917,9 +32837,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "E]---7---7-8-7---7-8-7---7-8-7---7-8-7---7-8-7---7-8-7---7-8-7---",
           "lineType": "lyrics",
@@ -33089,12 +33007,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Cuando para el solo entra solo una guitarra",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -33135,9 +33047,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "C5-Dm5 C5-Dm5  C5-D5",
           "lineType": "chords",
@@ -33371,9 +33281,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "En el corazón",
           "lineType": "lyrics",
@@ -33407,12 +33315,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Cuando entra la gaita",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -33531,30 +33433,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Lo siguiente se toca solo una cuerda,asi que para hacerlo mas facil,",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "pondre la posicion y el tono,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "no se confundancon un acorde.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "En la letra NO ES EL ACORDE, es el tono de la cuerda",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -33615,20 +33493,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "NOTA*: La cuerda se toca de arriba hacia abajo,repito,Solo la cuerda.",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Sin parar al hacer el cambio de Tono",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
           "text": "D",
           "lineType": "chords",
           "red": true,
@@ -33660,12 +33524,6 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Convocados por Satán",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "F    C     F - E &lt;------Estos ultimos dos ya son acordes",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33757,12 +33615,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dm5C5 Dm5",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -33867,9 +33719,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "     F      C5",
           "lineType": "chords",
@@ -33991,20 +33841,8 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "yo se que tiene unos pequeños errores, pero",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "al tocar la cancion sehuida no se deistinguen mucho",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mucha suerte y Gracias ñ___ñ",
-          "lineType": "lyrics",
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -34015,13 +33853,121 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Dudas, sugerencias, citas, regaños, mentadas de madre",
+          "text": "[Outro Hablado]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Durante miles de años, los seres humanos hemos podido disfrutar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y mamadas asi",
+          "text": "del mejor regalo que los dioses dieran jamás a ningún ser vivo:",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "la brisa, el viento, el hermano Sol y la hermana Luna,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "campos y praderas donde ver crecer a nuestros hijos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "amaneceres bañados con el perfume que estornudan las flores en primavera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "puestas de sol decoradas con los sueños aún por conseguir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y aunque parezca mentira, inteligencia.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero el hombre blanco despreció aquel tesoro,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y a medida que la vida le sonreía, él le contestaba dando patadas al destino.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si alguien lee esta carta, no olvide que el fin de esta civilización se debió al egoísmo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "codicia e incultura de la raza humana.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Los hombres ya no somos mamíferos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El ser humano se convirtió en depredador.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La raza humana somos simplemente un virus:",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "matamos, crecemos y nos multiplicamos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por eso nos extinguimos, por eso las aguas se tragaron nuestra civilización.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La verdadera Atlántida éramos nosotros.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y por eso dejo escrita esta nota para formas de vida inteligente venideras:",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "cuando los hombres escupen al suelo, se escupen a sí mismos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -34606,7 +34552,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       58
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=MGdcikV1uDc",
     "youtubeTitle": "Mis demonios",
@@ -34647,12 +34593,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Intro: 30 seg.",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
           "text": "MI5, RE5, DO5, SI5 x2",
           "lineType": "chords",
           "red": true,
@@ -34663,18 +34603,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "(En la segunda vuelta es dándole mas fuerte)",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "*aclaración es con mas fuerza NO mas rápido*",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -34713,7 +34641,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "elige los trajes que telas de tus deseos,",
+          "text": "elige los trajes con telas de tus deseos,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -34767,7 +34695,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "si he de luchar será por mi eh aprendido a sufrir.",
+          "text": "si he de luchar será por mi he aprendido a sufrir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -34777,12 +34705,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "intro 15 seg. Mi5, Re5, Do5, R5, Mi5, Re5, Do5, Si5",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -34861,7 +34783,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
+        }
+      ],
+      [
         {
           "text": "si he de luchar será por mi he aprendido a sufrir.",
           "lineType": "lyrics",
@@ -34873,12 +34797,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "Intro: 9 seg.  MI5, RE5, DO5, RE5",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -34897,9 +34815,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "MI5   RE5   DO5      RE5     MI5",
           "lineType": "chords",
@@ -34937,12 +34853,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Intro: 20 seg. Mi5, Re5, Do5, R5, Mi5, Re5, Do5, Si5",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -34973,7 +34883,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "si he de luchar será por mi eh aprendido a sufrir.",
+          "text": "si he de luchar será por mi he aprendido a sufrir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35003,7 +34913,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "si he de luchar será por mi eh aprendido a sufrir.",
+          "text": "si he de luchar será por mi he aprendido a sufrir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35045,7 +34955,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "*Mis demonios se alejan cuando* tu no estas en mi.",
+          "text": "Mis demonios se alejan cuando tú no estás en mí.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35057,22 +34967,10 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Bueno pues solo me queda darles las gracias por checar esta qué es",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "respecto a la canción o cualquier otra cosa y bueno se cuidan y que nunca,",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "en verdad, que nunca se les olvide esto:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -35081,58 +34979,10 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "¡¡¡¡¡¡KE VIVA EL HEAVY METAL!!!!!!",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "Mi MSN es: antonio_rockero666@live.com.mx",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "NOTAS:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "MI 5 =  Se pisa LA 5ta. Cuerda en el traste 7 y 9na. Cuerda en el traste 9",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "RE 5 =  Se pisa LA 5ta. Cuerda en el traste 5 y 4ta. Cuerda en el traste 7",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Do 5 = Se pisa la 5ta. Cuerda en el traste 3 y 4ta. Cuerda en el traste 5",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Si 5 = Se pisa la 5ta. Cuerda en el traste 2 y 4ta. Cuerda en el traste 4",
-          "lineType": "header",
-          "red": false,
-          "bold": true
         }
       ]
     ]
@@ -42079,7 +41929,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       72
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=S6LwCkFzClo",
     "youtubeTitle": "El rincon de los sentidos",
@@ -42298,9 +42148,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "        D5          B5",
           "lineType": "chords",
@@ -42330,6 +42178,30 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "quiero encontrar lo que perdí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Quiero cantar, quiero gritar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "quiero vivir en libertad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "quiero morir cerca de ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "quiero encontrar lo que perdí",
@@ -42390,7 +42262,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
+        }
+      ],
+      [
         {
           "text": "pero jamás la mía venderé",
           "lineType": "lyrics",
@@ -42516,38 +42390,12 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Para hacer el efecto, mantenganse en E5 y con la palanca",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "empujenla poco a poco y sueltenla poco a poco para al",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ultimo jalarla y empezar el solo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
         },
         {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "El solo se acompaña asi:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -42566,12 +42414,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "DESPUES EN ORDEN DESCENDENTE:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
@@ -42700,18 +42542,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "SE ACOMPAÑA ASI EN LOS HOO O OOO Y",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "HASTA EL FINAL EN ORDEN DESCENDENTE:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -42728,20 +42558,6 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "este es el solo del final:",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        }
-      ],
-      [
-        {
-          "text": "dudas, quejas, aclaraciones, ayuda, arriba esta mi correo",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         }
       ]
     ],
@@ -42762,7 +42578,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       73
     ],
-    "totalPages": 2,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=hSkvROtA-04",
     "youtubeTitle": "Si molesto me quedo",
@@ -43409,7 +43225,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       34
     ],
-    "totalPages": 2,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=gORe8PA5kao",
     "youtubeTitle": "Mägo De Oz",
@@ -76248,27 +76064,27 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "D - G - Am - D - E",
+          "text": "D - A - Bm - G / Puente: D - C - G - A",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "E - Em - D",
-          "lineType": "chords",
-          "red": true,
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Intro Hablado (Leonard Nimoy)]",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
-          "text": "D - Bm - D - Bm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Bm - D - Em - G",
-          "lineType": "chords",
-          "red": true,
+          "text": "(Sample: \"Hola soy Leonard Nimoy, la siguiente narración de extraterrestres es real...\")",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
@@ -76284,127 +76100,217 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Yo no elegí",
+          "text": "¿Qué nos está pasando? ¿En qué nos convertimos?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tan solo nací",
+          "text": "Una caricatura de una generación",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ya tenía una deuda, tan solo por vivir",
+          "text": "Recuperar el tiempo que fuimos malgastando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a enfrentar el mundo",
+          "text": "Perdiendo la alegría, matando la esperanza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a ponerme a caminar",
+          "text": "Como dijo alguien por ahí, nos deben una vida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Porque si no camino",
+          "text": "Las viejas convicciones se quedaron dormidas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me van a esclavizar",
+          "text": "Vivir como yo quiera, esa es mi alternativa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a enfrentar el mundo",
+          "text": "Mi vida la termino cuando yo lo decida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a salir a caminar",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Verso 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Voy a cobrar la parte de la alegría que nunca llegó",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Porque si no camino",
+          "text": "La que tú nos robaste y tenemos que recuperar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me van a esclavizar",
+          "text": "La vida que afanaste, porque al ladrón que roba al ladrón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a producir mi propia droga, no le comprare al patrón",
+          "text": "No le interesa el perdón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mi propia capa del diablo cuando toque rock' n'roll",
+          "text": "La historia la escribieron los que robaron todo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mucha marihuana para sentirme mejor",
+          "text": "Mataron y violaron y fueron por el oro",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Algo de peyote pa' irme a otra dimensión",
+          "text": "Mano llena de sangre de los que sometieron",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y si quiero pisen la fabricare yo",
+          "text": "Y los que resistieron aún siguen perdiendo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Lo único que digo no le compres al patrón",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Verso 3]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Hoy por la senda del perdedor, en mi anonimato",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a producir mi droga, voy a producir mi alcohol",
+          "text": "Cargando toda mi frustración, si te pillo te mato",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cultivare marihuana no le comprare al patrón",
+          "text": "Tu alegría de ser el mejor me da un poco de asco",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Voy a producir mi droga, voy a producir mi alcohol",
+          "text": "La hipocresía del ganador que nunca nada consiguió",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cultivare marihuana no le comprare al patrón",
+          "text": "Perdimos sin pelear, ganamos sin querer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No quiero competir, prefiero compartir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Voy a vivir mi vida para sentir que estoy vivo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y cobrar con intereses todo lo que he sufrido",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro / Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Tranquilo, nervioso, sintiendo asco y pena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me río de mí mismo y de esta triste condena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos los perdedores en una lucha interna",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Contra los ganadores de este sistema de mierda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Asco por lo que sientes, por ser tan complaciente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pena por esta vida, ¿cuál es mi alternativa?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86035,22 +85941,13 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 901,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "¿Qué versión de mí?",
-      "subtitle": "Versión Traducida al Español",
-      "tone": "Dm",
-      "capo": "0",
-      "pdfFile": "faltantes.pdf",
-      "pdfPage": 197,
-      "pdfPages": [
-        197
-      ],
       "pages": [
         [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "¿Qué versión de mí creaste?",
@@ -86059,7 +85956,7 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "La que amo o la que odio",
+            "text": "¿La que amo o la que odio?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86073,11 +85970,11 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Dejé que me despojaras, lo dejé pasar",
+            "text": "Me moldeaste y lo dejé pasar",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86109,11 +86006,11 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Pre-Coro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Lo vi romperse, pero dejé que se doblara",
+            "text": "Lo vi romperse, dejé que se doblara",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86131,10 +86028,10 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "[Coro 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "¿Qué versión de mí ves?",
@@ -86143,7 +86040,7 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "La que construiste o la que sangra",
+            "text": "¿La que construiste o la que sangra?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86167,7 +86064,7 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "La que se queda o la que se va",
+            "text": "¿La que se queda o la que se va?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86193,8 +86090,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 2]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "Odio la forma en que dejé crecer esto",
@@ -86227,10 +86124,10 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Pre-Coro]",
+            "text": "[Pre-Coro 2]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "Debí haberme ido, pero no pude moverme",
@@ -86251,10 +86148,10 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "[Coro 2]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "¿Qué versión de mí ves?",
@@ -86263,7 +86160,7 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "La que se rompe o la que grita",
+            "text": "¿La que se rompe o la que grita?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86289,8 +86186,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Outro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "¿Qué versión de mí creaste?",
@@ -86299,7 +86196,7 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "La que amo o la que odio",
+            "text": "¿La que amo o la que odio?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -86310,31 +86207,13 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "[Tonalidad Audio: Abm]",
+          "text": "[Tonalidad Audio: G#m]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Fm - B - Bbm - B - Bbm - Ab - C#m - B",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E - Eb - E - Eb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Bbm - Abm - B - C#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Bb - B - E - Bbm",
+          "text": "E - C#m - G#m",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -86352,7 +86231,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Which version of me, did you create?",
+          "text": "Which version of me did you create?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86376,13 +86255,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "I let you shape me, let it slide",
+          "text": "You shaped me, I let it slide",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Swallow the truth just to keep you mine",
+          "text": "Swallowed the truth just to keep you mine",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86412,13 +86291,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "I saw it break, but let it bend",
+          "text": "I saw it break, I let it bend",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pretending this would never end",
+          "text": "I did this over and over again",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86448,6 +86327,18 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "You fed the worst parts back to me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Now I don't know who I'm supposed to be",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Which version of me did you keep?",
           "lineType": "lyrics",
           "red": false,
@@ -86460,13 +86351,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Which version of me do you see?",
+          "text": "You say it's love but it feels like control",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "The one that breaks or the one that screams?",
+          "text": "You took the parts that made me whole",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86484,25 +86375,25 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Tear down the walls inside my head",
+          "text": "I hate the way that I let this grow",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Living with words you never said",
+          "text": "Watched it all and still said no",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Caught in the mirror, lost in the gray",
+          "text": "Every red flag I turned to trust",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Watching my pieces fade away",
+          "text": "Now everything we are is fucked",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86514,19 +86405,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Pre-Coro]",
+          "text": "[Pre-Coro 2]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "I saw it break, but let it bend",
+          "text": "I should have left but I couldn't move",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pretending this would never end",
+          "text": "I needed pain just to feel something true",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -86550,33 +86441,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "The one you built or the one that bleeds?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Which version of me did you keep?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "The one that stays or the one that leaves?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Which version of me do you see?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
           "text": "The one that breaks or the one that screams?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I gave you everything I had",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You gave me someone I fucking hate",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -96122,3 +95999,6 @@ window.STANDALONE_FALTANTES = [
     ]
   }
 ];
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = window.STANDALONE_FALTANTES;
+}
