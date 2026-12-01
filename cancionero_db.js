@@ -1,4 +1,4 @@
-// Base de datos principal SSoT v4.3.1 — Cancionero Principal limpio y verificado (Tanda 1)
+// Base de datos principal SSoT v4.3.2 — Cancionero Principal (Tandas 1-2)
 window.STANDALONE_SONGS = [
   {
     "id": "desakato_la_cura",
@@ -45178,9 +45178,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Perdonadnos por tanto odio   (ska...)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "su prepotencia no podemos soportar",
@@ -45190,15 +45190,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "ska: e -0-0-0-0-0-0-3",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Así son las estrofas.",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "CORO",
@@ -45256,9 +45256,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "SOLO DEL BAJO",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "PUNTEO",
@@ -45291,7 +45291,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Perdonad nuestra ignoracia",
+          "text": "Perdonad nuestra ignorancia",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -45309,7 +45309,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Con nuestra sangre el furgont",
+          "text": "Con nuestra sangre el furgón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -45399,7 +45399,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Que se mueren, que vergüenza",
+          "text": "Que se mueran, que vergüenza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -100378,7 +100378,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "¡Les escupen, les insultan y mean!",
+          "text": "¡Les escupen, les insultan y vejan!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -100402,7 +100402,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "¡Te han mandado a llevar y hacer todo esto!",
+          "text": "¡Qué maldad, llevar a hacer todo esto!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -100462,7 +100462,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "¿Cuántas veces más vais a decir que todo es falso?",
+          "text": "¿Cuántas veces más vais a decir que todo esto fue una mentira?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -103062,9 +103062,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "4 – 5 – 4 – 2 - /0",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "Decíais estar contra el sistema",
@@ -106504,13 +106504,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "anda jdeo, jadeo, jadeo, jadeo, si para lo promotora ya empieza el tiroteo,",
+          "text": "anda jaleo, jaleo, jaleo, jaleo, silba la promotora ya empieza el tiroteo,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "anda jadeo, jadeo, jadeo, jadeo, si para ametralladora........",
+          "text": "anda jaleo, jaleo, jaleo, jaleo, silba la ametralladora...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -106523,9 +106523,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(PITOS)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Cm D# F G",
@@ -106595,9 +106595,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(PITOS)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Cm D# F G",
@@ -106618,7 +106618,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Eran los años 30 y vivia Jose Republica, cuando Alfonso trecel",
+          "text": "Eran los años 30 y vivia Jose Republica, cuando Alfonso XIII",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -106673,9 +106673,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(PITOS)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Cm D# F G",
@@ -106751,9 +106751,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(PITOS SOLEANDO)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Cm D# F G",
@@ -106763,6 +106763,12 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Jose Republica ha muerto",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "José República ha muerto",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -137048,19 +137054,37 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Para que tu estes guapx x2",
+          "text": "Para que tú estés guapa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Para que tu estes guapa",
+          "text": "Para que tú estés guapa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "no necesitas ponerte esa mierda en la kara x2",
+          "text": "Para que tú estés guapa, no necesitas ponerte esa mierda en la cara",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para que tú estés guapa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para que tú estés guapa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para que tú estés guapa, no necesitas ponerte esa mierda en la cara",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -137114,25 +137138,37 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Para ke tu estes guapx x2",
+          "text": "Para que tú estés guapa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Para ke tu estes wapa",
+          "text": "Para que tú estés guapa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "no necesitas ponerte esa mierda en la kara x2",
+          "text": "Para que tú estés guapa, no necesitas ponerte esa mierda en la cara",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Esa sangre en la kara.. sangre en la kara",
+          "text": "Para que tú estés guapa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para que tú estés guapa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no necesitas ponerte esa mierda en la cara, esa sangre en la cara, sangre en la cara",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -144456,7 +144492,9 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "      LA#",
           "lineType": "chords",
@@ -144582,9 +144620,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Que es el narco quien gobierna.",
           "lineType": "lyrics",
@@ -144824,6 +144860,78 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "Albureando a las estrellas.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Déjame salir corriendo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tengo el corazón ardiendo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sólo quiero estar contigo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y enchilarme con tu lengua",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Déjame probar tu cuna",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y dormir en ti sin tregua,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tierra de la algarabía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Volveré a ser tu mecenas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Punteando en la alborada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Albureando a las estrellas.",
@@ -150655,7 +150763,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "para riesgarse,",
+          "text": "para arriesgarse,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -150703,7 +150811,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "para escapar de la basura que nosotras mismas vamos creando,",
+          "text": "para escapar de la basura que nosotros mismos vamos creando,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -152019,7 +152127,7 @@ window.STANDALONE_SONGS = [
       396,
       397
     ],
-    "totalPages": 3,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=Edl3p0u7K4Y",
     "youtubeTitle": "DESESPERACION (COMPLETA) - todo o nada",
@@ -152088,7 +152196,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Confundirme ha obedecer, no pasa nada,",
+          "text": "Confundirme a obedecer, no pasa nada,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -152274,7 +152382,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Espérame ha volver, que no me encuentro bien.",
+          "text": "Espérame a volver, que no me encuentro bien.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -152586,6 +152694,102 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Puente (6:08 - 8:02)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Aquí estoy, malherido,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "a saltos con las piedras,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "susurro a las esquinas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "los sueños que me entierran,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "porque nadie me avisó de este daño",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "como actor de una farsa,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pero me abandonará la mala racha.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Estoy cansado de ser yo mismo, quien se queja y estira del nudo a la vez.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Muy bien dispuesto a darme de hostias con la vida,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ya sé que quien no te la perdona te la quita.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Muy bien dispuesto a darme de hostias con la vida,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ya sé que quien no te la perdona te la quita.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Muy bien dispuesto a darme de hostias con la vida,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ya sé que quien no te la perdona te la quita.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "LAm  SOL  MI   FA",
           "lineType": "chords",
           "red": true,
@@ -152593,8 +152797,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(2 veces)",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -152758,7 +152962,9 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "SOL                    LAm  FA  DO",
           "lineType": "chords",
@@ -152767,8 +152973,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "SOL   (2 veses)",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -152776,9 +152982,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "FA     SOL      LAm",
           "lineType": "chords",
@@ -153168,9 +153372,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Llueve y lloro (lloro y llueve),",
           "lineType": "lyrics",
@@ -153538,31 +153740,31 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Todo ahora ò nada para siempre,",
+          "text": "Todo ahora o nada para siempre,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Todo ahora ò nada para siempre,",
+          "text": "Todo ahora o nada para siempre,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Todo ahora ò nada para siempre,",
+          "text": "Todo ahora o nada para siempre,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Todo ahora ò nada para siempre,",
+          "text": "Todo ahora o nada para siempre,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Todo ahora ò nada para siempre.",
+          "text": "Todo ahora o nada para siempre.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -157163,40 +157365,70 @@ window.STANDALONE_SONGS = [
     "pages": [
       [
         {
-          "text": "[Tonalidad Audio: B]",
+          "text": "[Verso 1]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "C - F#m - B - E - F#m - Em - F#m - Em",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "No sabré qué hacer si ellos vienen",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "E - F#m - Bm - E",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "no sabré qué hacer si me detienen",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Em - F#m - Em - F#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "creo que correr no es suficiente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Bm - Em - B - Em",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "y no sé si podré volar sobre la gente, volar sobre la gente.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Harto de correr, echando pestes",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "imposibles, quizá despiste, lo intentaré",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pa’ ver si sirve un rastro de cuerdas y un salto humilde, y un salto humilde.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Vámonos!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         },
         {
           "text": "Volando voy, volando vengo,",
@@ -157229,6 +157461,78 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
+          "text": "[Verso 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "No me espose, señora agente,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no apriete usted así tan fuerte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no me escaparé, no soy Houdini, no me escaparé",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no soy Copperfield, no soy Copperfield.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Vámonos!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Volando voy, volando vengo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Volando voy, volando vengo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por el camino yo me entretengo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por el camino yo me entretengo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Enamora'o de la vida, aunque a veces duela,",
           "lineType": "lyrics",
           "red": false,
@@ -157241,12 +157545,6 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Si tengo frío, busco candela,",
           "lineType": "lyrics",
           "red": false,
@@ -157255,12 +157553,6 @@ window.STANDALONE_SONGS = [
         {
           "text": "Si tengo frío, busco candela.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -205570,322 +205862,58 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA",
+          "text": "SOL SOL#               LA#         DO",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
-          "text": "entre sus pezones tiezos,",
+          "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "entre sus pezones tiezos,",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
         {
-          "text": "DO                              LA#",
+          "text": "SOL#  LA#               DO",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "entre sus pezones tiesos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL#         LA#          DO                    SOL#",
+          "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "con las persianas levantás, que a la puta oscuridad",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "con las persianas levantás, que a la puta oscuridad",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
         {
-          "text": "FA              SOL",
+          "text": "SOL",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA              SOL",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
-          "text": "le sobran besooooos.",
+          "text": "le sobran besos.",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "le sobran besooooos.",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
-        },
-        {
-          "text": "DO                              LA#",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "entre sus pezones tiezos,",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "entre sus pezones tiezos,",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "DO                              LA#",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "con las persianas levantás, que a la puta oscuridad",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "con las persianas levantás, que a la puta oscuridad",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA              SOL",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA              SOL",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "le sobran besooooos.",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "le sobran besooooos.",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "SOL SOL#      LA#         DO",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "SOL#  LA#      DO",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Entre sus pezones tiezos",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "SOL#         LA#          DO      SOL#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Con las persianas levantás, que a la puta oscuridad",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "      SOL",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Le sobran besooooos",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
         },
         {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "DO    LA# - DO    LA# - DO    DO - LA# - FA",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "DO    DO - LA# - DO - LA#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "DO – RE# – LA#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "Si estás cansada yo te vigilo las hadas",
@@ -205940,7 +205968,9 @@ window.STANDALONE_SONGS = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "Coro:",
           "lineType": "header",
@@ -205964,242 +205994,50 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA",
+          "text": "SOL SOL#               LA#         DO",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "entre sus pezones tiezos,",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "entre sus pezones tiezos,",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "DO                              LA#",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "con las persianas levantás, que a la puta oscuridad",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "con las persianas levantás, que a la puta oscuridad",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA              SOL",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA              SOL",
-              "red": true,
-              "bold": true
-            }
-          ],
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "le sobran besooooos.",
-          "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "le sobran besooooos.",
-              "red": false,
-              "bold": false
-            }
-          ],
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "DO                              LA#",
-          "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
           "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "Y entre hormigones me verás, entre lunas de alquitrán,",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
         {
-          "text": "FA",
+          "text": "SOL#  LA#               DO",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
-          "text": "entre sus pezones tiezos,",
+          "text": "entre sus pezones tiesos,",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "entre sus pezones tiezos,",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
         {
-          "text": "DO                              LA#",
+          "text": "SOL#         LA#          DO                    SOL#",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "DO                              LA#",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
           "text": "con las persianas levantás, que a la puta oscuridad",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "con las persianas levantás, que a la puta oscuridad",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
         {
-          "text": "FA              SOL",
+          "text": "SOL",
           "lineType": "chords",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "FA              SOL",
-              "red": true,
-              "bold": true
-            }
-          ],
           "red": true,
           "bold": true
         },
         {
-          "text": "le sobran besooooos.",
+          "text": "le sobran besos.",
           "lineType": "lyrics",
-          "spans": [
-            {
-              "font": "Calibri",
-              "size": 11,
-              "color": "#000000",
-              "text": "le sobran besooooos.",
-              "red": false,
-              "bold": false
-            }
-          ],
           "red": false,
           "bold": false
         },
@@ -206208,36 +206046,6 @@ window.STANDALONE_SONGS = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "(punteo)",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "FA    DO#    RE#        FA   DO#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "LA#  (2 veces)",
-          "lineType": "chords",
-          "bold": true,
-          "red": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "Aquí estaré, esperando a que pises",
@@ -206414,7 +206222,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "entre sus pezones tiezos,",
+          "text": "entre sus pezones tiesos,",
           "lineType": "lyrics",
           "spans": [
             {
@@ -206542,7 +206350,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "entre sus pezones tiezos,",
+          "text": "entre sus pezones tiesos,",
           "lineType": "lyrics",
           "spans": [
             {
@@ -206633,8 +206441,7 @@ window.STANDALONE_SONGS = [
           "red": true,
           "bold": true
         }
-      ],
-      []
+      ]
     ]
   },
   {
@@ -214025,60 +213832,62 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Salir, beber, el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Meterme mil rayas, hablar con la gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegar a la cama y ¡joder, qué guarrada sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y al día siguiente…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Salir, beber, el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Meterme mil rayas, hablar con la gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegar a la cama y ¡joder, qué guarrada sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y al día siguiente…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "CORO:…",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "X2",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "INSTRUMENTAL:  G  Em-D (x4)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "      G  Am  Bm  C (x2)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "POESÍA: G  Am  Bm  C (x4)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "Para algunos, la vida es galopar por",
@@ -214141,19 +213950,67 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
+          "text": "[Coro x2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
           "text": "Salir,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "G Am C D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Beber,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Beber",
+          "text": "Salir, beber, el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Meterme mil rayas, hablar con la gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegar a la cama y ¡joder, qué guarrada sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y al día siguiente…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Salir, beber, el rollo de siempre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Meterme mil rayas, hablar con la gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegar a la cama y ¡joder, qué guarrada sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y al día siguiente…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -214163,30 +214020,6 @@ window.STANDALONE_SONGS = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "CORO:….",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "X2",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G         Am            Bm           C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "Ya no me acuerdo de na, que todo era de colores",
@@ -214277,9 +214110,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Y al día siguiente…",
           "lineType": "lyrics",

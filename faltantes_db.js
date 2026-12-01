@@ -1689,7 +1689,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1701,7 +1701,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1743,7 +1743,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1755,7 +1755,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1779,7 +1779,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "                          E",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1791,7 +1791,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      B",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1809,7 +1809,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "            C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1833,7 +1833,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "esta mierda de vida                E",
+          "text": "esta mierda de vida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -1869,7 +1869,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -1911,13 +1911,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Recorriendo día a día esa ciudad  C#",
+          "text": "Recorriendo día a día esa ciudad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -1935,13 +1935,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "No volveré a no pelear NO",
+          "text": "No volveré a no pelear",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No volveré a no pelear NO",
+          "text": "No volveré a no pelear",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -1973,7 +1973,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "defendiendiendo su norma social",
+          "text": "defendiendo su norma social",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -1997,13 +1997,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Porque tengo la necesidad          C#",
+          "text": "Porque tengo la necesidad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2039,7 +2039,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Recorriendo día a día B",
+          "text": "Recorriendo día a día",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2051,7 +2051,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2082,9 +2082,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "NO",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -2119,7 +2119,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "defendiendiendo su norma social",
+          "text": "defendiendo su norma social",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2143,7 +2143,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E      B",
+          "text": "E",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2155,7 +2155,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2179,7 +2179,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "                          E",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2191,7 +2191,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      B",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2209,7 +2209,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "            C#",
+          "text": "",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -2233,7 +2233,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "esta mierda de vida                E",
+          "text": "esta mierda de vida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2258,9 +2258,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "(En la oscuridad)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Algo va a explotar.",
@@ -2282,9 +2282,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "(En la oscuridad)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Algo va a explotar.",
@@ -8170,7 +8170,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       19
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=Yq3wsi12wBM",
     "youtubeTitle": "TRONIC - Imitables",
@@ -8245,6 +8245,48 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Verso 0]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Creo que maduré, voy a hacer canciones de amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' que las chicas lloren",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Voy a ser chico pop portada de las revistas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y tendré tanta money",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Ni cagando weón!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -8335,7 +8377,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "no señor, no, no, no, no...",
           "lineType": "lyrics",
@@ -8441,6 +8485,42 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "imitables por doquier.",
           "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No sirven de nada, traduciendo del inglés letras para utilizar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Creativo patraña, a mí no me engañas, no señor, no, no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No vengas a mi remolque acá no puedes entrar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo es bienvenida gente piola que tenga algo que aportar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Algo que aportar y no me quiera bluffear, no, nooo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -10022,7 +10102,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       23
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=PWdc9E54vFU",
     "youtubeTitle": "Baja por diversión (feat. El Drogas)",
@@ -10253,7 +10333,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "",
           "lineType": "empty",
@@ -10271,6 +10353,36 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "Dm           C                   Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Ven y deja que esta noche la gobierne yo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C          A#         C         Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pide mañana al jefe baja por diversión.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Los ladridos de los perros, al amanecer,",
@@ -10293,6 +10405,60 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "cuando el madrugador ya se deje ver.",
           "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm           C                   Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Ven y deja que esta noche la gobierne yo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C          A#         C         Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pide mañana al jefe baja por diversión.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm           C                   Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Ven y deja que esta noche la gobierne yo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C          A#         C         Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pide mañana al jefe baja por diversión.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -16590,7 +16756,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       38
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=B_kiStgeUig",
     "youtubeTitle": "Van A Rodar Cabezas",
@@ -16653,9 +16819,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "red": false,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "si he de morir sera luchando por ver crecer a mi pueblo aqui",
           "lineType": "lyrics",
@@ -16745,9 +16909,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "-verso (x2) con fill 1",
           "lineType": "header",
@@ -16821,7 +16983,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "se que llegara el dia en que llueva libertad             ....... con harmónicos",
+          "text": "se que llegara el dia en que llueva libertad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -16909,9 +17071,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "esta parte a continuación es tocada a dos guitarras, la primera mitad",
           "lineType": "lyrics",
@@ -16989,9 +17149,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "|                                                                 |",
           "lineType": "header",
@@ -17003,7 +17161,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "   Gm        C       F       A#      Em      A/C#    Dm        A#",
           "lineType": "chords",
@@ -17051,9 +17211,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "|                                     |",
           "lineType": "header",
@@ -17119,9 +17277,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "*se repite*",
           "lineType": "header",
@@ -17235,6 +17391,144 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "bold": true,
           "red": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Puente y Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A                      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no dejes que la melancolía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E                       D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de tu memoria sea el retrovisor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A                            C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no dejes que una frontera consiga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E                           D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "determinar el país de una flor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G                       B        E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "si he de gritar mi odio irá levantando",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                   B       A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "tal tempestad que mi ira os helará",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G                      B    E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "si he de matar no será asesinando",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                           B         A      B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "el hombre blanco lo hace no por sobrevivir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C    D     E        E-D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sé que llegará el día en que llueva libertad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C      D           E    D        C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y quede escrito en la luna, con la tinta de un clavel me despido de la mar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hoy van a rodar cabezas, hoy van a rodar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ],
@@ -42468,7 +42762,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       73
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=hSkvROtA-04",
     "youtubeTitle": "Si molesto me quedo",
@@ -42509,25 +42803,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E5 - D5 - A5 - E5",
+          "text": "Verso: G5 - D5 - E5 - C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Coro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "G5 - D5 - A5 - E5",
+          "text": "Coro: C5 - D5 - E5 - G5 - D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -42539,271 +42821,573 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Intro]",
+          "text": "Intro:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "E5 - D5 - G5 - D5 (x4)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
+          "text": "(0:16)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "E5 - D5 - A5 - E5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Suelo imaginarme cuando lo quiero dejar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que hay un mundo escondido donde va a parar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "toda la gente que no sabe encajar,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "los que molestan por pensar y cantar.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si te incomoda que no baje la voz,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "si te molesta que no crea en tu dios,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "si mis canciones te revuelven la hiel,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "prepárate que voy a arder en tu piel!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
+          "text": "(0:22)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "G5 - D5 - A5 - E5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Si molesto me quedo, no me pienso marchar!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si te pica te rascas, que voy a molestar!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si molesto me quedo, ponte a protestar,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que con más ganas me pongo a cantar!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
+          "text": "----------------------------------- (se repite varias veces",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "E5 - D5 - A5 - E5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "No vine aquí a pedirte perdón,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "vine a meterle distorsión al sermón.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si tus modales huelen a naftalina,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "te traigo el fuego que revienta la mina.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Abre las puertas y déjame pasar,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que donde hay fiesta no me voy a callar!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
+          "text": "--5-4---2-0-2------5-4----2-0-2----  mientras canta)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "G5 - D5 - A5 - E5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Si molesto me quedo, no me pienso marchar!",
+          "text": "Suelo imaginarme",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Si te pica te rascas, que voy a molestar!",
+          "text": "cuando lo quiero dejar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Si molesto me quedo, ponte a protestar,",
+          "text": "que hay un mundo escondido",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que con más ganas me pongo a cantar!",
+          "text": "donde van",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "a parar",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Solo de Guitarra Rock]",
+          "text": "(0:40)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "E5 - D5 - G5 - A5 (x4)",
+          "text": "G5            D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Cada lágrima que lloré por ti",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro Final]",
+          "text": "E5                    C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y todo el veneno que inoculaste en mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5                     D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sus ríos son canciones que deje a deber",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5                    C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "son desagües de mi ayer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5 D5 E5                  D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Seguiré caminando por la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sin volver la vista atrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "nunca dejé una partida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lucho siempre hasta el final",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(1:23)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "G5 - D5 - A5 - E5",
+          "text": "(1:38)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "------------------------------------------ (se repite",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "--5--4-----2-0-2-------5--4-----2-0-2----- varias veces)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Es el foro de la envidia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "vertederos de opinión",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "donde se almacenan odios",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "cárcel de",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "una canción!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(1:52)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Si molesto me quedo, no me pienso marchar!",
+          "text": "Venderme es hacerte caso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Si te pica te rascas, que voy a molestar!",
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en vez de a mi corazón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Si molesto me quedo!",
+          "text": "E5                        C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si es tan fácil, hazlo tú",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5 D5 E5                  D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Seguiré caminando por la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "sin volver la vista atrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "nunca deje una partida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lucho siempre hasta el final",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5 D5 E5                D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Viviré peleando con la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "venderé cara mi piel",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sin lamerme las heridas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si molesto me quedo y que os den!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que os den!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Al menos tengo tu odio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "tengo tu rencor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si yo me pudro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "te envenenará mi olor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOLO DE GUITARRA*",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(3:40)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C5 D5 E5                  D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Seguiré caminando por la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sin volver la vista atrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "nunca deje una partida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lucho siempre hasta el final",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5 D5 E5                D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Viviré peleando con la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "venderé cara mi piel",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "sin lamerme las heridas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si molesto me quedo y que os den!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que os den!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Al menos tengo tu odio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "tengo tu rencor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si yo me pudro te envenenará mi olor.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -42825,7 +43409,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       34
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=gORe8PA5kao",
     "youtubeTitle": "Mägo De Oz",
@@ -42867,9 +43451,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(1)                   Arp.(2)                    Arp.(3)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -42885,9 +43469,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(4)                   Arp.(5)                   Arp.(6)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -42897,39 +43481,39 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Tocar: Arp.(1)/4 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(1)/2 veces - Arp.(2)/2 veces  (mientras se escucha un punteo)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "/(2 veces)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(3)/2 veces - Sol-Sol lam/2 veces - Arp.(2)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(1)/2 veces - Arp.(2)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(1)/4 veces (mientras se escucha una trompeta)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -42939,9 +43523,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(1)/2 veces        Arp.(2)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Una noche más en la ciudad",
@@ -42957,9 +43541,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(1)/2 veces                   Arp.(2)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "De fondo queda el ruido de algún bar",
@@ -42975,12 +43559,12 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(3)/2 veces         SOL  LAm  SOL LAm    Arp.(2)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "mete A LA deriva en un tapón          soledad",
+          "text": "tu mente a la deriva en un techo de soledad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -42993,9 +43577,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(4)/1 ves - Arp.(2)1 ves - Arp.(3)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "que quema el aire",
@@ -43011,18 +43595,16 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Inter1: Arp.(1)/2 veces - Arp.(2)/2 veces / 2 veces)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(4)/1 ves   - Arp.(2)/1 ves - Arp.(3)/2 veces",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        }
-      ],
-      [
+          "bold": true
+        },
         {
           "text": "LAm-SOL-FA",
           "lineType": "chords",
@@ -43172,10 +43754,12 @@ window.STANDALONE_FALTANTES = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "Inter2: DO-SOL-LAm-FA  FA-SOL/ 12 veces",
-          "lineType": "chords",
+          "lineType": "header",
           "red": true,
           "bold": true
         },
@@ -43199,15 +43783,15 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(3)/3 veces - Arp.(4)/2 veces - Arp.(5)/2 veces -",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(4)/2 veces - Arp.(6)/1 ves - Arp.(4)/1 ves",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -43217,21 +43801,21 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "Arp.(3)/2 veces - Arp.(4)/2 veces - Arp.(5)/2 veces -",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(4)/2 veces - Arp.(6)/1 ves  - Do-La# - Arp(4)/2 veces /",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Arp.(3)/1 ves (Todo esto 3 veces)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -43247,9 +43831,9 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "/ 3 veces (mientras se escucha un violín)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "LAm - SOL - FA - SOL  FA",
@@ -43304,9 +43888,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "       FA-SOL   DO SOL           LAm  FA",
           "lineType": "chords",
@@ -43422,7 +44004,61 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "1 salu2 pa'las madres del 4°1 ke el otro día los goleamos",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final (Repetición)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C G         Am            F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y ves venir un cuerpo de mujer hacia ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F-G  C G           Am  F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y empieza a brillar la luz de tu corazón",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F-G  C           G        Am      F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mientras unos labios se apoderan lentamente de ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F-G  C            G          Am      F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y una ventana a ninguna parte se comenzó a abrir",
           "lineType": "lyrics",
           "red": false,
           "bold": false

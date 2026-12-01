@@ -1,4 +1,4 @@
-// Base de datos SSoT v4.3.0 — Cancionero Reggaetón
+// Base de datos Reggaetón & Alternativos SSoT
 window.STANDALONE_REGGAETON = [
   {
     "id": "calle_13_darle_la_vuelta_al_mundo",
@@ -10144,13 +10144,13 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever,",
+          "text": "Nuestro amor sera para siempre, our love will be forever,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever.",
+          "text": "Nuestro amor sera para siempre, our love will be forever.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10198,7 +10198,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Verte siempre vestida, para ti mis melodias",
+          "text": "Verte siempre me inspira, para ti mis melodias",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10246,13 +10246,13 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever,",
+          "text": "Nuestro amor sera para siempre, our love will be forever,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever.",
+          "text": "Nuestro amor sera para siempre, our love will be forever.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10324,13 +10324,43 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever,",
+          "text": "Nuestro amor sera para siempre, our love will be forever,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Nuestro amor sera para siempre, our we love will be forever.",
+          "text": "Nuestro amor sera para siempre, our love will be forever.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Porque no hay amor más real que el que ustedes nos hacen sentir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Este amor es para siempre, para mis Ken-Y Lovers",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y para todos los club de fans del mundo entero, this is forever.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33597,7 +33627,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Yo Se Que Te Gusta Que No Te Toque",
+          "text": "Yo Se Que Te Gusta que no te toquen",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33609,7 +33639,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Vente Con Migo No Te Equiboques",
+          "text": "Vente Con Migo no te equivoques",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33621,7 +33651,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Yo Se Que Te Gusta Que No Te Toque",
+          "text": "Yo Se Que Te Gusta que no te toquen",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33633,7 +33663,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Vente Con Migo No Te Equiboques",
+          "text": "Vente Con Migo no te equivoques",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33693,7 +33723,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Si Te Digo Que Te Visto Por ai",
+          "text": "Si Te Digo Que te he visto por ahí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33705,7 +33735,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que Ase Tiempo Que Te Velo",
+          "text": "Que Hace tiempo que te velo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33717,19 +33747,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y Ese Hermoso Largo Pello",
+          "text": "Y Ese Hermoso largo pelo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que Parece Mezclayol",
+          "text": "Que Parece Michael Kors",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y Tus Gafas Cristan llol",
+          "text": "Y Tus Gafas Christian Dior",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -33754,6 +33784,114 @@ window.STANDALONE_REGGAETON = [
         },
         {
           "text": "Y Le Compre Lo Que Quiere",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Tú eres mi nena fichu mami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ninguna como tú... uuuu...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tú eres mi nena fichu mami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ninguna como tú... uuuu...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo sé que te gusta que no te toquen",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero te invito un trago en lo que",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vente conmigo no te equivoques",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Deja ese guille mi chifoque",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo sé que te gusta que no te toquen",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero te invito un trago en lo que",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vente conmigo no te equivoques",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Deja ese guille mi chifoque",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tú eres mi nena fichu mami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ninguna como tú...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Alex Gárgola, Duran, Jumbo el que produce, nosotros tenemos la fórmula.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -74017,6 +74155,72 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Su muñeca le habló",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "le dijo cosas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "que no puedo repetir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "porque habla solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo a ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Solo a ti",
           "lineType": "lyrics",
           "red": false,
@@ -76785,6 +76989,18 @@ window.STANDALONE_REGGAETON = [
     "pages": [
       [
         {
+          "text": "[Intro En Vivo (0:00 - 0:36): \"This song is called Iris...\"]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "[Tonalidad Audio: D]",
           "lineType": "header",
           "red": false,
@@ -77781,7 +77997,7 @@ window.STANDALONE_REGGAETON = [
     "pdfPages": [
       181
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=cSzPeAR4b6I",
     "youtubeTitle": "stardust (con Nana Takahashi)",
@@ -77850,151 +78066,523 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "stardust (Polvo de Estrellas)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "[Vocal Original (Audio Playlist YT)]",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "[00:54] En el borde de este mundo, busco una razón,",
+          "text": "胸に残した記憶の欠片が",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[00:59] fundida en el negro del universo y su extensión.",
+          "text": "目覚めに誓いを青色に変えて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:04] Mis manos tiemblan buscando la perfección,",
+          "text": "いくら時間を巻き戻してみて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:09] mientras el tiempo deshace toda mi intención.",
+          "text": "盛りつけられないままの嘘かけろの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:14] ¡Observa! Las estrellas caen en un rojo sangre,",
+          "text": "閉ざした瞳に映った優しさの欠片",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:19] con las ansias de ser mejor quemando mi piel.",
+          "text": "どの色に変えて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:24] Aunque el destino sea el vacío más constante,",
+          "text": "無数の声は偽らう感情",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:29] admiro el intento de brillar y serle fiel.",
+          "text": "欲しくずれ溶ける",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:22] Bajo el turquesa marino de una fría luna,",
+          "text": "ひとひらの愛言葉",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:27] danzo entre las sombras que el destino me legó.",
+          "text": "探してまた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:32] Es el eco de una antigua melodía nipona,",
+          "text": "何かを傷つけて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:37] que en la oscuridad de mi alma se refugió.",
+          "text": "本当は何を探していたの?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:25] ¡Gira ya! Polvo de estrellas en espiral eterna,",
+          "text": "迷ってまた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:30] donde la belleza nace de una herida interna.",
+          "text": "誰かを傷つけて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:35] Si la perfección es solo una quimera inexistente,",
+          "text": "本当は誰を求めていたの?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:40] la forjaré con mis sueños y mi mente.",
+          "text": "気づけば一人 何を売れる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:41] Al final, solo aguarda un silencio profundo,",
+          "text": "気づけば一人 何を愛して",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:46] me sumerjo sin miedo en el vacío del mundo.",
+          "text": "くだけた可能性 残酷な色",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:51] Polvo de estrellas somos, ceniza en la nada,",
+          "text": "鮮やかなから 透き通る痛み",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:56] dejando una estela carmesí en la alborada.",
+          "text": "覚えて 後忘れて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Good night 見えがつくから",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Enlace al video: https://www.youtube.com/watch?v=cSzPeAR4b6I",
+          "text": "見つぶす夢 揺れるかな",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "また求めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Good night 深めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君にいたんだ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "時空を超えた涙の沈黙が",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "夜深に世界を青色に染めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "どうか願いが届きますように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "と忘れられない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "守る消えた舞踪の波に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "って悲しさの欠片",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "どの夢に消して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "差し出す夢は選んだくうぞ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "星屑へ落とす人 嫌わせの輪廻",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "探してまた 何かを傷つけた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "本当は何を探していたの?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "迷ってまた 誰かを傷つけて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "本当は誰を求めていたの?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "気づけば一人 何を売れ?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "気づけば一人 何を売れ?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ずさやぐに崩れかけた可能性",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "残酷な色すれてたから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "死に至る痛みを教えて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の側で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "フライ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君壊すから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愛してる嘘たりいるかな",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "また信じて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ジャンプリースを受けないくらい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "向かめてから 消して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
-    ]
+    ],
+    "hasTranslation": true,
+    "spanishVersion": {
+      "title": "stardust (feat. Nana Takahashi) (Español)",
+      "pdfFile": "reggaeton.pdf",
+      "pdfPage": 181,
+      "pages": [
+        [
+          {
+            "text": "[Tonalidad Audio: Dm]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Dm - Am - Bb - C - Dm - Gm - C - Dm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Bb - C - Dm - C",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Am - Dm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Dm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Traducción al Español]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Los fragmentos de recuerdos que quedaron en mi pecho",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tiñen de azul el juramento al despertar.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Por más que intente hacer retroceder el tiempo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "siguen allí sin poder borrarse ni encajar.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Los fragmentos de ternura reflejados en tus ojos cerrados,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿de qué color los cambiaré?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Innumerables voces son sentimientos que se engañan,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "las estrellas se deshacen y se funden.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un solo pétalo de palabras de amor,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "buscando otra vez, hiriendo algo una vez más;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿qué era lo que en verdad estaba buscando?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Perdida otra vez, hiriendo a alguien una vez más;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿a quién era a quien en verdad deseaba encontrar?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando me doy cuenta estoy sola, ¿qué debo amar?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Posibilidades destrozadas, colores crueles,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "de un brillo intenso brota un dolor transparente;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "recuérdalo y luego olvídalo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buenas noches, la noche nos alcanza;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "entre sueños rotos que tiemblan,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vuelvo a desearte una vez más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El silencio de lágrimas que cruzó el espacio-tiempo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tiñe en plena noche el mundo de azul.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ojalá que mi deseo logre llegar hasta ti.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Arrojada hacia el polvo de estrellas en un ciclo eterno,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "enséñame el dolor que llega hasta la muerte, a tu lado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cree una vez más antes de desvanecerme.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ]
+      ]
+    }
   },
   {
     "id": "zytokine_borderline_girls",
@@ -78077,175 +78665,419 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "ZYTOKINE feat. cold kiss (Nana Takahashi)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "borderline girls (Chicas del Límite)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "[Vocal Original (Audio Playlist YT)]",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "[00:46] En el borde del mundo, donde el negro es total,",
+          "text": "今この境界線に出そう その手に何も願う",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[00:51] camino en la línea de lo real e irreal.",
+          "text": "越えてき境界線の向こうに 何かがあっていたとしても",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[00:55] Una mirada turquesa se pierde en el mar,",
+          "text": "君を覗いてみせるよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:00] buscando un motivo para poder continuar.",
+          "text": "もう何もかも 諦めてる瞳には",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:04] ¡Cruza ya! El límite que nos divide hoy,",
+          "text": "見つめない もう 何もかも 奪い去って",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:09] bañada en el rojo sangre de lo que soy.",
+          "text": "今すぐに 始めらせば 君の言葉",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:14] No busco perdón, solo busco el intentar,",
+          "text": "ひとつひとつが超えては いけない線の",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:19] ser la versión perfecta que nadie podrá alcanzar.",
+          "text": "向こうでて 何気をする",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:52] El eco del universo resuena en mi voz,",
+          "text": "君の優しい笑顔に 知られたまま",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[01:57] una melodía nipona que nos separa a los dos.",
+          "text": "何度も救われては焼かれている",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:02] En esta danza de sombras no hay marcha atrás,",
+          "text": "越えてしまうことは許されないけれど",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:06] solo el deseo ardiente de encontrar algo más.",
+          "text": "どこまでも愛は今は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:11] ¡Siente el pulso! De un corazón que se rompió,",
+          "text": "僕らきっと無視してゆく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:15] en el intento eterno que nunca se rindió.",
+          "text": "Mr.Ghosts, I'm your smile",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:20] La oscuridad nos envuelve, es nuestro hogar,",
+          "text": "And what's wrong with that?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:25] donde las almas libres se atreven a soñar.",
+          "text": "You're on the edge",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:22] Nada es perfecto, pero admiro el afán,",
+          "text": "We can't understand",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:27] de aquellos que luchan y nunca se detendrán.",
+          "text": "What you're talking about",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:31] Entre el cielo y el suelo, en ese umbral mortal,",
+          "text": "Mr.Ghosts, I'm your smile",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[03:36] somos chispas de luz en un ciclo infinito y fatal.",
+          "text": "Why am I telling you I'm gonna answer",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:14] Se desvanece el color, queda el negro final,",
+          "text": "What we've got to do when we have nothing to say",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:18] una huella carmesí en el plano astral.",
+          "text": "もう願っても戻れますよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:23] Borderline girls, atrapadas en el umbral,",
+          "text": "あの日には",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[04:28] buscando la perfección en un mundo irreal.",
+          "text": "見つめない",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Enlace al video: https://www.youtube.com/watch?v=WyUXZq0DZsk",
+          "text": "もう祈っても届かないと",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あの時を知っていたのなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の笑顔 ひとつひとつ 絡みしく 歪んでいせんの 向こうで 手紛り気にする",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の悲しい笑顔に 取らわれた名は 星の下を 取らされて泣いている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "越えてしまうことは 許されないけれど",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "何もかもあきらめたまま 僕ら気もふやしてゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "古手の境界線 消えてくこの世界で 何を祈る",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "こう言ってもいい状況",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "一切の向こうで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "笑っていたのは僕らの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それとも昨日があったの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It's so beautiful right now",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Shake that voice off",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Let's get it over my face",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Shake that body right now",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It's so beautiful right now",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Shake that body right now",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
-    ]
+    ],
+    "hasTranslation": true,
+    "spanishVersion": {
+      "title": "borderline girls (feat. Nana Takahashi) (Español)",
+      "pdfFile": "reggaeton.pdf",
+      "pdfPage": 182,
+      "pages": [
+        [
+          {
+            "text": "[Tonalidad Audio: Bm]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Ebm - D - A - Bm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Bm - D - Em - Bm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Bm - D - Bm - D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Bm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Traducción al Español]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Crucemos ahora esta línea fronteriza, deseando algo en estas manos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso si hay algo más allá del límite que superamos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "te mostraré que puedo mirar dentro de ti.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En esos ojos que ya se han rendido ante todo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no mires más, arrébatamelo todo de una vez.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada una de tus palabras cruza al otro lado de la línea prohibida.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Con tu dulce sonrisa, salvada y quemada una y otra vez.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque no esté permitido cruzar,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el amor nos hará ignorar esa frontera hacia cualquier lugar.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mr. Ghosts, I'm your smile — y qué hay de malo en ello;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "estás al borde, no logramos entender de qué hablas.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso si rezo, no puedo volver a aquel día.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si tan solo hubiera sabido entonces que ni rezando te alcanzaría.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada una de tus sonrisas se distorsiona al otro lado de la línea.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tu triste sonrisa llora atrapada bajo las estrellas.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En este mundo donde la vieja frontera se desvanece, ¿por qué rezo?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Fuimos nosotros quienes reíamos al otro lado, o fue el ayer?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "It's so beautiful right now — Shake that body right now.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ]
+      ]
+    }
   },
   {
     "id": "shinigiwa_satellite_sin_stained_dilemma",
@@ -78834,4 +79666,3 @@ window.STANDALONE_REGGAETON = [
     ]
   }
 ];
-if (typeof module !== 'undefined' && module.exports) { module.exports = window.STANDALONE_REGGAETON; }
