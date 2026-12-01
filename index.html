@@ -73,6 +73,9 @@
           <span class="btn-text">Pantalla Completa</span>
         </button>
 
+        <!-- Botón Cuenta / Sincronización TV con Móvil -->
+        <button id="btn-tv-account" class="tv-btn tv-btn-account" title="Conectar cuenta o vincular con Móvil" tabindex="0">☁️ Conectar</button>
+
         <!-- Botón Compartir Registro de Fallas y Favoritas (sin contador numérico ni edición) -->
         <button id="btn-tv-share-marks" class="tv-btn tv-btn-share" title="Compartir registro de fallas y favoritas" tabindex="0">
           <span>📤</span>
@@ -460,25 +463,52 @@
   </div>
 
   <!-- BUNDLES DE DATOS IDÉNTICOS AL CANCIONERO MÓVIL (SSOT) -->
-  <script src="cancionero_db.js?v=4.2.1"></script>
-  <script src="playlist_db.js?v=4.2.1"></script>
-  <script src="reggaeton_db.js?v=4.2.1"></script>
-  <script src="faltantes_db.js?v=4.2.1"></script>
-  <script src="mix2000_db.js?v=4.2.1"></script>
-  <script src="karaoke_db.js?v=4.2.1"></script>
-  <script src="songsterr_db.js?v=4.2.1"></script>
-  <script src="jszip.min.js?v=4.2.1"></script>
-  <script src="pdf.min.js?v=4.2.1"></script>
-  <script src="libs/alphatab/alphaTab.min.js?v=4.2.1"></script>
-  <script src="libs/tv-nosleep.min.js?v=4.2.1"></script>
-  <script src="libs/tv-keepawake-media.js?v=4.2.1"></script>
-  <script src="libs/tv-qrcode.js?v=4.2.1"></script>
-  <!-- Motor Unificado de Sincronización Karaoke v4.0 (Palabra por palabra + Anticipación -0.50s) -->
-  <script src="karaokeTapCalibrator.js?v=4.2.1"></script>
+  <!-- Modal Cuenta y Emparejamiento TV (Código 6 dígitos / Google / Facebook / Email) -->
+  <div id="tv-account-modal" class="tv-share-modal" style="display:none;" aria-hidden="true">
+    <div class="tv-share-card" style="max-width:460px;">
+      <div class="tv-share-header">
+        <h3>☁️ Sincronizar Cancionero TV</h3>
+        <button id="btn-close-tv-account" class="tv-drawer-close" type="button" tabindex="0">✕</button>
+      </div>
+      <div id="tv-account-status" style="margin:10px 0; padding:8px 12px; border-radius:8px; background:rgba(30,41,59,0.8); font-size:13px; color:#cbd5e1;">Desconectado</div>
+      <div style="padding:12px; border-radius:10px; background:rgba(15,23,42,0.85); border:1px solid rgba(56,189,248,0.4); margin-bottom:10px;">
+        <div style="font-size:13px; color:#bae6fd; margin-bottom:6px;">📺 Vincular desde tu Móvil sin escribir contraseñas:</div>
+        <div id="tv-pairing-code-display" style="font-size:28px; font-weight:900; letter-spacing:6px; color:#38bdf8; text-align:center; padding:6px 0;">------</div>
+        <button type="button" id="btn-tv-generate-code" class="tv-share-action-btn" style="width:100%; background:#0284c7;">Generar Código de TV</button>
+      </div>
+      <div style="display:flex; gap:8px; margin-bottom:10px;">
+        <button type="button" id="btn-tv-google" class="tv-share-action-btn" style="flex:1; background:#1e3a8a;">🔵 Google</button>
+        <button type="button" id="btn-tv-facebook" class="tv-share-action-btn" style="flex:1; background:#1877f2;">📘 Facebook</button>
+      </div>
+      <details style="font-size:12px; color:#94a3b8;">
+        <summary style="cursor:pointer; color:#7dd3fc;">⚙️ Configuración Firebase (JSON)</summary>
+        <textarea id="input-tv-firebase-json" rows="3" style="width:100%; margin-top:6px; background:#0f172a; color:#f8fafc; border:1px solid #334155; border-radius:6px; padding:6px;"></textarea>
+        <button type="button" id="btn-tv-save-fb" class="tv-share-action-btn" style="width:100%; margin-top:6px; background:#0f766e;">Guardar Firebase</button>
+      </details>
+    </div>
+  </div>
+
+  <script src="cancionero_db.js?v=4.3.0"></script>
+  <script src="playlist_db.js?v=4.3.0"></script>
+  <script src="reggaeton_db.js?v=4.3.0"></script>
+  <script src="faltantes_db.js?v=4.3.0"></script>
+  <script src="mix2000_db.js?v=4.3.0"></script>
+  <script src="karaoke_db.js?v=4.3.0"></script>
+  <script src="songsterr_db.js?v=4.3.0"></script>
+  <script src="jszip.min.js?v=4.3.0"></script>
+  <script src="pdf.min.js?v=4.3.0"></script>
+  <script src="libs/alphatab/alphaTab.min.js?v=4.3.0"></script>
+  <script src="libs/tv-nosleep.min.js?v=4.3.0"></script>
+  <script src="libs/tv-keepawake-media.js?v=4.3.0"></script>
+  <script src="libs/tv-qrcode.js?v=4.3.0"></script>
+  <!-- Motor Unificado de Sincronización Karaoke v4.3.0 -->
+  <script src="karaokeTapCalibrator.js?v=4.3.0"></script>
+  <!-- Nube Multiplataforma Firebase Auth + Pairing TV + Firestore -->
+  <script src="cloudSync.js?v=4.3.0"></script>
   <!-- Motor de Tabs / Partitura Horizontal 6 Cuerdas (AlphaTab + Songsterr) -->
-  <script src="scoreSplitEngine.js?v=4.2.1"></script>
+  <script src="scoreSplitEngine.js?v=4.3.0"></script>
   <!-- Lógica y Controlador TV Universal Smart TV (LG, Samsung, Android, Sony, Hisense) -->
-  <script src="tv.js?v=4.2.1"></script>
+  <script src="tv.js?v=4.3.0"></script>
   <!-- YouTube IFrame API -->
   <script src="https://www.youtube.com/iframe_api" async defer></script>
 </body>

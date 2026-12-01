@@ -2229,6 +2229,17 @@ body.theme-paper-white .karaoke-word.karaoke-word-active {
   color: #7dd3fc;
 }
 
+.tv-btn-account {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: rgba(56, 189, 248, 0.5);
+  color: #e2e8f0;
+}
+.tv-btn-account.cloud-connected {
+  background: rgba(6, 78, 59, 0.55);
+  border-color: rgba(16, 185, 129, 0.8);
+  color: #a7f3d0;
+}
+
 .tv-btn-share:hover,
 .tv-btn-share:focus {
   background: #0284c7;

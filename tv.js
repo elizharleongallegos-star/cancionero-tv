@@ -295,39 +295,62 @@ function buildTvSongs(bookKey) {
 // solo se marcan fallas y se deja un registro para compartirlo al final.
 // ==============================================================
 var TV_MARKS_KEY = 'cancionero_song_marks_v1';
-var TV_V4_MARKS_SEED_FLAG = 'cancionero_tv_v41_marks_seeded_v2';
+var TV_V4_MARKS_SEED_FLAG = 'cancionero_tv_v43_marks_seeded_v1';
 var TV_V4_INITIAL_SEED_MARKS = {
   arpaviejas_hoy_he_vuelto_a_beber: { fav: true },
-  non_servium_el_imperio_del_mal: { fav: true },
+  non_servium_el_imperio_del_mal: { fav: true, badSync: true },
   ska_p_villancico: { fav: true },
-  mago_de_oz_alma: { fav: true },
+  mago_de_oz_alma: { fav: true, badSync: true },
   ozuna_siguelo_bailando: { fav: true },
   foreground_eclipse_obstruction_color_it_all_out: { fav: true },
-  la_polla_records_ellos_dicen_mierda: { badSync: true },
-  kaos_etiliko_hoy_es_mi_dia: { badSync: true },
-  arpaviejas_ahora_me_importa_una_mierda: { badSync: true },
-  envidia_kotxina_la_vida_no_me_da_la_cara: { badChord: true },
-  envidia_kotxina_maldita_mi_suerte: { badLyric: true, badSync: true },
-  envidia_kotxina_estado_policial: { badSync: true },
-  piperrak_basta_ya: { badSync: true },
+  zytokine_shadow_vision_con_syo: { fav: true, badLyric: true, badSync: true },
+  akatsuki_records_records_necromantic_acoustic_ver: { fav: true },
+  gritando_en_silencio_rutina_en_las_venas_feat_albertucho: { badChord: true, badLyric: true, badSync: true },
+  extremoduro_mi_voluntad: { badChord: true, badSync: true },
+  m2k_01: { badChord: true, badLyric: true, badSync: true },
+  m2k_02: { badChord: true, badSync: true },
+  m2k_07: { badChord: true, badSync: true },
+  m2k_10: { badChord: true, badSync: true },
+  m2k_15: { badChord: true, badSync: true },
+  m2k_27: { badChord: true, badSync: true },
   escuela_de_odio_gritos: { badLyric: true, badSync: true },
-  tronic_mateo: { badSync: true },
-  nina_pastori_valgame_dios: { badSync: true },
-  marea_entre_hormigones: { badSync: true },
-  extremoduro_puta: { badSync: true },
-  mago_de_oz_requiem: { badSync: true },
-  rakim_y_ken_y_down: { badSync: true },
-  ozuna_del_mar: { badSync: true },
-  gritando_en_silencio_rutina_en_las_venas_feat_albertucho: { badChord: true, badSync: true },
-  la_fuga_baja_por_diversion_con_el_drogas: { badSync: true },
-  mago_de_oz_el_arbol_de_la_noche_triste: { badSync: true },
-  mago_de_oz_suenos_dormidos: { badChord: true },
-  kachi_kachi_yama_ayakashi_song: { badSync: true },
-  foreground_eclipse_dear_are_you_getting_sober: { badSync: true },
+  paso_a_paso_que_no_que_no: { badLyric: true, badSync: true },
+  nina_pastori_valgame_dios: { badLyric: true, badSync: true },
+  extremoduro_desarraigo: { badLyric: true, badSync: true },
+  mago_de_oz_el_arbol_de_la_noche_triste: { badLyric: true, badSync: true },
   shinigiwa_satellite_magical_girl_magical_chen: { badLyric: true, badSync: true },
   shinigiwa_satellite_kansoku_polaris: { badLyric: true, badSync: true },
-  the_black_eyed_peas_meet_me_halfway: { badSync: true },
-  nsync_bye_bye_bye: { badSync: true }
+  zytokine_hundred_hundred_duovigintillion_arrows: { badLyric: true, badSync: true },
+  shakira_la_tortura: { badLyric: true, badSync: true },
+  kaos_etilico_su_falso_mundo: { badTab: true, badSync: true },
+  mago_de_oz_el_que_quiera_entender_que_entienda: { badTab: true },
+  electroduende_salgo_a_ver_la_calle: { badTab: true },
+  elektroduendes_salgo_a_la_calle: { badTab: true },
+  mago_de_oz_diabulus_in_musica: { badTab: true },
+  la_polla_records_ellos_dicen_mierda: { badSync: true },
+  arpaviejas_ahora_me_importa_una_mierda: { badSync: true },
+  reincidentes_carmen: { badSync: true },
+  reincidentes_hablando_con_mi_cerebro: { badSync: true },
+  envidia_kotxina_miseria_maldita: { badSync: true },
+  envidia_kotxina_polka_miseria: { badSync: true },
+  los_muertos_de_cristo_los_gritos_del_silencio_pt_2: { badSync: true },
+  non_servium_nuestra_cruz: { badSync: true },
+  envidia_kotxina_la_vida_no_me_da_la_cara: { badSync: true },
+  envidia_kotxina_maldita_mi_suerte: { badSync: true },
+  envidia_kotxina_estado_policial: { badSync: true },
+  piperrak_basta_ya: { badSync: true },
+  tronic_mateo: { badSync: true },
+  marea_entre_hormigones: { badSync: true },
+  extremoduro_puta: { badSync: true },
+  mago_de_oz_la_costa_del_silencio: { badSync: true },
+  mago_de_oz_la_cantata_del_diablo_missit_me_dominus: { badSync: true },
+  kachi_kachi_yama_ayakashi_song: { badSync: true },
+  konsumo_respeto_una_nueva_vida: { badSync: true },
+  elektroduendes_la_celda_de_la_tortura: { badSync: true },
+  extremoduro_stand_by: { badSync: true },
+  extremoduro_deltoya: { badSync: true },
+  shakira_estoy_aqui: { badSync: true },
+  shakira_las_de_la_intuicion: { badSync: true }
 };
 tvState.songMarks = {};
 tvState.markFilter = 'all'; // 'all', 'fav', 'badChord', 'badLyric', 'badSync', 'badTab', 'errors'
@@ -398,7 +421,15 @@ function loadTvSongMarks() {
     tvState.songMarks = {};
   }
   seedTvV4ReportedMarksIfNeeded();
-  tvState.markFilter = tvHasActiveErrorMarks() ? 'errors' : 'all';
+  var tvFirstOpenKey = 'cancionero_tv_v43_first_open_shown';
+  var isFirstOpenV43 = false;
+  try {
+    if (!localStorage.getItem(tvFirstOpenKey)) {
+      localStorage.setItem(tvFirstOpenKey, '1');
+      isFirstOpenV43 = true;
+    }
+  } catch (_) {}
+  tvState.markFilter = (isFirstOpenV43 && tvHasActiveErrorMarks()) ? 'errors' : 'all';
 }
 
 function saveTvSongMarks() {
@@ -1549,17 +1580,28 @@ function renderTvWordSheet(song, renderBox) {
 }
 
 function buildTvKaraokeData(song) {
-  var useDbEntry = !(tvState.showingSpanish && song.spanishVersion && Array.isArray(song.spanishVersion.pages));
   var activeVid = tvState.currentVideoId || '';
   var dbEntry = null;
-  if (useDbEntry) {
-    if (activeVid && window.STANDALONE_KARAOKE_BY_VID && window.STANDALONE_KARAOKE_BY_VID[activeVid]) {
-      dbEntry = window.STANDALONE_KARAOKE_BY_VID[activeVid];
-    } else if (window.STANDALONE_KARAOKE) {
-      dbEntry = window.STANDALONE_KARAOKE[song.karaokeLookupId || song.id] ||
-                window.STANDALONE_KARAOKE[song.id] ||
-                (song.playlistIndex ? window.STANDALONE_KARAOKE[String(song.playlistIndex)] : null) ||
-                null;
+  if (activeVid && window.STANDALONE_KARAOKE_BY_VID && window.STANDALONE_KARAOKE_BY_VID[activeVid]) {
+    dbEntry = window.STANDALONE_KARAOKE_BY_VID[activeVid];
+  } else if (window.STANDALONE_KARAOKE) {
+    dbEntry = window.STANDALONE_KARAOKE[song.karaokeLookupId || song.id] ||
+              window.STANDALONE_KARAOKE[song.id] ||
+              (song.playlistIndex ? window.STANDALONE_KARAOKE[String(song.playlistIndex)] : null) ||
+              null;
+  }
+
+  if (tvState.showingSpanish && song.spanishVersion && Array.isArray(song.spanishVersion.pages) && song.spanishVersion.pages.length > 0 && dbEntry && typeof window.mapKaraokeTimingToTranslation === 'function') {
+    var translatedTimed = window.mapKaraokeTimingToTranslation(dbEntry, song.spanishVersion.pages, {
+      isChordFn: isLikelyChordLine,
+      isHeaderFn: isTvSectionHeaderLine
+    });
+    if (translatedTimed) {
+      return {
+        sourceLabel: 'Sincronizado (' + (translatedTimed.s || 'Trad 🇪🇸') + ')',
+        hasTimedSource: true,
+        rawK: translatedTimed
+      };
     }
   }
 
@@ -3610,3 +3652,83 @@ function setTvSongLanguage(useSpanish) {
   showTvToast(target ? '🇪🇸 Mostrando versión traducida al español' : '🌐 Mostrando versión en idioma original', 1600);
   logTvAction('tv_language_toggled', { showingSpanish: target });
 }
+
+(function bindTvAccountUI() {
+  var modal = document.getElementById('tv-account-modal');
+  var btnOpen = document.getElementById('btn-tv-account');
+  var btnClose = document.getElementById('btn-close-tv-account');
+  var statusEl = document.getElementById('tv-account-status');
+  var codeEl = document.getElementById('tv-pairing-code-display');
+  var btnGenCode = document.getElementById('btn-tv-generate-code');
+
+  function refreshTvAccount() {
+    var mgr = window.CloudSyncManager;
+    if (!mgr) return;
+    var st = mgr.getPublicStatus();
+    if (statusEl) statusEl.textContent = st.statusText;
+    if (codeEl && st.tvCode) codeEl.textContent = st.tvCode;
+  }
+
+  if (window.CloudSyncManager) {
+    window.CloudSyncManager.onStateChange = refreshTvAccount;
+    if (typeof saveTvSongMarks === 'function') {
+      var _origSaveTvMarks = saveTvSongMarks;
+      saveTvSongMarks = function () {
+        _origSaveTvMarks();
+        if (window.CloudSyncManager) window.CloudSyncManager.schedulePush();
+      };
+    }
+  }
+  window.onCloudMarksUpdated = function () {
+    loadTvSongMarks();
+    if (tvState.currentSong && typeof updateTvMarksBarUI === 'function') updateTvMarksBarUI(tvState.currentSong);
+    if (typeof renderTvSongList === 'function') renderTvSongList();
+  };
+  window.onCloudEditsUpdated = function () {
+    if (typeof renderCurrentTvSheet === 'function') renderCurrentTvSheet();
+  };
+
+  if (btnOpen && modal) {
+    btnOpen.addEventListener('click', function () {
+      refreshTvAccount();
+      modal.style.display = 'flex';
+      modal.setAttribute('aria-hidden', 'false');
+    });
+  }
+  if (btnClose && modal) {
+    btnClose.addEventListener('click', function () {
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden', 'true');
+    });
+  }
+  if (btnGenCode) {
+    btnGenCode.addEventListener('click', async function () {
+      try {
+        var code = await window.CloudSyncManager.startTvPairingSession();
+        if (codeEl) codeEl.textContent = code;
+        refreshTvAccount();
+      } catch (err) {
+        showTvToast(err && err.message ? err.message : 'Configura Firebase primero', 2800);
+      }
+    });
+  }
+  var bG = document.getElementById('btn-tv-google');
+  if (bG) bG.addEventListener('click', function () {
+    window.CloudSyncManager.loginWithProvider('google').catch(function (e) { showTvToast(e.message || 'Error', 2500); });
+  });
+  var bF = document.getElementById('btn-tv-facebook');
+  if (bF) bF.addEventListener('click', function () {
+    window.CloudSyncManager.loginWithProvider('facebook').catch(function (e) { showTvToast(e.message || 'Error', 2500); });
+  });
+  var bS = document.getElementById('btn-tv-save-fb');
+  if (bS) bS.addEventListener('click', async function () {
+    try {
+      var raw = (document.getElementById('input-tv-firebase-json') || {}).value || '';
+      await window.CloudSyncManager.saveFirebaseConfig(JSON.parse(raw));
+      showTvToast('✅ Firebase TV conectado', 2200);
+      refreshTvAccount();
+    } catch (e) {
+      showTvToast('JSON inválido: ' + (e.message || e), 2600);
+    }
+  });
+})();

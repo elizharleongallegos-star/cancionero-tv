@@ -461,20 +461,31 @@ class KaraokeSyncController {
         const effectiveTime = Math.max(0, (Number(rawCurrentTimeSec) || 0) + (Number(this.globalOffsetSec) || 0));
         let activeIdx = -1;
 
-        // Anticipación de lectura clara: 0.45s línea y 0.26s palabra para que cada palabra se alumbre antes de cantarse
-        const WORD_LEAD_SEC = 0.26;
-        const LINE_LEAD_SEC = 0.45;
+        // Anticipación de lectura clara: 0.72s línea y 0.40s palabra para que cada palabra se alumbre justo antes de cantarse
+        const WORD_LEAD_SEC = 0.40;
+        const LINE_LEAD_SEC = 0.72;
+        const cantables = this.lines.filter(l => l.cantable);
 
-        for (let i = 0; i < this.lines.length; i++) {
-            const line = this.lines[i];
-            if (!line.cantable) continue;
-            if (effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= line.end + 0.15) {
+        for (let ci = 0; ci < cantables.length; ci++) {
+            const line = cantables[ci];
+            const nextLine = ci + 1 < cantables.length ? cantables[ci + 1] : null;
+            // Si la siguiente línea ya entró en su ventana de anticipación y la actual está cerrando (< 0.25s para terminar), avanzar sin demora
+            const nextEntering = nextLine && effectiveTime >= (nextLine.start - LINE_LEAD_SEC) && effectiveTime >= (line.end - 0.22);
+            if (!nextEntering && effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= line.end + 0.15) {
                 activeIdx = line.index;
                 break;
             }
         }
 
-        // Mantener brevemente resaltado entre pausas cortas (<1.8s)
+        // Mantener brevemente resaltado entre pausas cortas (<1.8s), sin bloquear el inicio anticipado del verso siguiente
+        let upcomingIdx = -1;
+        for (let ci = 0; ci < cantables.length; ci++) {
+            const line = cantables[ci];
+            if (line.start > effectiveTime && line.start - effectiveTime <= 2.4 && line.index !== activeIdx) {
+                upcomingIdx = line.index;
+                break;
+            }
+        }
         if (activeIdx === -1) {
             for (let i = this.lines.length - 1; i >= 0; i--) {
                 const line = this.lines[i];
@@ -490,7 +501,7 @@ class KaraokeSyncController {
         const chordRows = this.containerEl.querySelectorAll('.karaoke-chord-row[data-next-lyric]');
         chordRows.forEach(cEl => {
             const nextIdx = parseInt(cEl.dataset.nextLyric, 10);
-            cEl.classList.toggle('karaoke-chord-active', activeIdx !== -1 && nextIdx === activeIdx);
+            cEl.classList.toggle('karaoke-chord-active', (activeIdx !== -1 && nextIdx === activeIdx) || (upcomingIdx !== -1 && nextIdx === upcomingIdx));
         });
 
         const nodes = this.containerEl.querySelectorAll('.karaoke-node[data-line-index]');
@@ -499,10 +510,12 @@ class KaraokeSyncController {
             const lineObj = this.lines[idx];
             const isPast = activeIdx !== -1 && idx < activeIdx;
             const isCurrent = idx === activeIdx;
+            const isUpcoming = !isCurrent && idx === upcomingIdx;
 
             el.classList.toggle('karaoke-active-line', isCurrent);
             el.classList.toggle('active', isCurrent);
             el.classList.toggle('past', isPast);
+            el.classList.toggle('karaoke-upcoming-line', isUpcoming);
 
             const wordSpans = el.querySelectorAll('.karaoke-word');
             if (isCurrent && lineObj && Array.isArray(lineObj.words)) {
@@ -512,7 +525,7 @@ class KaraokeSyncController {
                     if (!w) continue;
                     const prevW = wIdx > 0 ? lineObj.words[wIdx - 1] : null;
                     const triggerSec = prevW
-                        ? Math.max(prevW.start + 0.06, w.start - WORD_LEAD_SEC)
+                        ? Math.max(prevW.start + 0.05, w.start - WORD_LEAD_SEC)
                         : Math.max(0, w.start - WORD_LEAD_SEC);
                     if (effectiveTime >= triggerSec) {
                         activeW = wIdx;
@@ -521,9 +534,11 @@ class KaraokeSyncController {
                 wordSpans.forEach((span, wIdx) => {
                     const isWAct = wIdx === activeW;
                     const isWPast = activeW > -1 && wIdx < activeW;
+                    const isWNext = (wIdx === activeW + 1) && (effectiveTime >= ((lineObj.words[wIdx] && lineObj.words[wIdx].start || 0) - 0.95));
                     span.classList.toggle('karaoke-word-active', isWAct);
                     span.classList.toggle('active-word', isWAct);
                     span.classList.toggle('past-word', isWPast);
+                    span.classList.toggle('karaoke-word-next', !isWAct && !isWPast && isWNext);
                 });
 
                 if (this.lastActiveIndex !== activeIdx || forceScroll) {
@@ -533,9 +548,10 @@ class KaraokeSyncController {
                     } catch (_) {}
                 }
             } else {
-                wordSpans.forEach(span => {
+                wordSpans.forEach((span, wIdx) => {
                     span.classList.remove('karaoke-word-active', 'active-word');
                     span.classList.toggle('past-word', isPast);
+                    span.classList.toggle('karaoke-word-next', isUpcoming && wIdx === 0);
                 });
             }
         });
@@ -619,10 +635,108 @@ class KaraokeSyncController {
     }
 }
 
+function mapKaraokeTimingToTranslation(dbEntry, translatedPages, opts = {}) {
+    const rawList = (dbEntry && (Array.isArray(dbEntry.l) ? dbEntry.l : dbEntry.lines)) || [];
+    const timedLyrics = rawList.filter(t => Array.isArray(t) && Number(t[2]) === 0 && !isNaN(Number(t[0])));
+    if (!timedLyrics.length || !Array.isArray(translatedPages) || !translatedPages.length) return null;
+
+    const isChordFn = typeof opts.isChordFn === 'function' ? opts.isChordFn : (() => false);
+    const isHeaderFn = typeof opts.isHeaderFn === 'function' ? opts.isHeaderFn : (s => /^\[.*\]$/.test(s));
+
+    const docItems = [];
+    for (let p = 0; p < translatedPages.length; p++) {
+        const page = translatedPages[p];
+        const lines = Array.isArray(page) ? page : ((page && page.lines) || []);
+        for (let i = 0; i < lines.length; i++) {
+            const rawItem = lines[i];
+            const txt = (typeof rawItem === 'string' ? rawItem : (rawItem && rawItem.text) || '').trim();
+            if (!txt) continue;
+            const lt = rawItem && typeof rawItem === 'object' ? rawItem.lineType : '';
+            const isTab = lt === 'tab';
+            const isChord = isTab || lt === 'chords' || (rawItem && rawItem.red) || isChordFn(txt);
+            const isHeader = !isChord && (lt === 'header' || isHeaderFn(txt));
+            docItems.push({ code: isChord ? 1 : (isHeader ? 2 : 0), text: txt });
+        }
+    }
+
+    const transLyricIdxs = [];
+    docItems.forEach((it, idx) => { if (it.code === 0) transLyricIdxs.push(idx); });
+    const K = transLyricIdxs.length;
+    const N = timedLyrics.length;
+    if (K === 0) return null;
+
+    let prevS = -1;
+    const mappedTimes = new Map();
+    for (let li = 0; li < K; li++) {
+        let s, e;
+        if (K === N) {
+            s = Number(timedLyrics[li][0]) || 0;
+            e = Number(timedLyrics[li][1]) || (s + 2.4);
+        } else {
+            const pos = K === 1 ? 0 : (li / (K - 1)) * (N - 1);
+            const i0 = Math.floor(pos);
+            const i1 = Math.min(N - 1, Math.ceil(pos));
+            const frac = pos - i0;
+            const s0 = Number(timedLyrics[i0][0]) || 0;
+            const s1 = Number(timedLyrics[i1][0]) || s0;
+            const e0 = Number(timedLyrics[i0][1]) || (s0 + 2.4);
+            const e1 = Number(timedLyrics[i1][1]) || (s1 + 2.4);
+            s = s0 + (s1 - s0) * frac;
+            e = e0 + (e1 - e0) * frac;
+        }
+        if (prevS >= 0 && s < prevS + 0.08) s = prevS + 0.08;
+        const txt = docItems[transLyricIdxs[li]].text;
+        const minEnd = s + Math.max(0.55, Math.min(3.0, txt.length * 0.045));
+        if (e < minEnd) e = minEnd;
+        s = +s.toFixed(1);
+        e = +e.toFixed(1);
+        prevS = s;
+
+        const words = txt.split(/\s+/).filter(Boolean);
+        const weights = words.map(w => Math.max(1.5, w.replace(/[^\p{L}\p{N}]/gu, '').length * 0.72 + 1.0));
+        const totW = weights.reduce((a, b) => a + b, 0) || words.length || 1;
+        const span = Math.max(0.4, e - s);
+        let acc = 0;
+        const wStarts = words.map((_, wi) => {
+            const ws = +(s + (acc / totW) * span).toFixed(2);
+            acc += weights[wi];
+            return ws;
+        });
+        mappedTimes.set(transLyricIdxs[li], { s, e, wStarts });
+    }
+
+    const outTuples = [];
+    for (let idx = 0; idx < docItems.length; idx++) {
+        const it = docItems[idx];
+        if (it.code === 0) {
+            const mt = mappedTimes.get(idx);
+            outTuples.push([mt.s, mt.e, 0, it.text, mt.wStarts]);
+        } else {
+            let nextS = null;
+            for (let f = idx + 1; f < docItems.length; f++) {
+                if (mappedTimes.has(f)) { nextS = mappedTimes.get(f).s; break; }
+            }
+            let prevE = null;
+            for (let b = idx - 1; b >= 0; b--) {
+                if (mappedTimes.has(b)) { prevE = mappedTimes.get(b).e; break; }
+            }
+            const anchor = nextS !== null ? Math.max(0, +(nextS - 0.05).toFixed(1)) : (prevE !== null ? +(prevE + 0.1).toFixed(1) : 0);
+            outTuples.push([anchor, anchor, it.code, it.text]);
+        }
+    }
+
+    return {
+        d: dbEntry.d || 210,
+        s: (dbEntry.s || 'Sync') + ' (🇪🇸 Trad)',
+        l: outTuples
+    };
+}
+
 if (typeof window !== 'undefined') {
     window.KaraokeSyncController = KaraokeSyncController;
     window.VoiceKaraokeMatcher = VoiceKaraokeMatcher;
+    window.mapKaraokeTimingToTranslation = mapKaraokeTimingToTranslation;
 }
 if (typeof module !== 'undefined' && module.exports) {
-    module.exports = { KaraokeSyncController, VoiceKaraokeMatcher };
+    module.exports = { KaraokeSyncController, VoiceKaraokeMatcher, mapKaraokeTimingToTranslation };
 }

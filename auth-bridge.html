@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autenticación · Cancionero</title>
+  <style>
+    body { background:#0b1120; color:#e2e8f0; font-family:system-ui,-apple-system,sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; padding:20px; text-align:center; }
+    .card { background:#111827; border:1px solid #334155; border-radius:16px; padding:24px; max-width:380px; width:100%; box-shadow:0 10px 30px rgba(0,0,0,0.45); }
+    .btn { margin-top:14px; padding:12px 18px; border-radius:10px; border:0; background:#2563eb; color:#fff; font-weight:700; font-size:15px; cursor:pointer; width:100%; }
+    .muted { color:#94a3b8; font-size:13px; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🎸 Cancionero Móvil</h2>
+    <p id="msg">Conectando con tu proveedor de cuenta...</p>
+    <button id="btn-retry" class="btn" style="display:none;">Continuar a la App</button>
+    <p class="muted" id="sub"></p>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script>
+    (async function () {
+      const qs = new URLSearchParams(location.search);
+      const msgEl = document.getElementById('msg');
+      const subEl = document.getElementById('sub');
+      const btnRetry = document.getElementById('btn-retry');
+      try {
+        const cfgRaw = qs.get('cfg') || sessionStorage.getItem('cancionero_auth_cfg');
+        const providerName = qs.get('provider') || sessionStorage.getItem('cancionero_auth_prov') || 'google';
+        const redirectScheme = qs.get('redirect') || sessionStorage.getItem('cancionero_auth_redir') || 'cancionero://auth';
+        if (!cfgRaw) throw new Error('Falta configuración de Firebase.');
+        sessionStorage.setItem('cancionero_auth_cfg', cfgRaw);
+        sessionStorage.setItem('cancionero_auth_prov', providerName);
+        sessionStorage.setItem('cancionero_auth_redir', redirectScheme);
+
+        const cfg = JSON.parse(cfgRaw);
+        const app = firebase.apps.length ? firebase.apps[0] : firebase.initializeApp(cfg);
+        const auth = firebase.auth();
+
+        const redirRes = await auth.getRedirectResult().catch(() => null);
+        if (redirRes && redirRes.credential) {
+          const idTok = redirRes.credential.idToken || '';
+          const accTok = redirRes.credential.accessToken || '';
+          const target = `${redirectScheme}?provider=${encodeURIComponent(providerName)}&idToken=${encodeURIComponent(idTok)}&accessToken=${encodeURIComponent(accTok)}`;
+          msgEl.textContent = '¡Sesión verificada! Volviendo a Cancionero Móvil...';
+          btnRetry.style.display = 'inline-block';
+          btnRetry.onclick = () => { location.href = target; };
+          location.href = target;
+          return;
+        }
+
+        const provider = providerName === 'facebook'
+          ? new firebase.auth.FacebookAuthProvider()
+          : new firebase.auth.GoogleAuthProvider();
+        msgEl.textContent = `Abriendo inicio con ${providerName === 'facebook' ? 'Facebook' : 'Google'}...`;
+        await auth.signInWithRedirect(provider);
+      } catch (err) {
+        msgEl.textContent = 'No se pudo completar el inicio de sesión';
+        subEl.textContent = (err && err.message) || String(err);
+      }
+    })();
+  </script>
+</body>
+</html>

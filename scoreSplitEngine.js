@@ -244,6 +244,23 @@
     return parseLiveAsciiTabToBars(chunks.join('\n\n'));
   }
 
+  const MIDI_NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+  function midiNumToAlphaPitch(m) {
+    const n = Number(m);
+    if (!isFinite(n)) return 'E4';
+    const note = MIDI_NOTE_NAMES[((Math.round(n) % 12) + 12) % 12];
+    const oct = Math.floor(Math.round(n) / 12) - 1;
+    return `${note}${oct}`;
+  }
+
+  function expandAudioTabToAlphaTex(atObj) {
+    if (!atObj || !Array.isArray(atObj.u) || !Array.isArray(atObj.seq) || atObj.seq.length === 0) return null;
+    const tnArr = Array.isArray(atObj.tn) && atObj.tn.length === 6 ? atObj.tn : [64, 59, 55, 50, 45, 40];
+    const tuningStr = tnArr.map(midiNumToAlphaPitch).join(' ');
+    const bars = atObj.seq.map(idx => atObj.u[idx] || 'r.1');
+    return `\\tempo 120\n\\tuning ${tuningStr}\n.\n${bars.join(' | ')}`;
+  }
+
   function getSongScoreInfo(song) {
     if (!song) return null;
     const sidKey = song.karaokeLookupId || song.id;
@@ -252,13 +269,16 @@
     const liveTabBars = extractLiveEditedTabBarsFromSong(song);
     const hasLiveEditorTab = liveTabBars.length > 0;
     const hasRealGp = !!(meta && meta.gpTex);
-    const hasAsciiRiff = !!(meta && meta.tex);
+    const asciiBarsCount = meta && meta.tex ? (meta.tex.match(/\|/g) || []).length : 0;
+    const hasAudioTab = !!(meta && meta.at && Array.isArray(meta.at.u) && Array.isArray(meta.at.seq) && meta.at.seq.length > 0);
+    const hasAsciiRiff = !!(meta && meta.tex && (!hasAudioTab || asciiBarsCount >= 24));
+    const preferAudioTab = !!(meta && meta.preferAudioTab && hasAudioTab);
     const songsterrId = meta && meta.sid ? meta.sid : null;
     const songsterrUrl = songsterrId ? `https://www.songsterr.com/a/wa/song?id=${songsterrId}` : null;
     const searchPattern = encodeURIComponent(`${song.artist || ''} ${song.title || ''}`.trim());
     const songsterrSearchUrl = `https://www.songsterr.com/?pattern=${searchPattern}`;
 
-    const hasLocalRealTab = hasCustom || hasLiveEditorTab || hasRealGp || hasAsciiRiff;
+    const hasLocalRealTab = hasCustom || hasLiveEditorTab || hasRealGp || hasAsciiRiff || hasAudioTab;
     const hasAnyRealTab = hasLocalRealTab || !!songsterrUrl;
 
     const gpOffsetSec = (meta && meta.gpOffsetSec != null)
@@ -276,6 +296,7 @@
       hasLiveEditorTab,
       liveTabBars,
       hasRealGp,
+      preferAudioTab,
       gpTex: hasRealGp ? meta.gpTex : null,
       gpTrack: (meta && Number(meta.gpTrack)) || 0,
       onsetSec: gpOffsetSec,
@@ -285,6 +306,8 @@
       hasAsciiRiff,
       tabTex: hasAsciiRiff ? meta.tex : null,
       tabStartSec: (meta && Number(meta.tabStartSec)) || gpOffsetSec,
+      hasAudioTab,
+      audioTex: hasAudioTab ? expandAudioTabToAlphaTex(meta.at) : null,
       songsterrId,
       songsterrUrl,
       songsterrSearchUrl,
@@ -311,12 +334,17 @@
     const active = mgr.isPanelOpen || mgr.isNativeSplitOpen;
 
     for (const btn of btns) {
-      if (!info) {
-        btn.style.display = 'none';
+      if (!info || !info.hasAnyRealTab) {
+        btn.style.display = 'inline-flex';
         btn.classList.remove('active', 'has-gp-sync');
+        btn.classList.add('no-tab-unavailable');
+        const lbl = btn.querySelector('.score-pill-label-text') || (btn.id === 'btn-toggle-score-panel' ? document.getElementById('score-pill-label') : null);
+        if (lbl) lbl.textContent = 'Sin Tab';
+        btn.title = 'Sin tablatura disponible para esta canción';
         continue;
       }
       btn.style.display = 'inline-flex';
+      btn.classList.remove('no-tab-unavailable');
       btn.classList.toggle('active', active);
       btn.classList.toggle('has-gp-sync', info.hasAnyRealTab);
       const lbl = btn.querySelector('.score-pill-label-text') || (btn.id === 'btn-toggle-score-panel' ? document.getElementById('score-pill-label') : null);
@@ -970,7 +998,7 @@
     }
 
     // 3. Partitura Guitar Pro real multipista validada (real_gp_alphatex.json)
-    if (info.hasRealGp && info.gpTex) {
+    if (info.hasRealGp && info.gpTex && !info.preferAudioTab) {
       mgr.currentScoreMode = 'realGp';
       mgr.currentBaseOnsetSec = info.gpOffsetSec || info.onsetSec || 0;
       mgr.currentTempoScale = info.gpTempoScale || 1.0;
@@ -1001,8 +1029,8 @@
       return;
     }
 
-    // 4. Tab ASCII real de 6 cuerdas del Cancionero (mínimo 4 compases, sin bucle artificial)
-    if (info.hasAsciiRiff && info.tabTex) {
+    // 4. Tab ASCII sustancial del Cancionero (>= 24 compases reales)
+    if (info.hasAsciiRiff && info.tabTex && !info.preferAudioTab) {
       mgr.currentScoreMode = 'asciiRiff';
       mgr.currentBaseOnsetSec = info.gpOffsetSec || info.tabStartSec || 0;
       mgr.currentTempoScale = info.gpTempoScale || 1.0;
@@ -1014,6 +1042,31 @@
         mgr.lastLoadedKey = loadKey;
         mgr.renderedTimeline = null;
         api.tex(info.tabTex, [0]);
+        const scroller = document.getElementById('score-scroll-container');
+        if (scroller) scroller.scrollLeft = 0;
+      }
+      startSyncTicker();
+      updateToggleButtonForSong(song);
+      return;
+    }
+
+    // 5. Tablatura 6 Cuerdas Completa transcrita desde Audio YT (922 canciones, compás exacto 2.0s)
+    if (info.hasAudioTab && info.audioTex) {
+      mgr.currentScoreMode = 'audioTab';
+      mgr.currentBaseOnsetSec = 0;
+      mgr.currentTempoScale = 1.0;
+      mgr.currentLoopRiff = false;
+      mgr.activeTrackIdx = 0;
+      const loadKey = `audiotab:${song.id}:${info.audioTex.length}`;
+      if (badge) badge.textContent = '🎸 Tab (Audio YT)';
+      if (mgr.lastLoadedKey !== loadKey) {
+        mgr.lastLoadedKey = loadKey;
+        mgr.renderedTimeline = null;
+        const trackSel = document.getElementById('score-track-select');
+        const btnTrackCycle = document.getElementById('btn-score-track-cycle');
+        if (trackSel) trackSel.style.display = 'none';
+        if (btnTrackCycle) btnTrackCycle.style.display = 'none';
+        api.tex(info.audioTex, [0]);
         const scroller = document.getElementById('score-scroll-container');
         if (scroller) scroller.scrollLeft = 0;
       }
