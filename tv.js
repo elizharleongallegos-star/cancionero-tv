@@ -1812,6 +1812,15 @@ async function renderTvPdfSheet(song, renderBox) {
   var pageNum = resolved.pageNum;
   var totalPages = resolved.totalPages;
 
+  // Cancioneros sin PDF original (ej. Mix 2000 proviene de .docx): mostrar hoja Word continua en vez de fallar
+  if (!/\.pdf$/i.test(String(pdfFile || ''))) {
+    var navNoPdf = document.getElementById('tv-page-nav');
+    if (navNoPdf) navNoPdf.style.display = 'none';
+    renderTvWordSheet(song, renderBox);
+    showTvToast('📝 Esta canción no tiene PDF original; se muestra la hoja Word.', 2500);
+    return;
+  }
+
   // Barra de navegación de páginas en modo PDF (activa y sincronizada)
   var pageNav = document.getElementById('tv-page-nav');
   var indicator = document.getElementById('tv-page-indicator');

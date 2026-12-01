@@ -534,6 +534,19 @@ body.sidebar-collapsed .tv-sidebar {
   box-shadow: 0 0 10px rgba(245, 158, 11, 0.35);
 }
 
+/* 5 cancioneros: "Todos" a ancho completo + grilla simétrica 2x2 */
+#tv-book-all { grid-column: 1 / -1; }
+
+.tv-book-m2k.active {
+  background: #2a0b3b;
+  border-color: #c084fc;
+  box-shadow: 0 0 10px rgba(192, 132, 252, 0.35);
+}
+.tv-book-btn.tv-book-m2k .book-count {
+  color: #c084fc;
+  background: rgba(192, 132, 252, 0.14);
+}
+
 .book-name {
   font-size: 12px;
   font-weight: 700;
