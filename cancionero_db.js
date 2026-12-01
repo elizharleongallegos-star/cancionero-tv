@@ -1,4 +1,4 @@
-// Base de datos principal SSoT v4.3.0 — Cancionero Principal limpio y verificado
+// Base de datos principal SSoT v4.3.1 — Cancionero Principal limpio y verificado (Tanda 1)
 window.STANDALONE_SONGS = [
   {
     "id": "desakato_la_cura",
@@ -8828,7 +8828,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "cuantos más  van a quedar",
+          "text": "cuántos más van a quedar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -8840,13 +8840,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Cuanto viviremos",
+          "text": "Cuánto viviremos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "cuanto tiempo moriremos",
+          "text": "cuánto tiempo moriremos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -8882,19 +8882,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Cuato dolor habra que ver",
+          "text": "Cuánto dolor habrá que ver",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "cuantos golpes resivir",
+          "text": "cuántos golpes recibir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "cuanta gente tendrá que morir",
+          "text": "cuánta gente tendrá que morir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9038,7 +9038,61 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "amén y amenudo llueve.",
+          "text": "amén y a menudo llueve.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Mogollón de gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "vive tristemente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y van a morir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "democráticamente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y yo, y yo, no quiero callarme",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La moral prohíbe, que nadie proteste",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ellos dicen mierda y nosotros amén, amén, amén",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -13976,9 +14030,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Do",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Diputadas senadores trabajando para el pueblo se han llenado",
@@ -13988,12 +14042,12 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Re",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "Los bols de dinero",
+          "text": "Los bolsillos de dinero",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14006,9 +14060,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Do",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Accionistas y banqueros laborando con esmero roban el sudor",
@@ -14035,19 +14089,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Obispos en competencia generales reunidos",
+          "text": "Obispos en conferencia generales reunidos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Reyes post modernos y aristocratas cretinos",
+          "text": "Reyes post modernos y aristócratas cretinos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Periodistas corrompidos viejos cuetes carcomidos",
+          "text": "Periodistas corrompidos viejos buitres carcomidos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14065,7 +14119,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Es de interes para todos que la mayoria siga",
+          "text": "Es de interés para todos que la mayoría siga",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14077,7 +14131,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Como puede hacer el pobre que quiere vivir descente",
+          "text": "Cómo puede hacer el pobre que quiere vivir decente",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14131,7 +14185,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Esta es mi nacion, estoy atrapado aquí.",
+          "text": "Esta es mi nación, estoy atrapado aquí.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en mi ciudad, aquí estoy atrapado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Esta es mi nación, estoy atrapado aquí.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14149,7 +14215,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Es de interes para todos que la mayoria siga",
+          "text": "Es de interés para todos que la mayoría siga",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14161,7 +14227,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Como puede hacer el pobre que quiere vivir descente",
+          "text": "Cómo puede hacer el pobre que quiere vivir decente",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14189,6 +14255,30 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "ESTOY HASTA LOS HUEVOS DE TODA ESTA PUTA GENTE",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ESTOY HASTA LOS HUEVOS NUNCA TIENEN SUFICIENTE",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ESTOY HASTA LOS HUEVOS DE TODA ESTA PUTA GENTE",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ESTOY HASTA LOS HUEVOS NUNCA TIENEN SUFICIENTE",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "ESTOY HASTA LOS HUEVOS DE TODA ESTA PUTA GENTE",
@@ -14640,8 +14730,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(Guitarras): Sol, La#, Do (X2)",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -14663,7 +14753,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y el silencio se ha hecho dueño de la situación, ke marrón!",
+          "text": "Y el silencio se ha hecho dueño de la situación, ¡qué marrón!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14681,7 +14771,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Parecía que el royo iba pa largo",
+          "text": "Parecía que el rollo iba pa largo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14760,8 +14850,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(Sólo las guitarras): Sol, La#, Do (X4)",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -14831,10 +14921,58 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:… X2",
+          "text": "CORO (x2):",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Hablar, de qué vamos a hablar, el juego se acabó",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y una vez terminado no parece ni real",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de qué vamos a hablar, aquí no hay nada más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hagamos otra cosa o me vuelvo para el bar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hablar, de qué vamos a hablar, el juego se acabó",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y una vez terminado no parece ni real",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de qué vamos a hablar, aquí no hay nada más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hagamos otra cosa o me vuelvo para el bar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -14844,9 +14982,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(En la segunda repetición, entra una 2ª voz):",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -23580,7 +23718,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "a mantel de la cerveza a mantel de la quimera",
+          "text": "Amante de la cerveza, amante de la quimera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -41875,10 +42013,34 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "CORO (x2):",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "Medio mundo se pasa la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sufriendo los golpes, miseria maldita",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mientras que el otro medio mundo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Se lava las manos en agua bendita",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Medio mundo se pasa la vida",
@@ -41959,10 +42121,34 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "CORO (x2):",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "Medio mundo se pasa la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sufriendo los golpes, miseria maldita",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mientras que el otro medio mundo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Se lava las manos en agua bendita",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Medio mundo se pasa la vida",
@@ -42384,10 +42570,112 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Acordes:",
+          "text": "G5        C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mala vida Perra vida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "A5      F5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "le ha robado el korazon",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5        C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Una aguja envenenada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5        F5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "un estoke matador",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5        C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mala vida Perra vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5      F5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "le ha robado el korazon",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5        C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Una aguja envenenada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5        F5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "un estoke matador",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Acordes:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         },
         {
           "text": "A5 F5 C5 G5",
@@ -46865,7 +47153,7 @@ window.STANDALONE_SONGS = [
     "pdfPages": [
       130
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=HravJpX99RU",
     "youtubeTitle": "Polka Miseria (con King Putreak y Kike Babas)",
@@ -46964,7 +47252,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Hoy eh pasado y mal",
+          "text": "Hoy he pasado y mal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -46994,7 +47282,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Hoy eh pagado y más",
+          "text": "Hoy he pagado y más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47054,13 +47342,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y si hay barrones prefiero brindar",
+          "text": "Y ante la duda pido una más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Con los colegas en el parque o en el bar",
+          "text": "Desde la cuna sigo el mismo plan",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47084,7 +47372,39 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Aún no se llenar, la nevera pues",
+          "text": "Y si hay barrones prefiero brindar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Con los colegas en el parque o en el bar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Buscando loco la montaña del placer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Todo es ponerse",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aún no sé llenar, la nevera pues",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47120,7 +47440,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y no so mal chaval",
+          "text": "Y no soy mal chaval",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47154,9 +47474,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Claro, yo tampoco os quiero",
           "lineType": "lyrics",
@@ -47164,7 +47482,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Bueno, si tal ves",
+          "text": "Bueno, si tal vez",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47224,7 +47542,67 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Todo es ponerse2",
+          "text": "Todo es ponerse",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y ante la duda pido una más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Desde la cuna sigo el mismo plan",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Buscando loco la montaña del placer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Todo es ponerse",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y si hay barrones prefiero brindar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Con los colegas en el parque o en el bar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Buscando loco la montaña del placer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Todo es ponerse",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66234,25 +66612,25 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "sengre!! sangre y lagrimas riegan la pampa",
+          "text": "¡Sangre! sangre y lágrimas riegan la pampa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "botes!! botes se estrellan sobre los muros de la venganza",
+          "text": "¡Botes! botes se estrellan sobre los muros de la venganza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "dictadura!! dictadura ocultas tras la cortina democrática",
+          "text": "¡Dictadura! dictaduras ocultas tras la cortina democrática",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "campesinos!! campesinos asesinados por los cañones de la patria",
+          "text": "¡Campesinos! campesinos asesinados por los cañones de la patria",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66294,22 +66672,34 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Latinoamérica quiere paz",
+          "text": "Latinoamérica no quiere paz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Latinoamérica levanta mirando tierra y libertad",
+          "text": "Latinoamérica levanta gritando tierra y libertad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "X2",
-          "lineType": "header",
+          "text": "Latinoamérica se alza",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica no quiere paz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica levanta gritando tierra y libertad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -66330,13 +66720,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "anestesiadas la mentes por las migajas de occidente",
+          "text": "anestesiadas las mentes por las migajas de occidente",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "cambiando asi todas las muertes de cuantos miles de inocentes",
+          "text": "callando así todas las muertes de cuantos miles de inocentes",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66426,13 +66816,43 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "latinoamerika se alza latinoamerika no kiere paz",
+          "text": "Latinoamérica se alza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "latinoamerika levanta mirando tierra y libertad",
+          "text": "Latinoamérica no quiere paz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica levanta gritando tierra y libertad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica se alza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica no quiere paz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Latinoamérica levanta gritando tierra y libertad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "gritando tierra y libertad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70130,7 +70550,7 @@ window.STANDALONE_SONGS = [
     "pdfPages": [
       194
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=idjf_jpABcI",
     "youtubeTitle": "Ni Dios Ni Amo - El Noi del Sucre",
@@ -70181,6 +70601,156 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
+          "text": "[Intro Recitado (0:02 - 0:34)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Los fascistas no son como los hongos, que nacen así en una noche, no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Han sido los patronos que les han plantado los fascistas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "los han querido, les han pagado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y con los fascistas, los patronos han ganado cada vez más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hasta no saber dónde meter el dinero",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y así inventaron la guerra",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y nos mandaron a África, a Rusia, a Grecia, a Albania, a España",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero siempre pagamos nosotros. ¿Quién paga?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El proletariado, los campesinos, los obreros, los pobres...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Primera Parte (1:02 - 2:13)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Somos los que no tienen patria ni color",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos la negra sombra que eclipsa el sol",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos la fría noche que hiela tus entrañas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos la voz amarga de los que no callan",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos... tu maldición",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos aquellos que no creen en tu religión",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos el eco de los que no tienen voz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me niego a ser tu esclavo, tampoco tu lacayo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Malditos políticos, odio al Estado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Los que no tienen, los que no tienen, los que no tienen...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ni Dios, ni Dios, ni amo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "SI – RE – SOL – FA#",
           "lineType": "chords",
           "red": true,
@@ -70211,7 +70781,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "explotados para hacerlos millonarios",
+          "text": "te matas a trabajar para hacerlos millonarios",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70221,7 +70791,9 @@ window.STANDALONE_SONGS = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "SI – RE – SOL – FA#",
           "lineType": "chords",
@@ -70259,7 +70831,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "en vuestras mentiras ni en dioses ke nos aman",
+          "text": "en vuestras mentiras ni en dioses que nos salvan",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70271,13 +70843,13 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "los que luchan por el pueblo, acesinados en silencio",
+          "text": "los que luchan por el pueblo, asesinados en silencio",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "camuflando las noticias para llamarnos terroristas",
+          "text": "tergiversando la noticia para llamarnos terroristas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70301,7 +70873,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "se marchan a trabajar para hacerlos millonarios",
+          "text": "te matas a trabajar para hacerlos millonarios",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70343,7 +70915,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Lanza una piedra enseña las manos eskupe tu odio contra el tirano",
+          "text": "Lanza una piedra y enseña las manos, escupe tu odio contra el tirano",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70361,25 +70933,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que vuele el patron, el no es humano",
+          "text": "Que vuele el patrón, él no es humano",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que vuele asta el cielo, lo tiene bien ganado",
+          "text": "que vuele hasta el cielo, lo tiene bien ganado",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que vuele el ministro, tampoco es humano",
+          "text": "que vuele el banquero, tampoco es humano",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que vuele asta el cielo, san pedro!, te abre los brasos",
+          "text": "que vuele hasta el cielo, ¡San Pedro! le abre los brazos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -76117,7 +76689,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Todos los días tengo{ que ir a trabajar",
+          "text": "Todos los días tengo que ir a trabajar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -76135,13 +76707,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "..los gastos para amar",
+          "text": "y los gastos para amar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hay que ser esp3cializado",
+          "text": "Hay que ser especializado",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -76261,13 +76833,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Are lo que me toke ya no puedo aguantar",
+          "text": "Haré lo que me toque ya no puedo aguantar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Eres ……..",
+          "text": "Eres una mierda",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -76347,7 +76919,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Toros para todos",
+          "text": "Trabajo para todos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -85376,7 +85948,7 @@ window.STANDALONE_SONGS = [
     "pdfPages": [
       236
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=DgOO9Za_CqI",
     "youtubeTitle": "El Rodillo del Kaos",
@@ -85437,6 +86009,48 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Intro Hablado (0:00 - 0:15)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "La iglesia quiere tenerte controlado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "te arrodillas en pie, te arrodillas en pie",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "si te va ese rollo, yo no puedo ayudarte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "un hombre forja su destino, nadie te da nada, tienes que cogerlo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Non Servium",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -85575,7 +86189,9 @@ window.STANDALONE_SONGS = [
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "Miranos a los ojos y dinos lo que ves",
           "lineType": "lyrics",
@@ -85653,9 +86269,7 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "Ciudad condal la vamos a liar",
           "lineType": "lyrics",
@@ -85735,10 +86349,52 @@ window.STANDALONE_SONGS = [
           "red": false
         },
         {
-          "text": "CORO:…",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final]",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Míranos a los ojos y dinos lo que ves",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Han pasado muchos años nada sigue igual que ayer pero",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Siguen las mismas ganas, superando los problemas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y es que la llama de punk oi! Aún nos corre por las venas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Siguen las mismas ganas, superando los problemas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y es que la llama de punk oi! Aún nos corre por las venas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -88375,7 +89031,7 @@ window.STANDALONE_SONGS = [
     "pdfPages": [
       245
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=PWthm4Y4-tU",
     "youtubeTitle": "Apestan",
@@ -88427,9 +89083,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "LA#   DO   --]",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "",
@@ -88448,6 +89104,72 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Intro Hablado (0:00 - 0:54)]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "La sociedad nos trató como mierda y ahora les vamos a dar por el culo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El mundo está dominado por niños bonitos, por hijos de papá.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Dios! ¡Basta ya de mierda, Sly!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Basta ya de colonias, de anuncios de coches, de aguas minerales!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No queremos oler bien! ¡No queremos adelgazar!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Sólo quedamos nosotros, amigos míos!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Todo el mundo apesta a niño moderno!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Somos mutantes, no pijos de playa ni maricones de diseño.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ahora vamos a enseñar a esos mierdas lo que es terrorismo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -88504,7 +89226,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y es que esto ha cambiando tanto, tanto desde entonces",
+          "text": "Y es que esto ha cambiado tanto, tanto desde entonces",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -88616,7 +89338,9 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
+        }
+      ],
+      [
         {
           "text": "",
           "lineType": "empty",
@@ -88643,9 +89367,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "LA#                   LA!!",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "Pero a mi no me lo das",
@@ -88781,9 +89505,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "LA(palm mute contundente)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "Sigues siendo aquel puto niño pijo de papá",
@@ -95980,7 +96704,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "N0!! nunca más!",
+          "text": "No!! nunca más!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -96108,6 +96832,18 @@ window.STANDALONE_SONGS = [
         {
           "text": "",
           "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Son como latigazos sin compasión",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que duelen en la espalda, pero no nel corazón",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -138065,7 +138801,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": ".La convicción de que el mundo es horrible",
+          "text": "La convicción de que el mundo es horrible",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -138161,7 +138897,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y de saber que vas enserio en esto.",
+          "text": "Y de saber que vas en serio en esto.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -153531,7 +154267,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "el viente fresco",
+          "text": "el viento fresco",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -153567,7 +154303,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "\"Me ocupare en satisfaccer",
+          "text": "\"Me ocupare en satisfacer",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -153621,7 +154357,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me encuentro a una terra",
+          "text": "Me encuentra una terraza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -153645,7 +154381,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me invita aun refrigerio",
+          "text": "Me invita a un refrigerio",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -153955,7 +154691,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "\"¡Aiba la ostia! esta mañana",
+          "text": "\"¡Aiva la ostia! esta mañana",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -154004,21 +154740,21 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "La cancion creo que esta formada por estos dos acordes,",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "lo mas dificil es saberla tocarla como ellos.",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Pero los acordes creo que son esos.",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         }
       ]
     ]
@@ -160144,9 +160880,9 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "Riff 1: | - - - - - - - - - - - - - - - - - - - - 10-8-7- - - - - - - - - - - - - - - - - - - - - -|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -160227,7 +160963,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Igual no me pienso matar por voz.",
+          "text": "Igual no me pienso matar por vos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -160299,13 +161035,61 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
+          "text": "Hija ilegal de la represión.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Entre tíos armados de espuma.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tiempo es dinero, dinero es amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dijo ella mientras me dormía.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hija ilegal de la represión.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Entre tíos armados de espuma.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tiempo es dinero, dinero es amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dijo ella mientras me dormía.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Si pudiera olvidarla yo lo haría solo para no estar tan mal.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Igual no me pienso matar por voz.",
+          "text": "Igual no me pienso matar por vos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -221918,9 +222702,9 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "1)0min 08s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "MI re mi re mi fa sol re",
@@ -221954,9 +222738,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "2)0min 38s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "mi re mi re si do re do la",
@@ -221990,15 +222774,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "3) 1min 01s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "la primera parte x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -222008,15 +222792,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "4) 1min 16s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "la segunda parte x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -222026,9 +222810,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "5) el solo (no he conseguido sacarlo)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -222038,15 +222822,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "6) 2min10s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "la segunda parte x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -222056,15 +222840,15 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "7) 2min 25s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "la primera parte x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -222074,17 +222858,17 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "8) 2min 40s:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         }
       ],
       [
         {
           "text": "la segunda parte x2",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         }
       ]
     ]
@@ -232910,4 +233694,3 @@ window.STANDALONE_SONGS = [
     ]
   }
 ];
-if (typeof module !== 'undefined' && module.exports) { module.exports = window.STANDALONE_SONGS; }

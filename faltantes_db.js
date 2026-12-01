@@ -1,6 +1,4 @@
 // Base de datos de Canciones Faltantes SSoT
-// Auto-generado con 149 canciones intercaladas y 47 versiones traducidas
-// Páginas de PDF auditadas y calzadas al 100% con faltantes.pdf
 window.STANDALONE_FALTANTES = [
   {
     "id": "arpaviejas_siempre_caminare_solo",
@@ -61601,13 +61599,13 @@ window.STANDALONE_FALTANTES = [
             "bold": true
           },
           {
-            "text": "Medianoche, la luna llena es una lejana y distinta ilusión",
+            "text": "Medianoche en punto, la luna está llena en una fantasía distante y distinta;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mirando al cielo y aguzando el oído al escuchar la voz de las estrellas",
+            "text": "al mirar al cielo y aguzar el oído, si escuchamos la voz de las estrellas,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -61631,25 +61629,49 @@ window.STANDALONE_FALTANTES = [
             "bold": true
           },
           {
-            "text": "Cada encuentro siempre está rebosante de milagros",
+            "text": "los encuentros siempre están rebosantes de milagros;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Dejando bailar el corazón en el mejor instante",
+            "text": "haz que el corazón baile en el mejor de los momentos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Dibujando sueños en el lienzo brillante del cielo estrellado",
+            "text": "Dibuja sueños en el lienzo del cielo estrellado que brilla intensamente;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Qué habrá en el confín del universo?",
+            "text": "¿qué habrá en el confín del universo? Está lleno de misterios.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Suena la campana de partida y ambos echamos a correr en un viaje misterioso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el latido del pecho se acelera, qué curioso, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Crucemos el arcoíris de la galaxia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la la la la...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -61673,13 +61695,19 @@ window.STANDALONE_FALTANTES = [
             "bold": true
           },
           {
-            "text": "Uniendo tantas estrellas con líneas crece la fantasía diurna",
+            "text": "Uniendo innumerables estrellas con líneas, una fantasía que se expande;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Lanzando un hechizo de deseos en viaje de ida y vuelta contigo",
+            "text": "pide un deseo, lanza un hechizo, es un viaje que recorro contigo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aferrando el anhelo, hacia un nuevo mundo que se extiende,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -61703,25 +61731,115 @@ window.STANDALONE_FALTANTES = [
             "bold": true
           },
           {
-            "text": "Hacia un mundo vasto y nuevo donde casi tocas lo que anhelas",
+            "text": "haz que el corazón baile en el mejor de los momentos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Dejando bailar el corazón en el mejor instante",
+            "text": "Dibuja sueños en el lienzo del cielo estrellado que brilla intensamente;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Dibujando sueños en el lienzo brillante del cielo estrellado",
+            "text": "¿qué habrá en el confín del universo? Está lleno de misterios.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "...poco a poco olvidando los recuerdos de la infancia",
+            "text": "Suena la campana de partida y ambos echamos a correr en un viaje misterioso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el latido del pecho se acelera, qué curioso, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Crucemos el arcoíris de la galaxia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Puente / Final]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Em - C - G - D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Recuerdos de la infancia casi olvidados,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vamos en busca de los fragmentos de estrella.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hacia el lugar maravilloso que encontramos juntos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "buscando la luz en la grieta del espacio y el tiempo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la la la　la la la...",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dibuja sueños en el lienzo del cielo estrellado que brilla intensamente;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿qué habrá en el confín del universo? Está lleno de misterios.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Suena la campana de partida y ambos echamos a correr en un viaje misterioso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el latido del pecho se acelera, qué curioso, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Crucemos el arcoíris de la galaxia.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -61792,7 +61910,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "午前零時 月は満ちて 遥か違い幻想",
+          "text": "午前零時 月は満ちて遥か違い幻想",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -61840,7 +61958,31 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "宇宙の果てには何かあるの？",
+          "text": "宇宙の果ては何があるの 謎だらけで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "発車のベルが鳴り ふたりは駆け出したミステリーツアー",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "胸の鼓動が高鳴り 不思議ね",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "銀河の虹を渡りましょう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "la la la la...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -61864,13 +62006,19 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "いくつもの星を線で結んで膨らむデイドリーム",
+          "text": "数多の星 線で繋ぎ 膨らませた空想",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "願い事 魔法をかけて あなたと往復旅行",
+          "text": "願いかけて魔法かけて 君と巡る旅路ね",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "憧れを掴んで広がる新世界へと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -61894,12 +62042,6 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "憧れに手が届くような 広く新しい世界へ",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "最高の瞬間に心躍らせて",
           "lineType": "lyrics",
           "red": false,
@@ -61912,7 +62054,103 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "…幼い日の記憶を忘れていく",
+          "text": "宇宙の果ては何があるの 謎だらけで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "発車のベルが鳴り ふたりは駆け出したミステリーツアー",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "胸の鼓動が高鳴り 不思議ね",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "銀河の虹を渡りましょう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Bridge / Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Em - C - G - D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "忘れかけた幼い記憶",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "星の欠片 探しに行こう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ふたりで見つけた素敵な場所へと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "時空の狭間で光を求めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "la la la la la la...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "きらきら輝いた星空キャンバスに夢を描いて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "宇宙の果ては何があるの 謎だらけで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "発車のベルが鳴り ふたりは駆け出したミステリーツアー",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "胸の鼓動が高鳴り 不思議ね",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "銀河の虹を渡りましょう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -95248,6 +95486,3 @@ window.STANDALONE_FALTANTES = [
     ]
   }
 ];
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = window.STANDALONE_FALTANTES;
-}
