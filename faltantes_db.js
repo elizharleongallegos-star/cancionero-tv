@@ -11549,7 +11549,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       26
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=zzzU6UPuXhw",
     "youtubeTitle": "Desarraigo",
@@ -11584,49 +11584,13 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": ";Material defectuoso, yo ya lo he escuchado y me gusta mucho,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "me gusta mucho la capacidad de variedad que tiene extremoduro",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "arreglos aunque se puede mejorarun saludo a todos y Belén te quiero!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "BAJO",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "GUITARRA 1",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G Em      D      C          G",
+          "text": "G  Em   D             C           G",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11638,40 +11602,28 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Em          D      C",
+          "text": "Em       D                C            C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "me he encontrado entre sus labios cuando",
+          "text": "me he encontrado entre sus labios cuando besa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "C5     D5      C5     D5",
+          "text": "  D    C      D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "besa,besa, besa, me besa",
+          "text": "besa, besa, me besa...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G Em       D      C         G",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "Yo dejo al sol que entre por nuestra claraboya,",
@@ -11680,25 +11632,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Em          D      C5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
           "text": "y ella deja a los ratones que yo roya,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "D5       C5       D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "roya, roya, y roya",
+          "text": "roya, roya, y roya...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11710,7 +11650,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "G      Em-Bm-C",
+          "text": "G            Em    D C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11722,7 +11662,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "G      Em-Bm-C",
+          "text": "G          Em         D C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11734,7 +11674,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Am  Bm           C     D",
+          "text": "C   D       C   D",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11746,13 +11686,11 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Am  Bm           C     D",
+          "text": "C       D         C          D      D",
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "un arbolito en este descampado.",
           "lineType": "lyrics",
@@ -11766,7 +11704,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "G      Em",
+          "text": "SOL",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11778,7 +11716,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Bm            C",
+          "text": "Em       D",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11790,7 +11728,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "G            Bm",
+          "text": "SOL",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11802,7 +11740,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "C            D",
+          "text": "Em         D",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11814,25 +11752,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G      Em",
+          "text": "SOL",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y ahora he vuelto a mis manías",
+          "text": "Y ahora he vuelto a mis manías,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Bm         C",
+          "text": "Em           D",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11844,7 +11776,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "G           Bm",
+          "text": "SOL",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11856,7 +11788,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "C            D      C-D",
+          "text": "Em        D         C     D",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -11874,7 +11806,525 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "a acordes no varia es lo miso asi",
+          "text": "G  Em   D             C              G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Van tan deprisa nuestras almas que se arrollan,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D             C               C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que se encuentran cuando nuestros cuerpos follan,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D       C           D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "follan, follan, y follan...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Son, nuestras almas son dos versos que se rozan,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "nuestros cuerpos como dos cerdos que hozan",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hozan, hozan, y hozan...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G         Em         D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y si me veo desorientado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G            Em         D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y con la puerta de salida;",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C        D      C        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "condenado a estar toda la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C        D      C    D      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "preparando alguna despedida.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Arranqué un ramo de flores,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "se lo regalé a mi amante.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dijo que no las quería,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Em        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que estaba mejor antes.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y ahora he vuelto a mis manías,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em           D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no quiero rehabilitarme.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dijo que no me quería,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        D         C     D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que estaba mejor antes.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G  Em   D          C           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sé que al destino volveremos a engañar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D         C             G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque no se acostumbre a nuestra rareza,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D           C         G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque nunca más nos vuelva a manejar...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G  Em   D           C         G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dar contra un muro pa' poderlo derribar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D      C           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que seguro nos depara una sorpresa,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D            C         G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "si te atreves yo me atrevo a atravesar...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G           Em         D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La vida vino dando volteretas,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G               Em         D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "los pies al suelo a mí no me sujetan...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Que soy viento y me embalo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D                    C    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y arranco las veletas...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Arranqué un ramo de flores,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em           D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "se lo regalé a mi amante.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dijo que no las quería,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em         D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que estaba mejor antes.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y ahora he vuelto a mis manías,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em           D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no quiero rehabilitarme.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dijo que no me quería,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em         D         C     D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que estaba mejor antes.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G            Em           D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La puerta pinto de color de rosa,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G               Em         D C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de laberintos que hay en mi cabeza;",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me pierdo si me deja",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D                        C    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y me encuentro si me roza...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La puerta pinto de color de rosa,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de laberintos que hay en mi cabeza;",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me pierdo si me deja",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y me encuentro si me roza...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -12902,7 +13352,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       30
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=7N3rFdE3u3Y",
     "youtubeTitle": "Autorretrato",
@@ -12937,46 +13387,28 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+          "text": "[Intro / Estrofa 1]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Intro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E5 - G5 - A5 - B5 (x4)",
+          "text": "MI                                                  RIFF 1",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Verso:",
-          "lineType": "header",
+          "text": "Soy un lince, ¡tengo un ojo...! Siempre estoy metido en líos.",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "E5 - G5 - A5 - B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro:",
-          "lineType": "header",
+          "text": "Poderoso, soy un zarrio, y cuando ando suena un crujío.",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "A5 - B5 - E5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "bold": false
         },
         {
           "text": "",
@@ -12985,58 +13417,10 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Intro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E5  -  G5  -  A5  -  B5  (x4)",
+          "text": "MI",
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "A5      B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Soy un lince, ¡tengo un ojo...!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Siempre estoy metido en líos.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Poderoso, soy un zarrio,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y cuando ando suena un crujío.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
         },
         {
           "text": "Soy yonki, soy chuloputa, traficante, delincuente,",
@@ -13045,16 +13429,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "DO                  RIFF 1",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "soy amante del alcohol.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
+          "text": "MI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Soy la hostia de obediente, dime: \"arrasa\" y Dios tirita,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "DO        RIFF 2          RE DO SI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "dime: \"ladra\" y digo: \"¡guau!\".",
@@ -13069,40 +13471,264 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Coro]",
+          "text": "[Estrofa 2]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "A5           B5          E5",
+          "text": "MI                                                RIFF",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "¡Soy el rey del descontrol!",
+          "text": "Soy un lince, ¡tengo un ojo...! Siempre estoy metido en líos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Bailando bajo el sol.",
+          "text": "Poderoso, soy un zarrio, y cuando ando suena un crujío.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No me vengas a juzgar,",
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No entiendo de construcciones, no encuentro qué demoler,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que no voy a cambiar.",
+          "text": "DO",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me da lo mismo hombre o mujer.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy muy listo, un poco autista, no hago caso: \"¡calla, lista!\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "DO                         RE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y yo hago como que me he enterao.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Estribillo]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Solo / Estribillo Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me encierro, ven a verme; un vis a vis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Caí preso dentro de mí, dentro, muy dentro de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me escapo, ve a buscarme cualquier día",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde quede alguna flor, donde no haya policía",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Poema del Libreto — Autorretrato]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Donde no hay flores, hay policía, sin embargo siempre hay gente que las pone en un jarrón de alguna ciudad marchita.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         }
       ]
     ]
@@ -14704,73 +15330,25 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+          "text": "[Intro hablada]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Intro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "A5 - C5 - D5 - F5 (x4)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "A5 - C5 - D5 - F5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5 - E5 - A5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro Hablada y Rápida]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "A5  -  C5  -  D5  -  F5  (x4)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "— Manuel, vamo', que están saliendo ya de la misa.",
+          "text": "Manuel, vamo'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "— Espera un poco que estoy cagando, tío.",
+          "text": "Que están saliendo ya de la misa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Espera un poco que estoy cagando, tío",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14782,37 +15360,31 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5      F5",
+          "text": "Em        D         C         B7",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Cruzando la acera por debajo del cielo,",
+          "text": "Cruzando la acera, por debajo del cielo, había una calleja",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "había una calleja sin flores ni consuelo.",
+          "text": "  C      D       B7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y hablando de flores, allí no había flores",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y pasaba una vieja con un monedero,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y hablando del cielo ¡cayó Dios del cielo!",
+          "text": "¡Qué va!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14824,37 +15396,127 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5           E5          A5",
+          "text": "Em        D         C       B7",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "¡Corre, Manuel, que nos pillan!",
+          "text": "Había una calleja y pasaba una vieja, con un monedero",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Guardando las perras en la faltriquera.",
+          "text": "    C           D                  B7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y hablando del cielo, cayó Dios del cielo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que la vida se nos va,",
+          "text": "¡Corre!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "entre la risa y la espera.",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                  D                    C              ( B7 )",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cogió las pesetas, se fue a una caseta, to' llena de...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    C          D                B7           Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y hablando de flores, allí no había flores",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Qué va!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro hablada]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Ay, Dios mío, sinvergüenza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ay, socorro, sinvergüenza, sinvergüenza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Socorro, auxilio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Señora, ya estamos aquí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Parrales, échales el perro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me cago en la hostia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Parrales, coge el puto perro, coño",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿No te jode el puto perro?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -26419,7 +27081,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       48
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=iVLRDoMm9Xc",
     "youtubeTitle": "Hechizos, pócimas y brujería",
@@ -26460,51 +27122,21 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "A - E - F#m - A - E - F#m - E - F#m",
+          "text": "Intro: ////A,E,F#m////  //D,E,F#m//",
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
-        {
-          "text": "E - F#m - A - C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "F#m - C#m - B - F#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E - A - E - F#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro Acústica y Flauta]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
         },
         {
           "text": "[Verso 1]",
           "lineType": "header",
           "red": false,
+          "bold": true
+        },
+        {
+          "text": "A   E   F#m",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -26520,16 +27152,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "No tengas miedo pues todo irá bien,",
+          "text": "D         E         F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No tengas miedo, pues todo irá bien,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "Asus    E       F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "aunque me veas llorar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "A  E    F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Te debo tanto, mi amor,",
@@ -26544,13 +27194,67 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "D       E         F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "por no saber cómo hacerte feliz,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
+          "text": "Asus              F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "por marchitar una flor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D   E  F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "\"Nunca me digas adiós\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "te dije en una canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Asus       E        F#m      E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Nuestros caminos se separan hoy,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D             E      F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "buen viaje y sé muy feliz.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -26568,39 +27272,9 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "\"Nunca me digas adiós\"",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "te dije en una canción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Nuestros caminos se separan hoy:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "buen viaje, y sé muy feliz.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Estribillo]",
-          "lineType": "header",
-          "red": false,
+          "text": "Puente: F#, D, E, A, E | F#, B, D, A, G#, F#",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -26616,10 +27290,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "Bm                   F#m        E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "La suerte me sigue pero yo acelero",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "D        E        F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "y no logro cuidar ni de mí.",
@@ -26628,10 +27314,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "F#m                        A           E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "¿Quién sabe de hechizos que duerman las penas?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "F#m                    A      E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "¿Quién sabe de pócimas para olvidar?",
@@ -26640,10 +27338,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "Bm                  F#m     E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Si la brujería es capaz de curarme,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "D          E         F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "¿dónde la puedo encontrar?",
@@ -26658,25 +27368,177 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "[Verso 2]",
+          "text": "[Estribillo 1]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dime en dónde encontrar",
+          "text": "D  E       F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Dime en dónde encontrar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en otros besos mi hogar,",
+          "text": "en otros besos mi hogar!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "pues en tus brazos yo siempre dormí",
+          "text": "A           E          F#m       E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Pues en tus brazos yo siempre dormí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "D         E       F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y me olvidé de sufrir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D E    F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Solo dime ¿por dónde estarás?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y si te puedo llamar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A           E       F#m        E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pues tengo miedo si vuelvo a caer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D       E    F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y no me sé levantar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Puente 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "F#m              A         E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cuando le salen ojeras al alma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "de tanto esperar a que llegue el adiós.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B                F#m        E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cuando le salen arrugas a un beso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D       E         F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que muere de viejo sin ti.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Estribillo 2]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "¡Dime en dónde encontrar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "en otros besos mi hogar!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pues en tus brazos yo siempre dormí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -26688,7 +27550,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Solo dime por dónde estarás",
+          "text": "Solo dime ¿por dónde estarás?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -26710,9 +27572,73 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Solo / Puente Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A    E         F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sé que hay un lugar donde encontrar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D      A            E       F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "otro camino aunque sea sin ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      D       A   E       F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que me hechizará para olvidar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D         A     E            F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que nunca supe cuidar de un amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
         {
           "text": "[Estribillo Final]",
           "lineType": "header",
@@ -26720,25 +27646,49 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Cuando le salen ojeras al alma",
+          "text": "¡Dime en dónde encontrar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "de tanto esperar a que llegue el adiós...",
+          "text": "en otros besos mi hogar!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando le salen arrugas a un beso",
+          "text": "Pues en tus brazos yo siempre dormí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que muere de viejo sin ti.",
+          "text": "y me olvidé de sufrir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo dime ¿por dónde estarás?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y si te puedo llamar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pues tengo miedo si vuelvo a caer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y no me sé levantar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
