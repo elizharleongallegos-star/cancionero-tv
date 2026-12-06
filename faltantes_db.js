@@ -35951,7 +35951,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       59
     ],
-    "totalPages": 1,
+    "totalPages": 4,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=eOZhOiWfDrY",
     "youtubeTitle": "Pensatorium",
@@ -35982,83 +35982,124 @@ window.STANDALONE_FALTANTES = [
     "playlistIndex": 864,
     "playlistOrder": 864,
     "hasTranslation": false,
-    "spanishVersion": null,
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+          "text": "INTRO ACÚSTICO (ARPEGEO):",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Intro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C#m - G#m - A - B (x4)",
+          "text": "Bm D X2",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Verso:",
+          "text": "CON FLAUTA(ADAPTADO PARA GUITARRA, LAS NOTAS DE GUITARRA ARPEGEADAS)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "C#m - G#m - C#m - G#m / F#m - C#m - E - B",
+          "text": "        Bm       D          G     A          F#m",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Coro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E - B - C#m - A - B - E",
+          "text": "        Bm        D          Em      Bm     G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro Sinfónico]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C#m - G#m - A - B (x4)",
+          "text": "       A  F#m         A        Bm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
+          "text": "INTRO CORO Y GUITARRA ELÉCTRICA:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "C#m - G#m - C#m - G#m / F#m - C#m - E - B",
+          "text": "     Bm G A D A X1",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   Bm                           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "  A                            D                 A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   G        F#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "....LIGADOS......",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "ESCALAS DE NOTAS DE GUITARRA (TODAS EN QUINTA):",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G#m A Bm C#m D#m Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "C#m D#m Em G#m F#m D#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "GUITARRA 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": " G#m    E   A    E F#m      C#m  D    Bm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "GUITARRA 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "VERSO 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m      E        C#m               G#m",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -36070,16 +36111,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "quiero ser la luz del sol que te despierte al dormir.",
+          "text": "F#m          C#m             E                 B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "quiero ser la luz del sol que te despierte al dormir,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Grabaré tu voz entre mi piel y tus besos,",
+          "text": "C#m     E       C#m             G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "grabaré tu voz entre mi piel y tus besos,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "F#m          C#m        E                 B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "te traeré brisa del mar para que bebas de mí.",
@@ -36088,19 +36147,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E - B - C#m - A - B - E",
+          "text": "A               G#m",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -36112,256 +36159,778 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "soy la voz que en ti",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "juega con cambiar tu bien del mal.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Soy la sombra, soy la claridad,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "el laberinto donde hallar la paz.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E - B - C#m - A - B - E",
+          "text": "C#m               B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En el Pensatorium de mi mente",
+          "text": "soy la voz que en ti,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "las almas perdidas encuentran su voz!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Donde la locura es un puente",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "hacia el verdadero dios del amor!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "En el Pensatorium!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C#m - G#m - C#m - G#m / F#m - C#m - E - B",
+          "text": "A             G#m",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Deja que la niebla cubra tu temor,",
+          "text": "juega con cambiar el bien del mal,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "aquí no hay castigo, solo redención.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Los recuerdos bailan al compás del viento,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "borrando las huellas de todo tormento.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E - B - C#m - A - B - E",
+          "text": "A       B        C#m",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Soy los sueños, soy la realidad,",
+          "text": "viviré dentro de ti,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "soy la voz que en ti",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "juega con cambiar tu bien del mal.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E - B - C#m - A - B - E",
+          "text": "A       B        G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En el Pensatorium de mi mente",
+          "text": "dormiré dentro de tu ser...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "las almas perdidas encuentran su voz!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Donde la locura es un puente",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "hacia el verdadero dios del amor!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "En el Pensatorium!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Solo Virtuoso de Guitarra]",
+          "text": "CORO:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "C#m - A - B - G#m (x4)",
+          "text": "C#m          G#m         A          E",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Sobre el arcoíris hay un sitio para ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "F#m                C#m      A                   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "reinos hechos de libertad, por si te quieres venir,",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro Final]",
+          "text": "C#m         G#m         A               E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "más allá de la verdad hay nubes de cristal,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#m            C#m         A             B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lluvia hecha de eternidad, vente conmigo a vivir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOLO DE GUITARRA:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "E - B - C#m - A - B - E",
+          "text": " E      D#      C#m   A    B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "En el Pensatorium de mi mente",
+          "text": "   E                D#          F#m              B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "VERSO 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m   E        C#m                  G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soñaré tu voz para que me hables de noche,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "las almas perdidas encuentran su voz!",
+          "text": "F#m         C#m        E                  B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "para que me den calor, susúrrame besos de amor,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "En el Pensatorium!",
+          "text": "C#m    E       C#m            G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lloran soledad todos aquellos recuerdos,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "F#m             C#m           E                  B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que se ahogaron de esperar el aire que hay en tu besar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A            G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy momento, soy eternidad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m              B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "soy la locura en ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A             G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "soy lo nuevo, soy caducidad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    A         B   C#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "soy Alicia en tu país,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "       A       B         G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "el sombrerero pregunta por ti...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m          G#m         A          E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sobre el arcoíris hay un sitio para ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#m                C#m      A                   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "reinos hechos de libertad, por si te quieres venir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m         G#m         A               E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "más allá de la verdad hay nubes de cristal,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#m            C#m         A             B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lluvia hecha de eternidad, vente conmigo a vivir...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m        G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Dónde estarán",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "     A                     E   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "esos ojos que busco en mis sueños?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m            G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Dime, ¿Dónde están",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    A                       E B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "las palabras de amor que te di?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FLAUTA:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "   C#m     G#m       A        E B     C#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "     E       A             G#m  D#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "CORO Y GUITARRA ELÉCTRICA:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m A   B  E  D#m  X1",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "  C#m                         A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   E             D#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   A                                 G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Full       |Ligado|               *~~~ ~~~ ~~~",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "LIGADO",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": " A                                           G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "........LIGADOS...........",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "X3     X3        X3      Full/Vibrato",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "                              B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Full",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "PARTE KEYBOARD",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m   G#m A E F#m C#m A B  X2",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A G#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "C#m      B        A                       E   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La oscuridad es la ausencia de luz en tus sueños,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m       G#m      A                    B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la sombra es el camino que hay que recorrer,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m       B       A                E   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la penumbra es de mudar de colores tu alma,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m     G#m        A           B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ceguera es no saber qué camino elegir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#m          G#m         A          E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sobre el arcoíris hay un sitio para ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#m                C#m      A                   B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "reinos hechos de libertad, por si te quieres venir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m         G#m         A               E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        }
+      ],
+      [
+        {
+          "text": "más allá de la verdad hay nubes de cristal,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#m            C#m         A             B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lluvia hecha de eternidad, vente conmigo a vivir...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FINAL CON COROS Y GUITARRA:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "  C#m                            A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "  E                          B                 D#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "   C#m  F#m    B       C#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "***NOTA***",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "ESCUCHAR EL TEMA PARA LEER MEJOR LAS TABLATURAS.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "DISCULPEN POR LA TRANSCRIPCIÓN DE ESTAS, NO CONOZCO MUY BIEN CÓMO",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "EXPRESAR CIERTOS SÍMBOLOS COMO: VIBRATOS, LIGADOS, PULL, ETC.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "AGRADECERÉ SU AYUDA EN ESE TEMA, GRACIAS",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "TABLATURA DE GUITARRA (TAB REAL VERIFICADA):",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e|-------------10-9--------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "B|---10-12-10------10--10-12------12-10------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G|-11--------11------11-------9-11-------9-11-12---|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "D|--------------------------12---------12----------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A|-------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "E|-------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e|--------------12-14--------14-15-14-----------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "B|---10-12----15-----15----15--------17-15--12-14-152-|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G|-11-------------------14----------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "D|----------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A|----------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "E|----------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e|-14-------------------14--------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "B|--14---------12-14-15--14---12--|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G|---14-11-----------------14-----|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "D|--------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A|--------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "E|--------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e|--------------------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "B|--------------------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G|--------------------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "D|-----------------------------------------7-7-7----------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A|-9-9-9-7-7-7-10-10-10-9-9-7---9-9-9-7-7-7-----9-9-7-----------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "E|--------------------------------------------------------------|",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         }
       ]
     ]
@@ -53071,7 +53640,314 @@ window.STANDALONE_FALTANTES = [
     "playlistIndex": 739,
     "playlistOrder": 739,
     "hasTranslation": false,
-    "spanishVersion": null,
+    "spanishVersion": {
+      "title": "Buena Carencia (Versión en Español)",
+      "pages": [
+        [
+          {
+            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Afinación: Estándar (E-A-D-G-B-E)",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "F#m - D - E - C#m (x4)",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "F#m - D - A - E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D - E - F#m - C#m",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Intro]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "F#m - D - E - C#m (x2)",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Verso 1]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "F#m - D - A - E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lo que todos tienen y yo no,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "o lo que solo yo no poseo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Harto de esta brecha, ¿sabes?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Por qué no tengo eso?, es tan duro.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cállate, Sra. Diversidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dime cómo eres en realidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En la pantalla parezco capaz,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pero en el fondo, sin duda,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "todo el mundo oculta su debilidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Adiós, buena carencia. No llores.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Adiós, buena carencia. Esos brazos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque no puedan volar por el vasto cielo, dibujarán sueños.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lo que nadie tiene y yo sí,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "lo que solo yo puedo lograr.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Sigue adelante con esta brecha, ¿sabes?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Por qué no amamos eso para siempre?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Vive a la altura, Sra. Diversidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No importa cómo seas en realidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Capacidad que no se rinde,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sí, en el fondo, sin duda,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya notas esa fuerza inigualable.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Adiós, buena carencia. No llores.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Adiós, buena carencia. Esas piernas,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque no crucen el océano, correrán tras los sueños.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La carencia que habita en mí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es un color único que no existe en ningún otro lugar;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque no sea un cuadro bonito, te hará vibrar.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Eres mi belleza, carencia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena carencia. Ámate y abrázate.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Buena suerte, mi buena carencia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ]
+      ],
+      "totalPages": 1
+    },
     "pages": [
       [
         {
@@ -53159,7 +54035,19 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "皆にはあって僕に無いとか 僕だけが持っていないとか",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "皆にはあって僕に無いとか",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "僕だけが持っていないとか",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53189,28 +54077,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "ディスプレイ上は有能 でも核心にきっと 誰もが弱さ隠している",
+          "text": "ディスプレイ上は有能",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "でも核心にきっと",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro 1]",
-          "lineType": "header",
+          "text": "誰もが弱さ隠している",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "D - E - F#m - C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "bold": false
         },
         {
           "text": "Good-bye, good lack. 泣かないで",
@@ -53219,31 +54101,25 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Good-bye, good lack. その腕は 大空飛べずとも 夢を描くから",
+          "text": "Good-bye, good lack. その腕は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "大空飛べずとも　夢を描くから",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 2]",
-          "lineType": "header",
+          "text": "皆に無くて僕にあるもの",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "F#m - D - A - E",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "皆に無くて僕にあるもの 僕にしか成し得ないこと",
+          "text": "僕にしか成し得ないこと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53255,7 +54131,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Why don't we love that forever?",
+          "text": "Why don't we love that forever？",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53273,28 +54149,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "諦めない有能 そう核心はきっと 類ない強さ気づいている",
+          "text": "諦めない有能",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "そう核心はきっと",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro 2]",
-          "lineType": "header",
+          "text": "類ない強さ気づいている",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "D - E - F#m - C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "bold": false
         },
         {
           "text": "Good-bye, good lack. 泣かないで",
@@ -53303,58 +54173,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Good-bye, good lack. その足は 海原越えずとも 夢を駆けるから",
+          "text": "Good-bye, good lack. その足は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F#m - D - A - E",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "僕に棲む欠落は どこにも無い無二の色",
+          "text": "海原越えずとも　夢を駆けるから",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "綺麗な絵でなくとも 君を揺らすから",
+          "text": "僕に棲む欠落は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "どこにも無い無二の色",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Outro / Clímax]",
-          "lineType": "header",
+          "text": "綺麗な絵でなくとも　君を揺らすから",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "D - E - F#m - C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "bold": false
         },
         {
           "text": "Good lack. Love & hold yourself.",
@@ -53393,7 +54239,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Good lack. Love & hold...",
+          "text": "Good lack. Love & hold.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53453,7 +54299,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 742,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "secret philosophy",
+      "title": "Filosofía secreta (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -53466,34 +54312,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: C]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Em - C - D - G - B7 (x2)",
+            "text": "Em - F - G - C",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Em - C - D - G",
+            "text": "C - G - Am - F",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C - D - Em - G - D/F# - Em",
+            "text": "C - F - G - Am",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Puente: C - D - Em - B7",
+            "text": "Am - G - Am - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -53504,20 +54350,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - G - B7 (x2)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Riff Instrumental de Guitarra - J-Rock)",
+            "text": "(Instrumental Guitar Riff - J-Rock)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -53528,38 +54368,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G / C - D - Em - B7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¿Hacia dónde debo ir? ¿Qué tendría que saber para llegar? Dímelo.",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "Me digo que así está bien, que esto es lo correcto, pero ya no me escucho.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Camino buscando respuestas que aún no logro comprender,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "abrazando en mi pecho contradicciones que jamás se apagarán.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -53568,187 +54378,230 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em / C - D - G - D/F# - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "No es que intente demostrarle mi existencia a todo el mundo,",
+            "text": "¿A dónde debo ir? ¿Qué debo saber",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pero aún anhelo tanto que tú te fijes en mí.",
+            "text": "para poder llegar? Dímelo.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Viviendo entre tropiezos, sé que mi voz algún día se apagará;",
+            "text": "«Con esto basta», «debería estar bien»,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sin llegar a ningún oído, las palabras se marchitan.",
+            "text": "me lo repito, pero no logro escucharlo.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "El mundo me rechazará por resistirme a seguirlo;",
+            "text": "Camino buscando una respuesta que no comprendo,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sin que nadie lo lamente esta vida terminará, mas deseo que me conozcas.",
+            "text": "abrazando una contradicción que no desaparece.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G / C - D - Em - B7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "\"Sería mejor si el mañana no llegara jamás\", tú siempre mientes.",
+            "text": "No es que quiera demostrar mi existencia,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "\"No estoy esperando ninguna respuesta\", yo hoy también miento.",
+            "text": "pero aún quiero que me noten.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ignorando este dolor que no puedo salvar, sonrío una vez más;",
+            "text": "La voz de este yo que vive equivocándose",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿por qué será que no puedo llegar a odiarlo todo de una vez?",
+            "text": "algún día se extinguirá, ¿verdad?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em / C - D - B7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Viviendo en la tristeza, sé que tu corazón algún día se marchitará.",
+            "text": "Mis palabras se marchitan sin llegar a nadie,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sin poder confesárselo a nadie, las palabras se deshacen en silencio...",
+            "text": "y aun así quiero que tú me conozcas.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y aun sabiéndolo, me quedo inmóvil sin poder dar un paso.",
+            "text": "A este yo que vive resistiéndose,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em / C - D - G - D/F# - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "No es que intente demostrarle mi existencia a todo el mundo,",
+            "text": "el mundo lo rechazará y lo aborrecerá, ¿verdad?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pero todavía anhelo con fervor que te fijes en mí.",
+            "text": "Mi vida se acaba sin que nadie la lamente,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sin llegar a nadie las palabras se extinguen, y aun así quiero que me conozcas.",
+            "text": "y aun así quiero que tú me conozcas.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "El mundo me aborrecerá por luchar a contracorriente;",
+            "text": "«Ojalá no llegue el mañana»,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sin que nadie llore mi partida mi vida se agotará, deseando que me recuerdes,",
+            "text": "tú siempre dices esa mentira.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "aunque hoy siga aquí paralizado sin poder avanzar.",
+            "text": "«No deseo ninguna respuesta»,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "yo hoy también digo esa mentira.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Río ignorando un dolor que no tiene salvación;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿por qué no puedo simplemente odiarlo?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El corazón de ese tú que vive entre tristezas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "algún día se secará, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tus palabras se marchitan sin ser dichas a nadie,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y aun así yo no puedo moverme.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No es que quiera demostrar mi existencia,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pero aún quiero que me noten.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La voz de este yo que vive equivocándose",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "algún día se extinguirá, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mis palabras se marchitan sin llegar a nadie,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y aun así quiero que tú me conozcas.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "A este yo que vive resistiéndose,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el mundo lo rechazará y lo aborrecerá, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi vida se acaba sin que nadie la lamente,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y aun así quiero que tú me conozcas.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y aun así yo no puedo moverme.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -53813,13 +54666,31 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "どこに行けば なにを知ればたどり着くの 教えて",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "どこに行けば なにを知れば",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "これでいいと 正しいはずと言い聞かせて 聞こえない",
+          "text": "たどり着くの 教えて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "これでいいと 正しいはずと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "言い聞かせて 聞こえない",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53837,67 +54708,85 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "存在を証明したいわけじゃないけど まだ気づかれたいんだよ",
+          "text": "存在を証明したいわけじゃないけど",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "間違いながら生きる僕の声はいつか枯れるだろう",
+          "text": "まだ気づかれたいんだよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰にも届かずに言葉は朽ちる それでも君に知られたくて",
+          "text": "間違いながら生きる僕の",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "抗いながら生きる僕を世界は拒み忌むだろう",
+          "text": "声はいつか枯れるだろう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰にも惜しまれず命は果てる それでも君に知られたくて",
+          "text": "誰にも届かずに言葉は朽ちる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "「明日なんてこなくて良い」 君はいつも嘘をつく",
+          "text": "それでも君に知られたくて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "「答えなんて望んでない」 僕は今日も嘘をつく",
+          "text": "抗いながら生きる僕を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "世界は拒み忌むだろう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰にも惜しまれず命は果てる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでも君に知られたくて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「明日なんてこなくて良い」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君はいつも嘘をつく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「答えなんて望んでない」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "僕は今日も嘘をつく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53915,19 +54804,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "悲しみながら生きる君の",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "悲しみながら生きる君の心はいつか枯れるだろう",
+          "text": "心はいつか枯れるだろう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -53945,43 +54828,61 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "存在を証明したいわけじゃないけど まだ気づかれたいんだよ",
+          "text": "存在を証明したいわけじゃないけど",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "間違いながら生きる僕の声はいつか枯れるだろう",
+          "text": "まだ気づかれたいんだよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰にも届かずに言葉は朽ちる それでも君に知られたくて",
+          "text": "間違いながら生きる僕の",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "抗いながら生きる僕を世界は拒み忌むだろう",
+          "text": "声はいつか枯れるだろう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰にも惜しまれず命は果てる それでも君に知られたくて",
+          "text": "誰にも届かずに言葉は朽ちる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでも君に知られたくて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "抗いながら生きる僕を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "世界は拒み忌むだろう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰にも惜しまれず命は果てる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでも君に知られたくて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55509,7 +56410,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 746,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Vermillion Halo",
+      "title": "Halo bermellón (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Bm",
       "capo": "0",
@@ -55522,34 +56423,28 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Gm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Bm - G - A - F#m (x4)",
+            "text": "Dm - F - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Bm - G - A - F#m",
+            "text": "Bb - F - Gm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: G - A - Bm",
+            "text": "F - Gm - Bb - F",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Puente: G - A - Bm - F#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -55560,20 +56455,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Bm - G - A - F#m (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Riff Instrumental Post-Hardcore)",
+            "text": "(Instrumental Post-Hardcore Riff)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -55584,38 +56473,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bm - G - A - F#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Cruzando la otra orilla por el cauce de un sueño superficial,",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "la yema de mis dedos recorre el hilo de la memoria.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "En la palma de tu mano que transmite un leve temblor,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "resuena el eco del abismo envuelto en la niebla matinal.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -55624,139 +56483,212 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G - A - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Hasta que tu corazón se convierta por completo en polvo,",
+            "text": "Los bajos de un sueño superficial que cruzan hacia la otra orilla,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "bajo el halo bermellón de la luna que se aproxima,",
+            "text": "las puntas de los dedos que siguen el rastro de los recuerdos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "tomaré tu mano con fuerza para quedarnos así",
+            "text": "En esa palma que transmite un leve temblor,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "durmiendo en calma... cubiertos sobre un manto de flores escarlatas.",
+            "text": "el sonido del abismo envuelto en la niebla del alba.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bm - G - A - F#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Contemplando a lo lejos el reflejo de la luna sobre el agua,",
+            "text": "Hasta que tu corazón se vuelva polvo,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "la calma del alba entrelaza nuestro último aliento.",
+            "text": "hacia el halo lunar que se aproxima,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "En la ribera silenciosa donde fluye la corriente,",
+            "text": "tomo tu mano y así, tal cual,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "un viento eterno atraviesa la llovizna interminable.",
+            "text": "duermo en silencio.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente Screams & Voces Limpias]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G - A - Bm - F#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Jamás lo olvidaré! ¡No te olvidaré y nunca más te soltaré de mis manos!",
+            "text": "Extendiendo flores bermellón por doquier,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Te ataré a este lugar! ¡No escaparás, te juro que volveré a atraparte!",
+            "text": "extendiéndolas por doquier.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Escucho tu voz llamándome a la distancia, luz que se hunde en el agua;",
+            "text": "Hacia la superficie del agua lunar que se divisa a lo lejos,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "te despediré adornando tu camino con flores rojas de silencio...",
+            "text": "la calma matinal que une nuestros alientos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Hasta que tu alma se vuelva ceniza bajo el halo carmesí de la luna,",
+            "text": "En la orilla del canal donde el agua fluye en silencio,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "guiaré tus manos para dormir juntos en la quietud eterna.",
+            "text": "el viento eterno que perfora la llovizna.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Los bordes donde tus sentimientos se dispersan,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "hacia el halo lunar que se superpone,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tomo tu mano y así, tal cual,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "desaparezco en silencio.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Junto con la luna bermellón.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nunca olvidaré,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no te olvidaré a ti;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya nunca jamás te soltaré",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "de entre estas manos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Te ato aquí,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no te dejaré escapar, sin falta",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "volveré a atraparte una vez más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tu voz se escucha a lo lejos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la luz que se hunde en la superficie del agua.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Te lo obsequiaré acompañado de flores bermellón,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "flores de quietud.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta que tu corazón se vuelva polvo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "hacia el halo lunar que se aproxima,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tomo tu mano y así, tal cual,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "duermo en silencio.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -55815,7 +56747,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "彼岸渡る浅き夢の瀬",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "彼の岸渡る浅き夢の瀬",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55827,7 +56765,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "微かに伝うその手のひらに",
+          "text": "微かに伝うその掌に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55839,55 +56777,43 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "あなたの心 塵になるまで",
+          "text": "貴方の心塵になるまで",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "近づく月傘へ",
+          "text": "近づく月暈へ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの手を引いてこのまま",
+          "text": "貴方の手を引いてこのまま",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "静かに眠る... 紅い花を敷き詰めて 敷き詰めて",
+          "text": "静かに眠る",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "朱い花を敷き詰めて",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 2]",
-          "lineType": "header",
+          "text": "敷き詰めて",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "遥かに臨む月の水面へ",
+          "text": "遙かに臨む月の水面へ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55899,61 +56825,133 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "静かに流る水脈の岸辺に",
+          "text": "静かに流る澪の岸辺に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "霧雨穿つ常しえの風",
+          "text": "霧雨穿つ永久の風",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente Screams & Clean Vocals]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "I’ll never forget! 忘れない あなたをもう二度と離さないこの手の中！",
+          "text": "貴方の想い散り行く縁",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I’m binding you here! 逃さない 必ずもう一度私が捕まえるから！",
+          "text": "重なる月暈へ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの声が遠く聞こえる 水面に沈む光",
+          "text": "貴方の手を取ってこのまま",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "紅い花を添えて送ろう 静寂の花を...",
+          "text": "静かに消える",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの心 塵になるまで 近づく月傘へ",
+          "text": "朱い月と",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの手を引いてこのまま 静かに眠る",
+          "text": "I'll never forget",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "忘れない貴方を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もう二度と離さない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この手の中",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm binding you here",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "逃さない必ず",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もう一度私が捕まえるから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "貴方の声が遠く聴こえる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "水面に沈む光",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "朱い花を添えて贈ろう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "静寂の花を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "貴方の心塵になるまで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "近づく月暈へ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "貴方の手を引いてこのまま",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "静かに眠る",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -58177,7 +59175,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       103
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=3S-39Z6ANdg",
     "youtubeTitle": "[Touhou Vocal] [Foreground Eclipse] Oath of Allegiance (spanish & english subtitles)",
@@ -58209,7 +59207,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 751,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Oath of Allegiance",
+      "title": "Juramento de lealtad (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Am",
       "capo": "0",
@@ -58222,28 +59220,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Fm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Am - F - G - Em (x4)",
+            "text": "Fm - Eb - Gm - Ab - Cm - Eb - Fm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Am - F - G - Em",
+            "text": "Fm - Eb - Bb - Fm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: F - G - Am",
+            "text": "Ab - Eb - Cm - Ab",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Fm - Ab - D - Eb",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -58254,32 +59258,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¿Por quién doblan las campanas? (Yo te obedeceré).",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "¿Por quién se derrama esta sangre? (Aunque debería saberlo).",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Grabado en la lejanía, pronuncio mi juramento hacia ti (tu amor exige un sacrificio a cambio).",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -58288,253 +59268,310 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Me someto a tu voluntad, mas ¿acaso debo comprender",
+            "text": "¿Por quién doblan las campanas? (Te obedeceré)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "que tu afecto no es incondicional y reclama un tributo?",
+            "text": "¿Por quién derramo sangre? (Pero, ¿debería saberlo?)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ante el hechizo que cautiva el corazón, me arrodillaré para ser tus manos y tus pies;",
+            "text": "Grabándolo en la lejanía, te lo juro a ti.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sí, todo es por tu nobleza (mi devoción por ti es pura buena voluntad),",
+            "text": "(Tu amor pide algo a cambio,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "entrego mi cuerpo y lo consagro por entero (mi único deseo es pertenecerte).",
+            "text": "pide un sacrificio)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 3]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "La reverencia que siento hacia ti se confunde con el amor más profundo.",
+            "text": "Un corazón que se inclina al posar sus ojos en lo sobrenatural,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Conoces mi súplica? Anhelo convertirme en parte de ti.",
+            "text": "me arrodillaré y me convertiré en tus manos y tus pies.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Déjame escuchar tu voz y encontraré la fuerza para luchar,",
+            "text": "Sí, todo es por ti, mi honorable ser.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "incluso si mi reflejo jamás llega a habitar en tus pupilas.",
+            "text": "(Mi respeto hacia ti es como una buena voluntad)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Un rayo de luz atraviesa la penumbra de mi alma gris:",
+            "text": "Entrego este cuerpo y lo ofrendo todo.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "la bondad que me brindaste, el origen de todo en las palabras de aquel día.",
+            "text": "(¿Conoces mi deseo? —Bueno, quiero ser tuya)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "No puedo olvidarlo, resuena en mi pecho (deseo desesperadamente alcanzarte);",
+            "text": "Déjame escuchar esa voz,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "este latido tembloroso continuará por la eternidad mientras tú existas.",
+            "text": "así podré volverme fuerte,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Como un pequeño gato temblando bajo la tormenta implacable,",
+            "text": "incluso si yo no me reflejo en tus ojos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "el dolor de un corazón abandonado se transformó en mi razón de vivir.",
+            "text": "Un rayo de luz que se filtra en un corazón gris,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Dentro de un sueño del que no despierto, envío plegarias que no te alcanzan;",
+            "text": "la ternura que tú me regalaste.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "hojas de otoño que caen mientras repito tu nombre en susurros,",
+            "text": "Sí, el comienzo de todo, las palabras de aquel día.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "y el murmullo del viento en el cielo jamás se aparta de mis oídos.",
+            "text": "(Mi respeto hacia ti es como una buena voluntad)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Clímax]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Mi mundo de tristeza llega a su fin porque tú pronuncias mi nombre;",
+            "text": "No puedo olvidarlo, resuena en mi pecho.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "siempre estaré a tu lado dando hasta mi último aliento por ti.",
+            "text": "(¿Conoces mi deseo? —Deseo mortalmente alcanzarte)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ruego que me necesites ahora: te entregaré absolutamente todo mi ser.",
+            "text": "El latido de este pecho que aún sigue temblando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "mientras tú sigas ahí,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Outro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Abrazada contra tu pecho recuperé mi corazón, mientras el mundo se tiñe de blanco puro;",
+            "text": "no se detendrá, eternamente.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "estrechando esta alma sincera entre mis brazos, reúno un amor inmutable en mis manos.",
+            "text": "Golpeada por una lluvia intensa,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Por quién doblan las campanas? En la eternidad grabo mi juramento de lealtad hacia ti.",
+            "text": "como un gatito asustado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el dolor de un corazón abandonado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El sentido de mi vida",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "dentro de un sueño del que no despierto,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es transmitirte un deseo que no te alcanza.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Las hojas de los árboles que cambian de color y caen,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "palabras murmuradas una y otra vez que fluyen entre los instantes,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el susurro del viento que canta en este cielo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no se aparta, un zumbido incesante como el de aquel entonces.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi triste mundo llega a su fin",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "porque llamas mi nombre.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Siempre estoy a tu lado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "doy lo mejor de mí por ti.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desearía que necesitaras esto ahora,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "te daré todo de mí.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Abrazada contra tu pecho,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "recuperé mi corazón.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El mundo se va tiñendo de blanco,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "un alma pura y sin adornos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "estrechada entre estos brazos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "reuniendo en ambas manos un sentimiento inmutable.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Por quién doblan las campanas? (Te obedeceré)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Por quién derramo sangre? (Pero, ¿debería saberlo?)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Grabándolo en la lejanía, te lo juro a ti.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Tu amor pide algo a cambio,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pide un sacrificio)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -58581,6 +59618,12 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "誰が為に鐘は鳴り (I'll obey you)",
           "lineType": "lyrics",
           "red": false,
@@ -58593,79 +59636,67 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "遥か遠く刻み貴方へと誓う (Your love is asking something in return, asking sacrifice)",
+          "text": "遙か遠く刻み貴方へと誓う",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "私はあなたに従います しかし私は知るべきですか？",
+          "text": "(Your love is asking something in return",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの愛は無償でなく 代価が必要だと",
+          "text": "Asking sacrifice)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "妖かしにその目移ろい傾く心 私は傅き手足となろう",
+          "text": "妖かしにその目移ろい傾く心",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "そう全ては尊き貴方の為に (My respect to you is just like a goodwill)",
+          "text": "私は傅き手足となろう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "この身を投げ出し全てを捧ぐ (Do you know my wish — Well, I want to be yours)",
+          "text": "そう全ては尊き貴方の為に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 3]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "あなたに対する敬意 それは好意にも似ています",
+          "text": "(My respect to you is just like a goodwill)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "私の願いを知っていますか あなたのものになりたいのです",
+          "text": "この身を投げ出し全てを捧ぐ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "その声を聞かせて 私は強くなれる",
+          "text": "(Do you know my wish ―Well, I want to be yours)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "その声を聞かせて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私は強くなれる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -58677,127 +59708,43 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
           "text": "灰色の心に差す一筋の光",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "貴方が与えてくれた優しさ そう全ての始まり あの日の言葉",
+          "text": "貴方が与えてくれた優しさ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "忘れられないの 胸に響いて (Do you know my wish — I deadly wish to reach you)",
+          "text": "そう全ての始まり あの日の言葉",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "まだ震え続けるこの胸の脈動は 貴方がそこにいる限り途切れず永遠に",
+          "text": "(My respect to you is just like a goodwill)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "激しい雨に打たれ怯える子猫の様に",
+          "text": "忘れられないの 胸に響いて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "打ち捨てられた心の痛み 私の生きる意味は",
+          "text": "(Do you know my wish ―I deadly wish to reach you)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "覚めない夢の中で 貴方に届かぬ願い伝えて",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "色づいて落ちる木の葉 繰り返し呟いた言葉",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "間に間に流れるこの空に歌う風の囁きが離れない",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Clímax]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "My sad world comes to an end because you call my name",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I'm always next to you, I try my best for you",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I wish you need this now, I will give you my everything",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Outro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "貴方の胸に抱かれ 心を取り戻した 世界が白く塗り替えられて行く",
+          "text": "まだ震え続けるこの胸の脈動は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -58805,13 +59752,175 @@ window.STANDALONE_FALTANTES = [
       ],
       [
         {
-          "text": "飾らない無垢な魂 この腕に抱き締めて 変わらぬ思い両手に集めて",
+          "text": "貴方がそこにいる限り",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰が為に鐘は鳴り 遥か遠く刻み貴方へと誓う",
+          "text": "途切れず永遠に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "激しい雨に打たれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "怯える子猫の様に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "打ち捨てられた心の痛み",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の生きる意味は",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "覚めない夢の中で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あなたに届かぬ願い伝えて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "色づいて落ちる木の葉",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "操り返し呟いた言葉間に間に流れる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この空に歌う風の囁きが",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "離れない 止まぬ耳鳴りいつかの様に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "My sad world comes to an end",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Because you call my name",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm always next to you",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I try my best for you",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I wish you need this now",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I will give you my everything",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "貴方の胸に抱かれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "心を取り戻した",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "世界が白く塗り替えられてゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "飾らない無垢な魂",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この腕に抱き締めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "変わらぬ想い両手に集めて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰が為に鐘は鳴り (I'll obey you)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰が為に血を流す (But should I know)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "遙か遠く刻み貴方へと誓う",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Your love is asking something in return",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Asking sacrifice)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -59313,7 +60422,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       107
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=qRGLOh7mHyA",
     "youtubeTitle": "【東方Vocal／Metal】 焦燥ジェノサイド 「Shinigiwa Satelllite」",
@@ -59345,7 +60454,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 754,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "焦燥ジェノサイド (Shousou Genocide)",
+      "title": "Genocidio de impaciencia (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "D#m",
       "capo": "0",
@@ -59360,26 +60469,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: D#5 - B5 - C#5 - A#5 (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: D#5 - B5 - C#5 - A#5",
+            "text": "D#5 - B5 - C#5 - A#5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: B5 - C#5 - D#5",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D#5 - B5 - C#5 - A#5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "B5 - C#5 - D#5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -59390,20 +60517,20 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro Machacona de Doble Bombo]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "D#5 - B5 - C#5 - A#5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Doble Bombo Metalcore y Riff en D#5)",
-            "lineType": "lyrics",
+            "text": "(Doble Bombo Metalcore & Riff en D#5)",
+            "lineType": "header",
             "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -59414,38 +60541,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "D#5 - B5 - C#5 - A#5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En lo que me he convertido ahora, tú fuiste el precio a pagar para entenderlo.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Corriendo por el pasillo más oscuro, sin nada que nos quede por mostrar.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Voces retumbando en mi cabeza, desgarrando cada sueño que tuvimos,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡gritando con fuerza hacia las tinieblas, ya no existe vuelta atrás!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -59454,37 +60557,304 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "Entonces, en lo que me he convertido ahora,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tú fuiste el precio a pagar, entonces lo sabríamos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nunca te gustó esperar...",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llora en una botella y nos iremos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "llevándolo sin llegar nunca lejos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vacíalo todo, ven y libéralo todo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desquítate, desquítate con todos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "más que estar arriba y abajo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuenta su canción,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no puedo explicarlo, pero lo intenté todo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Y él muere aquí)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Maquinando, llévame volando hacia allá.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Solo sigue luchando)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y él nunca vuelve atrás tan lejos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y él nunca vuelve a casa.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ya veremos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Moriremos, suspiraremos, nunca veremos la luz del día)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "Algún animal frenético encadenado",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Todos estamos muertos, ¿por qué?)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo quédate junto a mi tiempo",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "B5 - C#5 - D#5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Genocidio de toda mi paciencia, consumiéndose en la desesperación!",
+            "text": "(Moriremos, suspiraremos, nunca veremos nuestra salida ahora mismo)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Quémalo todo, redúcelo a cenizas, no soportaré un día más así!",
+            "text": "Esperando la última llamada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Toma mi mano o déjame caer al vacío, nada importa al final!",
+            "text": "(Todos estamos muertos, ¿por qué?)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nunca desaparezcas sola, no me dejes atrás,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Nunca, por favor, no lo selles) (Sé una mentira)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llanto y penas quedan grabados, te voy a extrañar muchísimo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte) (Sigue con vida)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ni siquiera puedo soportarlo, te abrazo tan fuerte.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte…)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más, no más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hoy se hará largo, no me dejes atrás,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Nunca, por favor, no lo selles) (Sé una mentira)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llanto y penas quedan grabados, te voy a extrañar muchísimo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte) (Espera un momento)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ni siquiera puedo soportarlo, te abrazo tan fuerte.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte…)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nunca desaparezcas sola, no me dejes atrás,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Nunca, por favor, no lo selles) (Sé una mentira)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llanto y penas quedan grabados, te voy a extrañar muchísimo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte) (Sigue con vida)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ni siquiera puedo soportarlo, te abrazo tan fuerte.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte…)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más, no más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hoy se hará largo, no me dejes atrás,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Nunca, por favor, no lo selles) (Sé una mentira)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llanto y penas quedan grabados, te voy a extrañar muchísimo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte) (Sigue con vida)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ni siquiera puedo soportarlo, te abrazo tan fuerte.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(No puedo abrazarte tan fuerte…)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -59573,61 +60943,303 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "So what I have becoming now, you were the price to pay, then we'd know!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Running through the darkest hallway, nothing left for us to show.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Voices echoing in my head, tearing every dream we had,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "screaming loud into the black, there is no way turning back!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "B5 - C#5 - D#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Genocide of all my patience, fading into irritation!",
+          "text": "So what I have becoming now",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Burn it down, burn it away, I won't live another day!",
+          "text": "You were the price to pay, then we’d know",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Take my hand or let me fall, nothing matters after all!",
+          "text": "You never liked waiting for –",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cry in a bottle and we’ll go",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Taking never coming far",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Empty all and come and free all",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Take, take it out on everyone",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "More than be up and down",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tell his song",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I can’t explain it but I tried it all",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(And he dies here)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Scheming fly me off to there",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Just keep fighting)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "And he’s never reach back far",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "And he’s never reach back home",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We’ll see",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(We’ll die, we’ll sigh, we’ll never see the light of day)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Some chaining frenzied animal",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(We’re all dead, why)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just stay by my time",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(We’ll die, we’ll sigh, we’ll never see our way out right now)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Waiting for the last call",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(We’re all dead, why)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Never disappear alone, don’t place me over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Never please don’t seal) (Be a lie)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cry and woes are memorize, gonna miss you so bad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight) (Stay alive)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cannot even stand it, I hold you so tight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight…)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more, no more",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Today it will be along, don’t place me over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Never please don’t seal) (Be a lie)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cry and woes are memorize, gonna miss you so bad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight) (Hold the phone)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cannot even stand it, I hold you so tight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight…)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Never disappear alone, don’t place me over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Never please don’t seal) (Be a lie)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cry and woes are memorize, gonna miss you so bad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight) (Stay alive)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cannot even stand it, I hold you so tight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight…)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more, no more",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Today it will be along, don’t place me over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Never please don’t seal) (Be a lie)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cry and woes are memorize, gonna miss you so bad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight) (Stay alive)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cannot even stand it, I hold you so tight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(I can’t hold you so tight…)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60339,7 +61951,224 @@ window.STANDALONE_FALTANTES = [
     "playlistIndex": 756,
     "playlistOrder": 756,
     "hasTranslation": false,
-    "spanishVersion": null,
+    "spanishVersion": {
+      "title": "Inyección Omoikane (Versión en Español)",
+      "pages": [
+        [
+          {
+            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D5 - Bb5 - C5 - A5 (x4)",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D5 - Bb5 - C5 - F5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Bb5 - C5 - D5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Intro Rápida Melódica]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D5  -  Bb5  -  C5  -  A5  (x4)",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Verso 1 (English Translation & Vocals)]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "C5      A5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "",
+            "lineType": "empty",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Contemplando el cielo del este, para no despertar si esto es un sueño tenue,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cruzo el arcoíris de la frontera y me pierdo en la fantasía.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si existe una noche que nunca amanece, te guiaré hacia la profunda oscuridad;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "lo maravilloso se alejó y me di cuenta de tu mentira.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Omoikane, cruzando mil noches hasta el confín de la ficción,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "un nenúfar florecido en un falso paraíso.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ojos vacíos, ya no puedo detener este impulso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "llévame hacia la luna menguante.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tocando la melodía de la luna, enloqueciste un dulce compás;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "al otro lado del blanco plateado, hagamos sonar las campanas de la felicidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si existe una noche que nunca amanece, te guiaré hacia la profunda oscuridad;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "todo se aleja y duermo a tu lado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ah…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Omoikane, cruzando mil noches hasta el confín de la ficción,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "un nenúfar florecido en un falso paraíso.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ojos vacíos, ya no puedo detener este impulso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "hacia la luna menguante, eternamente.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La luz del alba; la luna somnolienta regresa al mar,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "llévame contigo solo una vez más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desapareció en la quietud de la noche,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "lejos, hacia la eternidad.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ]
+      ],
+      "totalPages": 1
+    },
     "pages": [
       [
         {
@@ -60421,151 +62250,133 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Looking straight forward at the eastern sky so I don’t wake up from this faint dream,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "crossing over the rainbow boundary, wandering into an illusion.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "If an eternal night exists, let it lure me into its deepest dark.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Wonders became distant to me, I noticed your lies!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Blocking thoughts, I’ll cross over thousands of nights till the end of this fiction!",
+          "text": "東の空を見つめ　淡い夢なら醒めぬよう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Water lily bloomed inside this false paradise!",
+          "text": "境界の虹を渡り　幻想に迷い込むの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Eyes emptied; I cannot hold back my impulses!",
+          "text": "明けぬ夜があるのなら　深い闇へと誘うわ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Lead me to the waning moon...!",
+          "text": "不思議が遠のいて　あなたの嘘に気づいた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C5      A5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Playing the melody of the moon, its madly sweet tune,",
+          "text": "思兼、千の夜を越えて　虚構の果てまで",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "beyond its silver, there must ring a bell of happiness.",
+          "text": "偽りの楽園に咲いた　睡蓮花",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "If an eternal night exists, let it lure me into its deepest dark.",
+          "text": "虚ろな瞳　衝動はもう止められない",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Everything became distant to me, I am sleeping by your side!",
+          "text": "下弦の月へ連れ出してよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Blocking thoughts, I’ll cross over thousands of nights till the end of this fiction!",
+          "text": "月の調べ奏でて　甘い旋律狂わせた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Head to the waning moon, for all eternity!",
+          "text": "白銀の向こう側で　幸せの鐘鳴らそう",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "The glint of the dawn sleeping moon returns to the ocean,",
+          "text": "明けぬ夜があるのなら　深い闇へと誘うわ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I disappeared into the silence of the night... Far, as far away from here...",
+          "text": "全てが遠のいて　あなたのそばで眠るの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "嗚呼…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "思兼、千の夜を越えて　虚構の果てまで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "偽りの楽園に咲いた　睡蓮花",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "虚ろな瞳　衝動はもう止められない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "下弦の月へ　永遠に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "黎明の光　まどろむ月は海へ還り",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もう一度だけ連れ出してよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "夜の静寂に消えていった",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "遠く　永遠くへと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60587,7 +62398,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       112
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=GZoytyrovus",
     "youtubeTitle": "C87【東方Vocal】深淵ナイトメア【Shinigiwa Satellite】",
@@ -60619,7 +62430,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 757,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "深淵ナイトメア (Shin'en Nightmare)",
+      "title": "Pesadilla del abismo (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Cm",
       "capo": "0",
@@ -60634,26 +62445,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: C5 - Ab5 - Bb5 - G5 (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: C5 - Ab5 - Bb5 - G5",
+            "text": "C5 - Ab5 - Bb5 - G5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Ab5 - Bb5 - C5",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "C5 - Ab5 - Bb5 - G5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Ab5 - Bb5 - C5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -60664,20 +62493,20 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "C5 - Ab5 - Bb5 - G5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Riff Pesado de Guitarra - C5 - Ab5 - Bb5 - G5)",
+            "text": "(Heavy Guitar Riff - C5 - Ab5 - Bb5 - G5)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -60688,38 +62517,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "C5 - Ab5 - Bb5 - G5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Cayendo en la pesadilla más profunda, con sombras susurrando en mi oído;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "perdido dentro de este abismo silencioso, ahogándome en un terror sin fin.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Cada destello de luz se ha vuelto cenizas, toda esperanza fue desgarrada,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡agujas heladas clavándose en lo más hondo de mi corazón sangrante!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -60728,31 +62533,286 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Ab5 - Bb5 - C5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Pesadilla del abismo insondable, no queda rastro de dicha humana!",
+            "text": "Empezando a tiempo, tú a solas,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Gritando en la noche congelada, muriendo por un solo rayo de luz!",
+            "text": "agárralo bajo mis rodillas,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "agradece mi parte de tanto poder,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos hacemos mayores, la distancia termina.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tomando mi tiempo, no puedes saberlo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nada en mi cuello te pertenece,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es una noche de insomnio que no puedes evadir,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos hacemos mayores, la distancia termina,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "empecemos de nuevo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando te vas, es cuestión de tiempo que no recuerde cómo me mantienes despierto otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cuando te vas, es hora de igualarlo, sabes que no puedo llevarlo bien lejos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ahora quiero que lo hagas, no es tan difícil,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cantar hasta el final, estamos locos porque terminó,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "todavía tendría tiempo para quedarme,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya no hay más secretos por allí.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Pasando el tiempo, tú a solas,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "agárralo bajo mis rodillas,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "agradece mi parte de tanto poder,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos hacemos mayores, la distancia termina.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tomando mi tiempo, no puedes saberlo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nada en mi cuello te pertenece,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es una noche de insomnio que no puedes evadir,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos hacemos mayores, la distancia termina,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "empecemos de nuevo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando te vas, es cuestión de tiempo que no recuerde cómo me mantienes despierto otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cuando te vas, es hora de igualarlo, sabes que no puedo llevarlo bien lejos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ahora quiero que lo hagas, no es tan difícil,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cantar hasta el final, estamos locos porque terminó,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "todavía tendría tiempo para quedarme,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya no hay más secretos por allí.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Te preocupa que alguien me esté viendo gritar aquí,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cerrando mis manos y empezando a temer?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Sientes que no te prestaré atención?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Llévame al subsuelo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Entonces, ¿qué se siente?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dime por qué me buscaste todo este tiempo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nunca me dejaste ver qué se siente,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quizás terminó desde el principio.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando te vas, es cuestión de tiempo que no recuerde cómo me mantienes despierto otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cuando te vas, es hora de igualarlo, sabes que no puedo llevarlo bien lejos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando te vas, es cuestión de tiempo que no recuerde cómo me mantienes despierto otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cuando te vas, es hora de igualarlo, sabes que no puedo llevarlo bien lejos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ahora quiero que lo hagas, no es tan difícil,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cantar hasta el final, estamos locos porque terminó,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "todavía tendría tiempo para quedarme,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya no hay más secretos por allí.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -60841,55 +62901,285 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Falling into the deepest nightmare, shadows whispering in my ear.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Lost inside this silent abyss, drowning in this endless fear!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Every light has turned to ashes, every hope is torn apart,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "cold needles piercing deep inside my bleeding heart!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Ab5 - Bb5 - C5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Nightmare from the deep abyss, nothing left of human bliss!",
+          "text": "Starting in time you alone",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Screaming in the frozen night, dying for a ray of light!",
+          "text": "Grab it in my under knees",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Thank my part of so may",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We spend older, distance over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Taking my time you can’t know",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nothing in my neck you own",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It’s sleepless night you can’t evade",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We spend older, distance over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Let’s start over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time a matter how I can’t remember you take me awake again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time about it’s to matching you know that I can’t take away well",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Now, I want you to, it’s not that hard",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "To sing through we’re mad it’s over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I’d still have time, to stay over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No secrets these by there anymore",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Spending in time you alone",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "Grab it in my under knees",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Thank my part of so may",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We spend older, distance over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Taking my time you can’t know",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nothing in my neck you own",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It’s sleepless night you can’t evade",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We spend older, distance over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Let’s start over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time a matter how I can’t remember you take me awake again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time about it’s to matching you know that I can’t take away well",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Now, I want you to, it’s not that hard",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "To sing through we’re mad it’s over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I’d still have time, to stay over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No secrets these by there anymore",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Do you worry someone’s watching me screaming here",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Closing my hands and starting to fear",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Do you feel that I won’t give you a big ear",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Take me to underground",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "So what is the feel?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tell me why you seeked me all along",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Never let me saw what is the feel",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Maybe it’s over all along",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time a matter how I can’t remember you take me awake again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time about it’s to matching you know that I can’t take away well",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time a matter how I can’t remember you take me awake again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "When you go, it’s time about it’s to matching you know that I can’t take away well",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Now, I want you to, it’s not that hard",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "To sing through we’re mad it’s over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I’d still have time, to stay over",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No secrets these by there anymore",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -61255,7 +63545,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 759,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "境界デッドエンド (Kyoukai Dead End)",
+      "title": "Callejón sin salida en la frontera (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -61270,26 +63560,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: E5 - C5 - D5 - B5 (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: E5 - C5 - D5 - B5",
+            "text": "E5 - C5 - D5 - B5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C5 - D5 - E5 - B5",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "E5 - C5 - D5 - B5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "C5 - D5 - E5 - B5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -61300,38 +63608,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "E5 - C5 - D5 - B5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Aquí vamos ahora, despiértame una vez más!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Por alguna razón que no logro comprender;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "salva tu alma mientras me quiebro hacia el final,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡antes de que llegue a olvidarme de ti!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -61340,181 +63624,272 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "E5 - C5 - D5 - B5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Arriésgate una vez más a conocer esta historia al compás del latido.",
+            "text": "Aquí vamos, ahora despiértame otra vez,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Pero ya no sé quién eres en realidad; no me culpes ahora por hacerme caer.",
+            "text": "es por alguna razón que no puedo hacerlo.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "No me hundas en el suelo, no me dejes saberlo;",
+            "text": "Salva tu alma mientras me quebré hacia el final,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡dímelo ahora mismo y márchate!",
+            "text": "antes de que me olvide de ti.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C5 - D5 - E5 - B5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Esto es todo por ahora, jamás volvimos a hablar del mundo exterior.",
+            "text": "Arriésgate, solía conocer esta historia en el ritmo otra vez,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Puedes resistir en ese lugar por mí mientras contemplas la frontera?",
+            "text": "pero simplemente no sé quién eres, no me culpes ahora por hacerme caer, todo por ellos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sin pronunciar otras palabras, ¿puedes tocar esa melodía para mí?",
+            "text": "No me derrumbes, no me lo hagas saber,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Es hora de despertar el sonido, mantente firme en cada latido!",
+            "text": "no, pero... dímelo ahora y vete.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Ha llegado el momento de volver a vivir, resiste en pie para que lo sepas!",
+            "text": "Esto es para siempre por ahora, nunca hablamos del mundo,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "E5 - C5 - D5 - B5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aquí vamos de nuevo, despiértame y salva tu alma antes de que te olvide.",
+            "text": "¿puedes soportar ese lugar por mí, mientras alzas la vista hacia el...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Tal vez por una oportunidad así, ella vendría a recoger lo que estoy perdiendo.",
+            "text": "Pero solo atrévete al reto, nunca decimos otras palabras,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Salvamos tu tiempo, tan solo concédeme un instante tras otro...",
+            "text": "¿puedes tocar esa pieza por mí? ¿Por qué nunca, nunca desciende?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Toma una oportunidad rugiendo en el compás otra vez! A tiempo... A tiempo...",
+            "text": "Es hora de despertar el sonido,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C5 - D5 - E5 - B5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Esto es para siempre ahora, en el callejón sin salida de la frontera.",
+            "text": "mantente firme en cada golpe,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Puedes sostener ese lugar por mí mientras miras hacia el abismo?",
+            "text": "ahí es hora de volver a la vida,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Puedes interpretar esa pieza por mí, que jamás se derrumba?",
+            "text": "mantente firme para que lo sepas.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Es hora de despertar el estruendo, mantente en pie en cada pulso!",
+            "text": "Aquí vamos, ahora despiértame otra vez,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Es el momento de renacer una vez más al otro lado del límite!",
+            "text": "es por alguna razón que no puedo hacerlo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Salva tu alma mientras me quebré hacia el final,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "antes de que me olvide de ti.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Podría ser por una oportunidad así,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ella vendría a recibirla, pero estoy desperdiciando lo que eres.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Sí ahorramos tu tiempo, solo dame tiempo una y otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tú eres…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esto es para siempre por ahora, nunca hablamos del mundo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿puedes soportar ese lugar por mí, mientras contemplas el...",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Pero solo atrévete al reto, nunca decimos otras palabras,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿puedes tocar esa pieza por mí? ¿Por qué nunca, nunca desciende?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Es hora de despertar el sonido,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mantente firme en cada golpe,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ahí es hora de volver a la vida,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mantente firme para que lo sepas.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Arriésgate, solía conocer este rugido en el ritmo otra vez,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pero simplemente no sé quién eres, no me culpes ahora por hacerme caer,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "a tiempo…. a tiempo….",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "a tiempo…. a tiempo….",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esto es para siempre por ahora, nunca hablamos del mundo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿puedes soportar ese lugar por mí, mientras contemplas el...",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Pero solo atrévete al reto, nunca decimos otras palabras,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿puedes tocar esa pieza por mí? ¿Por qué nunca, nunca desciende?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Es hora de despertar el sonido,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mantente firme en cada golpe,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ahí es hora de volver a la vida,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mantente firme para que lo sepas.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -61579,205 +63954,271 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Here we go now, awake me again!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "It’s some reason I can’t do.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Save your soul as I broke to the ending,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "before I forget about you!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E5 - C5 - D5 - B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Take a chance, it’s used to know this story in the beat again.",
+          "text": "Here we go now awake me again",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "But I just don’t know who you are, don’t blame me now to make me fall down.",
+          "text": "It’s some reason I can’t do",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Don’t bring me down, don’t let me know,",
+          "text": "Save your soul as I broke to the ending",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "tell me now and go!",
+          "text": "Before I forget about you",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C5 - D5 - E5 - B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "This is ever for now, we never speaking of the world.",
+          "text": "Take a chance, it’s used to know this story in the beat again",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Can you stand that place for me, while you stare at the border?",
+          "text": "But I just don’t know who you are, don’t blame me now, to make me fall down, all for them",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "We never speaking other words, can you play that piece for me?",
+          "text": "Don’t bring me down, don’t let me know",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "It’s time to awake the sound, stand alright every single beat!",
+          "text": "Don’t but – tell me now and go",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "There it’s time to come alive again, stand alright so you know!",
+          "text": "This is ever for now we never speaking of the world",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "E5 - C5 - D5 - B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Here we go now, awake me again, save your soul before I forget about you.",
+          "text": "Can you stand that place for me, while you stare up the –",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Could be for a chance like so, she’d come and receive what I’m wasting.",
+          "text": "But only dare of the dare, we never speaking other words",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "We did save your time, just give me time after time...",
+          "text": "Can you play that piece for me, why it’s never to never coming down",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Take a chance, roaring in the beat again! In time... In time...",
+          "text": "It’s time to awake the sound",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "C5 - D5 - E5 - B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "This is ever for now, we never speaking of the world.",
+          "text": "Stand alright every single beat",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Can you stand that place for me, while you stare at the border?",
+          "text": "There it’s time to alive again",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Can you play that piece for me, why it’s never coming down?",
+          "text": "Stand alright so you know",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "It’s time to awake the sound, stand alright every single beat!",
+          "text": "Here we go now awake me again",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "There it’s time to come alive again, stand alright so you know!",
+          "text": "It’s some reason I can’t do",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Save your soul as I broke to the ending",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Before I forget about you",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Could be for a chance like so",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "She’d come and receive but I’m wasting you are",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We did save your time, just give me time after time",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You are…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "This is ever for now we never speaking of the world",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Can you stand that place for me, while you stare at the –",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But only dare of the dare, we never speaking other words",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Can you play that piece for me, why it’s never to never coming down",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It’s time to awake the sound",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Stand alright every single beat",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "There it’s time to alive again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Stand alright so you know",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Take a chance, it’s used to know this roaring in the beat again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But I just don’t know who you are, don’t blame me now, to make me fall down,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In time…. In time….",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In time…. In time….",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "This is ever for now we never speaking of the world",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Can you stand that place for me, while you stare at the –",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But only dare of the dare, we never speaking other words",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Can you play that piece for me, why it’s never to never coming down",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It’s time to awake the sound",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Stand alright every single beat",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "There it’s time to alive again",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Stand alright so you know",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -61831,7 +64272,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 761,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "感染フラジャイル (Kansen Fragile)",
+      "title": "Frágil infección (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Bm",
       "capo": "0",
@@ -61846,26 +64287,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: B5 - G5 - A5 - F#5 (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: B5 - G5 - A5 - F#5",
+            "text": "B5 - G5 - A5 - F#5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: G5 - A5 - B5 - F#5",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "B5 - G5 - A5 - F#5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "G5 - A5 - B5 - F#5",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -61876,20 +64335,20 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "B5 - G5 - A5 - F#5 (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Riff Post-Hardcore - B5 - G5 - A5 - F#5)",
+            "text": "(Post-Hardcore Riff - B5 - G5 - A5 - F#5)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -61900,38 +64359,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "B5 - G5 - A5 - F#5",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Te apresuras a entregarme cosas que me hacen sentir tan especial;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "pero todos los poderes que te di resultan desechables, tan descartables para ti.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡Me das la espalda, dirigiéndote hacia la fisura y el miedo!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡Huyendo lejos, tan lejos para salvarte... maldiciéndome una y otra vez!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -61940,127 +64375,164 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G5 - A5 - B5 - F#5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Corro para besarte mientras me pierdo a mí mismo en el intento;",
+            "text": "Los apresuré a través de lo que me das,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡dame un lugar donde permanecer a tu lado, no tan lejos de ti!",
+            "text": "soy especial, tan especial,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Maldigo estas luces que me hacen perder el rastro para alcanzarte, amor mío,",
+            "text": "pero todos los poderes que te di",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡quiero gritar contra mi propia fragilidad!",
+            "text": "todos desechables, tan desechables que tú...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "B5 - G5 - A5 - F#5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Parece que toda esta infección ha sido arrojada sobre mis hombros;",
+            "text": "Alejándome,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "ahora estoy perdido en ti, extraviado en mis viejas costumbres.",
+            "text": "dirigiéndome a la fisura, el miedo se retira,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Todo este peso cayó sobre mí,",
+            "text": "huyendo muy lejos,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡condenado a dejar al descubierto mi debilidad!",
+            "text": "yendo hasta el final para convertirlo...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G5 - A5 - B5 - F#5",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Corro hacia tus labios mientras mi propia sombra se desvanece;",
+            "text": "Condenado para mí,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡concédeme un rincón junto a ti, no me apartes tan lejos!",
+            "text": "condenado para mí.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cegado por las luces pierdo el rastro para aferrarme a tu amor,",
+            "text": "Corro a besarte mientras me pierdo a mí mismo,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "perdido en tu contagio... ¡Condenado en esta frágil obsesión!",
+            "text": "así que dame mi propia postura pidiéndotelo, tal vez no tan lejos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "maldigo mis luces, perdí el rastro para apoderarme de mi amor,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quiero gritarme a mí mismo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Parece deberse a que esto me fue arrojado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "perdido en ti, perdido en mis caminos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Parece deberse a que esto me fue arrojado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "condenado a ver el fin de mí.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Corro a besarte mientras me pierdo a mí mismo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "así que dame mi propia postura pidiéndotelo, tal vez no tan lejos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "maldigo mis luces, perdí el rastro para apoderarme de mi amor,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quiero gritarme a mí mismo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Parece deberse a que esto me fue arrojado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "perdido en ti, perdido en mis caminos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Parece deberse a que esto me fue arrojado,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "condenado a ver el fin de mí.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -62149,151 +64621,163 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "You rush to give me things, make me feel special, so special.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "But the powers all I gave you are all disposable, so disposable.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Turning me away, heading for fissure, fear, retire!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Running far away, going as far to make yourself... Damned to me! Damned to me!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "G5 - A5 - B5 - F#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "I run to kiss you while I’m missing myself,",
+          "text": "Rushed them through you give me",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "so give me a place to stand beside you, maybe not too far away!",
+          "text": "I am special, so special",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Damn these lights, I’m off the scent to seize you, my love,",
+          "text": "But the powers all I gave you",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I want to scream at myself!",
+          "text": "All disposable, so disposable that you",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "B5 - G5 - A5 - F#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "It seems like this has been tossed on me,",
+          "text": "Turning me away",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "now I’m lost in you, lost to my old ways.",
+          "text": "Heading fissure fear retire",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "It seems like this has been tossed on me,",
+          "text": "Running far away",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "damned to expose me!",
+          "text": "Going to the end to make him",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "G5 - A5 - B5 - F#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "I run to kiss you while I’m missing myself,",
+          "text": "Damned to me",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "so give me a place to stand beside you, not too far away!",
+          "text": "Damned to me",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Damn these lights, I’m off the scent to seize my love,",
+          "text": "Run to kiss you while I’m missing myself",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "lost in you, lost to my ways... Damned to expose me!",
+          "text": "So give me my own stand asking you, maybe not so far",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Damn my lights I’m off scent to seize my love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I want to scream at me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seems to because this been tossed to me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lost in you, lost to my ways",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seems to because this been tossed to me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Damned to see out me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Run to kiss you while I’m missing myself",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "So give me my own stand asking you, maybe not so far",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Damn my lights I’m off scent to seize my love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I want to scream at me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seems to because this been tossed to me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lost in you, lost to my ways",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seems to because this been tossed to me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Damned to see out me",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -63605,154 +66089,6 @@ window.STANDALONE_FALTANTES = [
     "playlistIndex": 764,
     "playlistOrder": 764,
     "hasTranslation": true,
-    "spanishVersion": {
-      "title": "はれのひのうた",
-      "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
-      "tone": "G",
-      "capo": "0",
-      "chordsScheme": "Intro: G - C - D - Em (x4)\nVerso: G - D - Em - C\nCoro: C - D - G - Em",
-      "pdfFile": "faltantes.pdf",
-      "pdfPage": 88,
-      "pdfPages": [
-        88
-      ],
-      "pages": [
-        [
-          {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Intro: G - C - D - Em (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Verso: G - D - Em - C",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Coro: C - D - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Intro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G - C - D - Em (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Arreglo Tradicional y Guitarras Rock)",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "G - D - Em - C",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Mañana será día de fiesta sagrada, dejando atrás el ayer ordinario en el bosque de la montaña;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "el banquete de los dioses está por comenzar mientras resuenan los tambores de llamada.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Cuando el horizonte se tiñe de carmesí y se encienden las antorchas del festival,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "espíritus y humanos se toman de las manos haciendo florecer sonrisas en este día radiante.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Entona con fuerza el canto del día festivo!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡Que viaje sobre las alas del viento hasta más allá del océano!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Porque mañana sin duda será un día maravilloso,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡echemos a volar con una carcajada todas las lágrimas del ayer!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          }
-        ]
-      ]
-    },
     "pages": [
       [
         {
@@ -63816,61 +66152,187 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "明日ハレの日、ケの昨日 風が吹き抜ける山の杜",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "神々の宴が始まる 合図の太鼓が鳴り響く",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "空は茜色に染まり 祭りの火が灯る頃",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "鬼も人も手を取り合って 笑顔咲かせる晴れの日よ",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "はれのひのうた 高らかに歌え！",
+          "text": "あなたが悲しい顔をする日は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "風に乗せて 遠く海の向こうまで！",
+          "text": "私も悲しい一日になる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "明日はきっといい日になるから",
+          "text": "同じ日常に心すりへり",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "笑い飛ばそう 昨日の涙も！",
+          "text": "もう屋で明日が見えなくなって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "雲の空 心は雨ゆり 大丈夫 明日はあれだってな",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "悲しい時 辛い時もすぐすぐ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Believe the way you are",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あの空へ届くような Snow goes down this hill",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I know I know わかるよ さあ 顔に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I know I know になる理由は",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Let me show you everything",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あなたの笑顔を見られたが",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You don't say you're possible 君を特別な日に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Be with a panda today",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "たださのはいつもあなただった",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You're gonna be so bad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "覚えてて一緒にするんだ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "悲しいことも二人分かり",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "So cold down to the night for a day",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "輝いたってさ 傷ついた時も",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sliess, floating",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "自分の無力さに 打ちのね それだけよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "It's not because of you",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "隣の雨はきっと 大地をはじくみ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No, forget it",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "緑はやがて空 花を咲かせるから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "夜は誰の日 今日も 日々になる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm a liar 誰があなた 触れるような幸せで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm a liar 誰にも 結局の道を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm a liar 誰にも 結局の道を 見ながら騒ぎて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -63892,7 +66354,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       128
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=vT0NRg9UjjM",
     "youtubeTitle": "【東方Metalcore】かちかち山 - ふしぎのうた",
@@ -63924,7 +66386,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 767,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "ふしぎのうた (Fushigi no Uta)",
+      "title": "Canto de maravilla (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -63937,28 +66399,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: E]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Em - C - D - B7 (x4)",
+            "text": "C - Ab - Gm - Abm - Gm - Ab - G",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Em - C - D - Bm",
+            "text": "C#m - Cm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C - D - Em - Bm / C - D - Em",
+            "text": "Cm - Bb - Eb - Fm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Ab - Bb - Gm - Ab",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -63969,20 +66437,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro Metalcore Doble Bombo]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - B7 (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Riff Metalcore y Doble Pedal)",
+            "text": "(Metalcore Riff & Doble Pedal)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -63991,40 +66453,10 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1]",
+            "text": "[Verso 1 (Vocal: めらみぽっぷ / Rap: Milae)]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Alicia en el país de las maravillas, extraviada en lo profundo del bosque oscuro;",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "las agujas del reloj comienzan a girar en sentido contrario.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Persiguiendo al conejo blanco hasta caer en el fondo del abismo,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "donde una dulce fiesta del té resuena con la melodía de la locura.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -64033,73 +66465,328 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Puente Screamo]",
+            "text": "Vamos, si das un paso cruzando esa puerta,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vamos, a ti también te haré parte de la familia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[SCREAM]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - B7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Despierta ya! ¡Contempla este país de maravillas hecho de gritos!",
+            "text": "mueres por quererlo y no puedes ayudarme, ah,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Nada es real dentro de este sueño retorcido!",
+            "text": "hasta que se detenga, habré sentido tanta emoción.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "Nunca lo pierdes, no te lo lleves,",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "sin importar cómo vayas a llamar a ese enamoramiento esperanzado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Una cálida luz del sol, tras mis párpados,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "parece invocar al sueño, tan tierna;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "palabras que engañan con una sonrisa radiante,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "me abrazó como si me amara con devoción.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso la calidez en la que nos uníamos,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "incluso un amor que no es más que una farsa,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "si logra llenar el vacío del corazón...",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[RAP]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "C - D - Em - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Cantemos juntos la canción del misterio,",
+            "text": "vadeando a través de la puerta,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "dentro de este laberinto del que nadie puede regresar.",
+            "text": "¿pueden las voces elegir al amor mío?",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Alicia, toma mi mano y bailemos sin descanso",
+            "text": "Robaste el amor que es una réplica,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "hasta que llegue el mismísimo final del mundo!",
+            "text": "quiero el que está en el suelo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Quiero que te asegures",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "de que nunca lo logres hacer,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "por favor detente, no te lo lleves, ah,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no es por esto que estoy completamente sola en casa.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un amor distorsionado como al marchitarse,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "trazó que viviría allí;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "como si al guardarlo en la palma de la mano desapareciera,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vagó por lo profundo y se volvió del revés.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El vacío imposible de llenar,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "como cadenas enredadas,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en lo más hondo de las emociones,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "me atrapa y no me suelta.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[RAP]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "siempre tenlo hacia mi,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no puede ser un favor para,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quiero la calidez que siempre es el amor,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cautiva de lo engañoso incluso en el vacío.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nunca, jamás pierdas mi,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "guárdalo, guárdalo en mi,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "viértelo, luego viértelo, luego viértelo para amar,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nada más que, nada más que,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "jaja de brr.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[SCREAM]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "entonces, ¿por qué no lo dejas, sí?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Por qué irse cuando yo lo creé?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Sé que me odias,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "esta es mi arma secreta.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mientras sigo ahogándome en una falsa felicidad atrapada,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque por fin el mañana me sonría así,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no se borra de mi corazón, soy motivo de risa.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si viste mi rechazo, aunque todos lo sujeten con fuerza,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no se darán la vuelta a mirarme;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "me abrazó como si tuviera miedo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi secreto desaparece.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -64164,85 +66851,327 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "不思議の国のアリス 迷い込んだ森の奥",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "時計の針は逆さまに回り始める",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ウサギを追いかけて落ちた奈落の底で",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "甘いお茶会 狂気の調べが響き渡る",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Scream Break (天舞音 叫子)]",
+          "text": "さあ、その扉を一歩潜ったなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "さあ、あなたも家族にしてあげる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[SCREAM]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Wake up! Look at this wonderland of screams!",
+          "text": "you dying want it, and can’t help me, ah",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Nothing is real in this twisted dream!",
+          "text": "until it stops, I’ll have felt so emotion",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "you never lose it, don’t take it away,",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
+          "text": "no matter how you’re gonna call that the hopeful crush",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "暖かな日差しが、瞼の裏で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "眠りを呼びそう、優しくて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "鮮やかは笑顔で騙す言葉",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "慈しむように抱きしめた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "睦んでいた温もりも",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "たかが偽りの愛も",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "心の隙間埋めるなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[RAP]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "不思議のうたを歌いましょう",
+          "text": "wading through the door",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "誰も帰れない迷宮の中で",
+          "text": "can voices picking the sweetheart",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "アリス、手を取って踊りましょう",
+          "text": "you stole the love that’s replica",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "世界の終わりが訪れるまで！",
+          "text": "i want the one that is on the floor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "i want you to make sure",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "that you be to make never",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "please stop, don’t taking away ah",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "this isn’t why I’m home all alone",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "散る時のように歪んだ愛は",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "そこに生きるとそれ描いた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "手のひらでしまって消えるように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "奥さ迷って裏がいた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "満たせない虚しさは",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "絡まった鎖のように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "感情は奥底は",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "捕らえて放さないの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[RAP]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "always have it to my",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "cannot is a please for",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I want the warm is always the love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "captive to deceptive even the void",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "never, ever, lose my,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "keep it, keep it, in my,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pour it, then pour it, then pour it, to love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "no more than, no more than,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "haha de brr",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[SCREAM]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "so why don’t let it yeah",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "why go when I created",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I know that you hate me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "this is my secret weapon",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "掴まれた虚幸福に溺れたまま",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "やっと明日こんなに笑いかけても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "心に消えなく　笑いぐさ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "嫌見たなら、皆に強く握っても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "振り返してくれないの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "怖いように抱きしめた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の秘密がなくなる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -64655,154 +67584,6 @@ window.STANDALONE_FALTANTES = [
     "playlistIndex": 772,
     "playlistOrder": 772,
     "hasTranslation": true,
-    "spanishVersion": {
-      "title": "よすずめのうた (Vocal Version)",
-      "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
-      "tone": "Am",
-      "capo": "0",
-      "chordsScheme": "Intro: Am - F - G - C (x4)\nVerso: Am - F - G - Em\nCoro: F - G - Am",
-      "pdfFile": "faltantes.pdf",
-      "pdfPage": 135,
-      "pdfPages": [
-        135
-      ],
-      "pages": [
-        [
-          {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Intro: Am - F - G - C (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Verso: Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Coro: F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Intro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - C (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Guitarra Melódica y Flauta Tradicional)",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "El canto del gorrión nocturno resuena rasgando la noche cerrada,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "haciendo señas al viajero que se extravió en la ceguera de las sombras.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Atraído por el aroma cálido de aquel puesto iluminado en la penumbra,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "esta noche también comienza el banquete: ¡canta y danza, gorrión de la noche!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Canción del gorrión nocturno, melodía que alumbra la oscuridad,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "acurrucándose junto a los corazones que perdieron el rumbo!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Sigamos cantando sin parar hasta que despunte el amanecer,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "¡batiendo con fuerza nuestras pequeñas alas hacia el cielo!",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          }
-        ]
-      ]
-    },
     "pages": [
       [
         {
@@ -64866,61 +67647,193 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "夜雀の歌声 闇夜を切り裂いて響く",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "鳥目の中に迷い込んだ旅人を手招きする",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "暗闇の屋台 香ばしい匂いに誘われて",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "今宵も宴が始まる 歌えや踊れ夜雀よ",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "よすずめのうた 闇を照らすメロディ",
+          "text": "夜に響く歌は君への なりやむくは繋い想い",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "迷子の心に寄り添うように",
+          "text": "途切れのメロディ 求まらない全部でリイラっていい",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "夜明けが来るまで 歌い続けよう",
+          "text": "あることは何もない ローカーはした",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "小さな翼で 羽ばたきながら！",
+          "text": "約束の夜は今も 忘れるメモリ 不悩みなのか",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "光が照らすように Castle this ball",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "自信の爆発を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "導いているのは 飛ばす",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We got the best part この涙",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "So let's get it Choward 不安の恨みを",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ふかす Bad body",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "はなくてじゃない 場所の",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bad power 月の光に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Let's do it again!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I don't wanna go home",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Won't get a good job",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "How's it gonna go?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I don't wanna be disturbed by anyone",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "And I'm deeply against all my self",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hey, hey, for me,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Depending on this story anymore",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But how many doesn't see again?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You don't house me,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I don't doubt me",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Wanna get a study or a... Yeah!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "This is a monster!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No one to be...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "This is a failure!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just in my mind ささやわなさ 少し生きるよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "おやつさ 僕がここまで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "僕たちで 僕らで 僕は",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "僕らけさ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -64974,7 +67887,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 773,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Rosarium",
+      "title": "Rosario (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Dm",
       "capo": "0",
@@ -64987,34 +67900,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Bm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Dm - Bb - C - F - A7 (x2)",
+            "text": "Fm - Bm - A - Bm - A - Bm - A - Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Dm - Bb - C - F",
+            "text": "Bm - C#m - A - E",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Puente: Bb - C - Dm - A7",
+            "text": "Bm - F#m - A - Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Bb - C - Dm - F",
+            "text": "A - Bm - A - Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -65025,20 +67938,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Dm - Bb - C - F - A7 (x2)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Piano y Cuerdas Melódicas)",
+            "text": "(Piano & Cuerdas Melódicas)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -65049,26 +67956,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Dm - Bb - C - F / Dm - Bb - C - A7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "El amor ha llegado a un callejón sin salida; el color de esa flor se derrama de mis palmas,",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "mientras el viento que ocultó su paradero deja tras de sí una tenue fragancia.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -65077,103 +67966,176 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Dm - Bb - C - F / Dm - Bb - C - A7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En algún rincón dormita la semilla de una rosa, soñando con una tierra que jamás ha visto;",
+            "text": "El amor es un callejón sin salida,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pasando las páginas de las cuatro estaciones, hunde sus raíces en la tierra y alza su tallo.",
+            "text": "el color de esa flor que se derrama y cae de la palma de mi mano,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm / Bb - C - A7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Atrayendo mis dedos vacilantes, este cariño profundo es una espina imposible de arrancar;",
+            "text": "un leve aroma que dejó atrás",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "perseguir aquello que jamás podrá ser nuestro, aun sabiendo que significa perderlo todo.",
+            "text": "el viento que desapareció sin rastro.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm - F / Bb - C - A7 - Dm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¿Son las flores un sueño o una ilusión que nos roba el aliento en un parpadeo?",
+            "text": "La semilla de rosa que dormita en algún lugar",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Clavando sus espinas en este pecho temeroso que huía del sufrimiento;",
+            "text": "sueña con una tierra que jamás ha visto;",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "desde una distancia donde no pueda ser herida, contemplo este anhelo inalcanzable,",
+            "text": "pasa las páginas de las cuatro estaciones,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "abrazando la tristeza teñida del mismo rojo que la sangre en mis brazos... Rosarium.",
+            "text": "echa raíces hondas en la tierra y extiende su tallo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Como tentando a mis dedos indecisos, el cariño es una espina que no se puede extraer;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "perseguir lo que no se puede poseer es, sí, aun sabiendo que significa «perder».",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La flor es sueño o ilusión, roba el parpadeo;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "clava sus garras en un pecho cobarde que temía al dolor.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un anhelo que no se atreve a mirar de cerca, a una distancia que no hiere;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "acepta la melancolía, del mismo color que la sangre que corrió por mi brazo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desde la tierra del jardín de flores,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tu vida que ha vivido sin apartarse ni un solo paso;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "odio la próxima reencarnación",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "que habita en el fruto podrido.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Recordé el diseño de aquel vitral agrietado;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "oh, flor que esperó en vano mi necedad, se marchitó, se deshojó y se desvaneció como el rocío.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Qué se supone que puedo aferrar en el fluir del tiempo?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso los pecados cometidos acabarán convirtiéndose en cosas del pasado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Entonces aceptaré ese dolor una y otra vez;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mientras saboreo el último secreto, vayamos cayendo.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tú eres una flor efímera, robas el parpadeo;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "clava sus garras en un pecho cobarde que temía al dolor.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un anhelo que no se atreve a mirar de cerca, a una distancia que no hiere;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "se funden en uno solo, el aroma residual de la sangre que fluye por el cuerpo.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -65238,79 +68200,73 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "愛は行き止まり 手のひら零れ落ちていくその花の色",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "行方くらました風が残した 幽かな香り",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "どこかで微睡む薔薇の種は 見たことのない郷の夢を見る",
+          "text": "愛は行き止まり",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "四季の頁めぐり 土深く根を張り茎を伸ばす",
+          "text": "手のひら零れ落ちていくその花の色",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "戸惑う指先を誘うような 愛しさは抜けない棘",
+          "text": "行方くらました風が残した",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "手に入れないものを追い求めることは そう 「失う」と知っても",
+          "text": "幽かな香り",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "どこかで微睡む薔薇の種は",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[サビ / Coro]",
-          "lineType": "header",
+          "text": "見たことのない郷(くに)の夢を見る",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "花は夢か幻 瞬きを奪う",
+          "text": "四季の頁めぐり",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "土深く根を張り茎を伸ばす",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "戸惑う指先を誘うような　愛しさは抜けない棘",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "手に入れないものを追い求めることは　そう　「失う」　と知っても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "花は夢か幻　瞬きを奪う",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65322,13 +68278,97 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "傷付かない距離で 見極めない 憧憬",
+          "text": "傷付かない距離で　見極めない憧憬(こい)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "切なさ受け止め 腕を伝った血と同じ色... Rosarium.",
+          "text": "切なさ受け止め　腕を伝った血と同じ色",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "花園の地から",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "一歩も離れずに生きてきた　君の命",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "腐った果実に宿る",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "次の輪廻が憎たらしい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひび割れたステンドグラスの　図案を思い出した",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "僕の愚かさを待ちぼうけして枯れ散った　露と消えた花よ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "時の流れに何を　掴めるというの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "犯した罪さえ　やがて去りしものに変わる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ならばその痛みを　何度も受け入れよう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "最後の秘密を　噛み締めながら　堕ちていこう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君は儚い花　瞬きを奪う",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "痛みを恐れた弱気な胸に爪を立て",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "傷付かない距離で　見極めない憧憬(こい)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひとつに溶け合う　躯流れる血の残り香",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65382,7 +68422,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 891,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Sono Tadashiki Kotoba no Moto ni (その正しき言葉の因りて)",
+      "title": "Bajo esas palabras justas (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -65395,28 +68435,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Gm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Em - C - D - G (x4)",
+            "text": "Gm - Cm - Gm - C - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Em - C - D - Bm",
+            "text": "C - Gm - Cm - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C - D - Em",
+            "text": "Gm - Cm - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Cm - Gm - Cm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -65427,20 +68473,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Introducción Sinfónica y Guitarra Progresiva)",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
+            "bold": true
+          },
+          {
+            "text": "(Introducción Sinfónica & Guitarra Progresiva)",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -65449,40 +68489,10 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Discurso Inicial]",
+            "text": "[語り / Discurso Inicial]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Todos los seres que poseen vida llegan hasta este tribunal al momento de su muerte;",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "juzgaré cada uno de los innumerables pecados que acumularon hasta agotar su aliento.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Esas culpas jamás podrán ser perdonadas sin antes recibir su justo veredicto;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "por lo tanto, procedo ahora mismo a dictar sentencia.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -65491,127 +68501,206 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1 (Parte I)]",
+            "text": "Todo ser que posee vida llega finalmente hasta aquí por medio de su muerte.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Los innumerables pecados que acumuló hasta agotarse su existencia, este ser los juzga y sentencia.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esos pecados, sin ser juzgados,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "jamás serán perdonados; así pues, ahora los juzgaré.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque al fin viviera con pureza, en la falsa calamidad que recibió en su cuerpo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aquello que quedó al descubierto es tu pecado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Vive, sin embargo; muere, sin embargo;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin tener fin, conviértete en un ser que vuelve a vivir acumulando nuevos pecados.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(I)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aunque creas haber vivido con pureza hasta el final, la calamidad de mentiras que cargaste revela tu pecado;",
+            "text": "Que incluso lo profundo de ese corazón será juzgado por igual,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "tanto en la vida como en la muerte nada termina: renacerás acumulando nuevas faltas en tu caminar.",
+            "text": "al saber que jamás podrá escapar de ello, nada permanece en calma.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Al comprender que ni el rincón más oculto del corazón escapa al juicio, toda falsa calma se desvanece;",
+            "text": "Mientras la prueba de haber vivido se interpreta como karma,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "asume la huella de tu vida pasada como tu karma, y haz de tu próxima existencia un camino de virtud.",
+            "text": "interpreta la vida venidera que vivirás como una obra virtuosa.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro (Parte II)]",
+            "text": "(II)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "C - D - Em - Bm / C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Pues aquello que enfrentarás es como caminar a solas por un páramo desolado,",
+            "text": "En verdad, eso es",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "como buscar un rumbo en soledad a través de un yermo sin senderos,",
+            "text": "como caminar en solitario por un páramo infinito,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "como sobrevivir solo en una llanura infinita... ¡A eso es a lo que llamamos pecado!",
+            "text": "como buscar en solitario por un páramo sin caminos,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mientras exista vida es inevitable acumular culpas a cada paso,",
+            "text": "como vivir en solitario en un páramo sin límites.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pues no hay un solo ser humano sobre la tierra que esté libre de falta.",
+            "text": "En verdad, a eso se le llama pecado.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "Puesto que aquello que se acumula mientras se vive es algo jamás evitable,",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Outro (Parte III)]",
+            "text": "en realidad, no existe entre los hombres nadie libre de pecado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mas pienso que el hombre no debe vivir temblando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tan solo por interrogarse dónde yace su pecado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Por tanto, sin perder de vista ese camino, sin extraviarse en lo infinito,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pisa con firmeza en lo inagotable; simplemente vive con rectitud.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(III)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Avanza sin vacilar ni extraviarte por tu senda, sin arrodillarte jamás ante la maldad;",
+            "text": "Avanza por ese camino sin vacilar y sin dudar,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sabiendo que tu salvación depende únicamente de ti mismo, conviértelo en el faro de tu próxima vida.",
+            "text": "sin arrodillarte jamás ante lo impío.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Consagra hasta el último límite de tu existencia al bien: ¡pues a esto llamamos el verdadero juicio!",
+            "text": "Comprendiendo que tu propia salvación no depende de nadie más que de ti mismo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "haz de ello la guía del porvenir en el que vivirás.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso si tu destino es acumular pecados, no hay otro porvenir más que seguir viviendo;",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "por ello, entrega hasta el último aliento de esa vida y haz el bien.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En verdad, a esto se le llama juicio.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -65676,79 +68765,103 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "凡そ生あるもの 皆その死を以てここへと至る",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "その命が尽きるまで 重ねた幾多の罪をこの身が断ず",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "その罪は 裁かれること無くしては けして赦されはせず",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "斯くしてこれをいま裁かん",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1 (一)]",
+          "text": "凡そ生あるもの　皆その死を以てここへと至る",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "その命が尽きるまで　重ねた幾多の罪を　この身が断ず",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "その罪は　裁かれること無くしては",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "けして赦されはせず　斯くしてこれをいま裁かん",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "終ぞ清く生きれど　その身に受けた偽りの災禍に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "暴かれしそれが　汝が罪",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "生き　然れども　死に　然れども",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "終わること無く　新たにまた　罪を重ねて生きるものとなれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "（一）",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "終ぞ清く生きれど その身に受けた偽りの災禍に暴かれしそれが汝が罪",
+          "text": "その心の内さえ等しく裁かれること",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "生き然れども 死に然れども 終わること無く 新たにまた罪を重ねて生きるものとなれ",
+          "text": "けして免れえぬと知れば全ては安かれず",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "その心の内さえ等しく裁かれること けして免れえぬと知れば全ては安らかず",
+          "text": "己が生きた証を以って業と解すに",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "己が生きた証を以て業と解すに 己が生きる来世を以て善行と解せよ",
+          "text": "己が生きる来世を以って善行と解せよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro (二)]",
+          "text": "（二）",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "蓋しそれは 無儘の荒野を一人歩むが如きもの",
+          "text": "蓋しそれは",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "無尽の荒野を一人歩むが如きもの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65760,13 +68873,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "無限の荒野を一人生きるが如きもの 蓋しそれを罪と呼ぶ",
+          "text": "無限の荒野を一人生るが如きもの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "生きる限り重ねるそれは けして避けられぬことなれば",
+          "text": "蓋しそれを罪と呼ぶ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "生きる限り重ねるそれはけして避けられぬことなれば",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65778,31 +68897,73 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "思うにされど人は罪の在り処をただ問うことのみに",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Outro (三)]",
+          "text": "脅えながら生くるべきものに非ず",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "であれば、その道を見失わず、無限に惑いせず、",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "無尽に足を踏め、ただ善く生きよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "（三）",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "躊躇わず迷うことなくその道を歩み進めよ 邪なるものには跪くことなく",
+          "text": "躊躇わず迷うことなくその道を歩み進めよ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "己の救いたるは己に拠る他ならずと知っては 生きる来世の道標とせよ",
+          "text": "邪なるものには跪くことなく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "故にその命の限りを尽し善とせよ 蓋しこれを裁きと呼ぶ",
+          "text": "己の救いたるは己に拠る他ならずと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "知っては生きる来世の道標とせよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "たとい罪を重ねる定めも生きるより来世に他は無し",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "故にその命の限りを尽し善とせよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "蓋しこれを裁きと呼ぶ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65824,7 +68985,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       140
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=Zz65LSkSCaA",
     "youtubeTitle": "Hotaru~Maiko Fujita (Sub esp + Letra)",
@@ -65856,7 +69017,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 775,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Hotaru (蛍)",
+      "title": "Luciérnaga (Hotaru) (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "F",
       "capo": "0",
@@ -65869,393 +69030,732 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: F - C/E - Dm - Bb - C (x2)",
+            "text": "Em  C  D  A  C  D",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: F - C/E - Dm - Bb - C",
+            "text": "     C                       D",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Bb - C - F - Dm / Bb - C - F",
+            "text": "En medio de la lluvia estacional",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "  Em          Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "Hoy ha dejado de llover",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Intro Piano y Acústica]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - C/E - Dm - Bb - C (x2)",
+            "text": "C           D",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Arpegio de Piano y Guitarra Acústica)",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
+            "text": "Una brisa tibia",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Verso 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - C/E - Dm - Bb - C",
+            "text": "Em                         Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "En plena estación de lluvias, hoy el cielo por fin ha escampado;",
+            "text": "Por el tranquilo camino nocturno",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "una brisa tibia recorre el tranquilo sendero nocturno anunciando que el verano está cerca.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Brillando con un fulgor suave que cautiva mis ojos al instante,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "despertando en mí el anhelo de atraparte y rozarte con mis dedos...",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Tú eres exactamente igual que esta luciérnaga.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - F - Dm / Bb - C - F",
+            "text": "C      D   Em                Bm CD",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "\"¿Ya estás listo? Parece que todavía no\". ¿Cuándo se abrirá tu corazón?",
+            "text": "atraviesa, el verano está cerca",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Aún soy incapaz de ver lo que sientes realmente por mí;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "cuanto más lo deseo, más me duele el pecho, y aun así jamás podría odiarte...",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - C/E - Dm - Bb - C",
+            "text": "C           D",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Flotando con ligereza, la luciérnaga danza suspendida en el aire;",
+            "text": "Brillas con resplandor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sé que lo mejor sería contemplarla en silencio desde cierta distancia.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Por más que extienda la mano con cuidado, no logro alcanzarla;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "no puedo atrapar ese esquivo corazón tuyo.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - F - Dm",
+            "text": "   Em         Bm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Sentir que \"soy la única que alberga este amor en silencio\"",
+            "text": "cautivas esta mirada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "me dan ganas de llorar al comprender que no sientes lo mismo que yo.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - F - Dm / Bb - C - F",
+            "text": "    C                   D",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "\"¿Ya puedo acercarme? Todavía no\". Pregunto a las puertas de tu alma,",
+            "text": "Quiero tenerte en mis manos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pero tus sentimientos siguen ocultos en la penumbra.",
+            "text": "    Em            Bm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Quiero llegar a tocarte",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mientras más te anhelo más sufro, pero me es imposible dejar de amarte;",
+            "text": "   C      D    Em         Bm CD",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Tú eres como esta luciérnaga",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "quiero conocer tu verdad, aunque hoy siga sin ver tu corazón... como una luciérnaga.",
+            "text": "Am           Bm  C              D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "¿Ya estás listo? Parece que aún no",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Am           Bm   C  Em      B",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "¿Ya estás listo? Ese corazón",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "   C         D        Em  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "No puedo ver tus sentimientos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C             D      Em        Bm  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Cuanto más lo deseo, más dolor siento",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "  C   D       Em Bm Em/D C D Esus4 E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Aun así, no puedo llegar a odiarte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em C D A C D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "   C          D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Flotando suavemente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em                     Bm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "la luciérnaga danza en el aire",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C          D           Em",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Desde un lugar algo distante",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "   Bm    C    D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "verla es lo mejor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em          Bm    C D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "suave, suavemente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Am           Bm     C             D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "No puedo atraparlo, no puedo alcanzarlo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Am           Bm   C  Em      B",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "no puedo atrapar ese corazón",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "   C     D        Em  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "‘Solo yo siento este amor’",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C         D       Em       Bm        Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Cuando lo siento, me dan ganas de llorar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C      D    Em    Bm Em/D C D Esus4 E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "No puedes llegar a sentir lo mismo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em C D A C D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Em C D A C D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Am           Bm  C              D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "¿Ya estás listo? Parece que aún no",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Am           Bm   C  Em      B",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "¿Ya estás listo? Ese corazón",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "   C         D        Em  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "No puedo ver tus sentimientos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C             D      Em        Bm  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Cuanto más lo deseo, más dolor siento",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "  C   D       Em Bm Em/D C D Em Bm Em",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Aun así, no puedo llegar a odiarte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "   C     D        Em  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "‘Solo yo siento este amor’",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C         D       Em       Bm        Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Cuando lo siento, me dan ganas de llorar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C        D         Em   Bm      Em/D C D Esus4 E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Quiero conocer tus sentimientos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "   C         D   Em       Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "No puedo ver tus sentimientos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "      Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "(En medio de la lluvia estacional",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "  Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Hoy ha dejado de llover",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "C           D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Una brisa tibia",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em                         Bm    Em/D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Por el tranquilo camino nocturno)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "    C                       Em  Em/D C D Esus4 E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Aun así, no puedo llegar a odiarte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "(Por el tranquilo camino nocturno",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "atraviesa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "E",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "el verano está cerca)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Em       C            D A C",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "(Hoy ha dejado de llover",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "D",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "el verano está cerca)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+          "text": "[Intro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Intro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C/E - Dm - Bb - C (x2)",
+          "text": "Em  C  D  A  C  D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C/E - Dm - Bb - C",
+          "text": " C   D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Coro:",
-          "lineType": "header",
+          "text": "梅雨の真ん中",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "Bb - C - F - Dm / Bb - C - F",
+          "text": " Em Bm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "今日は雨上がり",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Intro Piano y Acústica]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C/E - Dm - Bb - C (x2)",
+          "text": "C  D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "(Arpegio de Piano & Guitarra Acústica)",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "生温い風",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C/E - Dm - Bb - C",
+          "text": "Em  Bm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "梅雨の真ん中 今日は雨上がり",
+          "text": "静かな夜道を",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "生温い風 静かな夜道を 通り抜ける 夏が近い",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "光り輝き この目を奪い",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "手にしたくなる 触れてみたくなる",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "あなたは この蛍のよう",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Bb - C - F - Dm / Bb - C - F",
+          "text": "C   DEm Bm C D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "もういいかい まだみたい もういいかい その心",
+          "text": "通り抜ける夏が近い",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "光り輝き",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " Em Bm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "この目を奪い",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C   D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "手にしたくなる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " Em  Bm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "触れてみたくなる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C   DEm Bm C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "あなたはこの蛍のよう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am  Bm C  D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "もういいかいまだみたい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am  Bm CEm B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "もういいかいその心",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C   D   EmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "あなたの気持ちが見えない",
@@ -66264,106 +69764,198 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "望むほど苦しくなる それでも嫌いになれない…",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C/E - Dm - Bb - C",
+          "text": "C D EmBmEm/D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "ふわりふわりと 宙を舞う蛍",
+          "text": "望むほど苦しくなる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "少し離れた場所から 見るのが一番いい",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "そっと そっと つかめない 届かない",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "つかめない その心",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Bb - C - F - Dm",
+          "text": " C  D   EmBm Em/D C D Esus4 E",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "「自分だけが思っている」",
+          "text": "それでも嫌いになれない",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "感じると泣きたくなる 同じ気持ちにはなれない",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Bb - C - F - Dm / Bb - C - F",
+          "text": "Em C D A C D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "もういいかい まだみたい もういいかい その心",
+          "text": " C   D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ふわりふわりと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "Em  Bm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "宙を舞う蛍",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C  D  Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "少し離れた場所から",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " Bm C  D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "見るのが一番いい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em   Bm C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "そっとそっと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am  Bm C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "つかめない届かない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am  Bm C Em B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "つかめないその心",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "  C  D  EmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "‘自分だけが思っている’",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C D Em BmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "感じると泣きたくなる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C   D   EmBm Em/D C D Esus4 E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "同じ気持ちにはなれない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em C D A C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Em C D A C D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Am  Bm C  D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "もういいかいまだみたい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am  Bm CEm B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "もういいかいその心",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C   D   EmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "あなたの気持ちが見えない",
@@ -66372,13 +69964,193 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "望むほど苦しくなる それでも嫌いになれない…",
+          "text": "C D EmBmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "望むほど苦しくなる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなたの気持ちが知りたい あなたの気持ちが見えない... 蛍.",
+          "text": " C  D   EmBm Em/D C D Em Bm Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "それでも嫌いになれない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "  C  D  EmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "‘自分だけが思っている’",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C D Em BmEm/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "感じると泣きたくなる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C    D   EmBm Em/D C D Esus4 E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "あなたの気持ちが知りたい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C   D  Em Em/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "あなたの気持ちが見えない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "  Em/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "(梅雨の真ん中",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " Em/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "今日は雨上がり",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C  D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "生温い風",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em  Bm Em/D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "静かな夜道を)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": " C     EmEm/D C D Esus4 E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "それでも嫌いになれない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "(静かな夜道を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "通り抜ける",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "夏が近い)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em C  D A C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "(今日は雨上がり",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "夏が近い)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66954,7 +70726,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 777,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "月影少女 (Tsukikage Shoujo - con 綾倉盟)",
+      "title": "La chica bajo la sombra de la luna (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Cm",
       "capo": "0",
@@ -66969,26 +70741,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Cm - Ab - Bb - Gm (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: Cm - Ab - Bb - Gm",
+            "text": "Cm - Ab - Bb - Gm (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Ab - Bb - Cm - Gm",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Cm - Ab - Bb - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Ab - Bb - Cm - Gm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -66999,26 +70789,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "Cm - Ab - Bb - Gm (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Vamos, a través de este tiempo tan largo donde los sentimientos se entrecruzan;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "mira hacia la noche eterna, hacia los fragmentos de nuestros recuerdos.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -67027,205 +70805,194 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Cm - Ab - Bb - Gm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En la noche adormecida bajo el claro de luna, la oscuridad que se extiende nos habla;",
+            "text": "Vamos, oh largo, interminable tiempo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "tenía miedo de cambiar y me quedé sin avanzar, pero decidí perseguir la estela de luz.",
+            "text": "los sentimientos se entrecruzan",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Acariciada por una brisa apacible bajo el resplandor plateado,",
+            "text": "Mira, hacia la noche eterna",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "la dirección del viento cambia en un parpadeo; detén este remolino antes de que nos absorba.",
+            "text": "hacia los fragmentos del sentir",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Ab - Bb - Cm - Gm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Si intentan reescribir nuestra historia, jamás permitiré que lo hagan;",
+            "text": "En la noche que dormita iluminada por la luz de la luna",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "déjame escuchar los sentimientos que solo te pertenecen a ti.",
+            "text": "anuncia la oscuridad que se va extendiendo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Aunque ni siquiera me daba cuenta de cuánto confiaba en tu promesa,",
+            "text": "Tenía miedo de cambiar y me quedaba marcando el paso en el sitio",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "fue precisamente por creer en ti que hoy recuerdo tu calidez,",
+            "text": "pero persigo el rastro de la luz que cae",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sintiendo aquel vínculo inquebrantable y la fuerza de un amor verdadero.",
+            "text": "Bajo la luz de la luna, mecida por una brisa apacible",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Cm - Ab - Bb - Gm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "El tiempo vacío flota como el humo, mientras sigo sin poder dar el primer paso;",
+            "text": "otra vez, en un parpadeo cambia la dirección del viento",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿acaso algún día tendré que soltar aquel tesoro preciado que guardé en secreto?",
+            "text": "Detenlo, voy a ser absorbida dentro del torbellino",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Vamos, te llevaré hacia una libertad sin mancha; muéstrame tu verdad irremplazable.",
+            "text": "Vamos, dicen que reescribirán la historia",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Puente]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Ab - Bb - Cm - Gm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Escucho tu voz desde lejos y extiendo mis manos; atrápame en esta noche mientras rezo por ti.",
+            "text": "No permitiré que hagan algo así",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "En un mundo lleno de incertidumbre, solo creo con firmeza en la tibieza de tu ser;",
+            "text": "Tus sentimientos, solo tuyos,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "tu voz resuena en mi interior, porque eres tú quien rompe el destino impuesto.",
+            "text": "déjame escucharlos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Ab - Bb - Cm - Gm / Ab - Bb - Cm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aunque todo sea incierto, hoy me siento atraída hacia ti en este lugar que no es un sueño.",
+            "text": "Aunque ni te des cuenta de lo que creías",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Tu sueño aún no despierta y se repite sin cesar; borrando cualquier final,",
+            "text": "precisamente porque creías, recuerdas aquella calidez",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "ahora ya comprendo el significado de este anhelo y lo abrazo contra mi pecho:",
+            "text": "la conexión en la que creías y el sentir que no se puede cambiar",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "un sentimiento infinito, caminando junto a ti dentro del sueño bajo la luna.",
+            "text": "siente el fuerte lazo nacido del amor en el que creías",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un tiempo vacío que flota como humo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin embargo, sigo sin poder echarme a andar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ese tesoro valioso que creía haber escondido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿algún día tendré que dejarlo ir?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Vamos, hacia una libertad sin mácula",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "te llevaré tan lejos como sea posible",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Una verdad irremplazable",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "enséñamela",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque ni te des cuenta de lo que creías",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "precisamente porque creías, recuerdas aquella calidez",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la conexión en la que creías y el sentir que no se puede cambiar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "siente el fuerte lazo nacido del amor en el que creías",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -67290,43 +71057,55 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "さあ 永く永い時間よ 想いが交差してる",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ほら永遠の夜へ 想いの欠片へと",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Bb - Gm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "月明かりに照らされ微睡む夜に 告げる 広がりゆく闇が",
+          "text": "さあ　永く永い時間よ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "変わることが怖くて足踏みしてた けれど 落ちる光の後追いかけて",
+          "text": "想いが交差してる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ほら永遠の夜へ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "想いの欠片へと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "月明かりに照らされ微睡む夜に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "告げる　広がりゆく闇が",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "変わることが怖くて足踏みしてた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "けれど　落ちる光の後追いかけて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67338,37 +71117,37 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "また 瞬きをする間にも変わる風向き 止めて 吸い込まれてしまう 渦の中",
+          "text": "また　瞬きをする間にも変わる風向き",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Ab - Bb - Cm - Gm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "さあ 歴史を塗り替えると そんなことさせないわ",
+          "text": "止めて　吸い込まれてしまう　渦の中",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あなただけの想いを 私に聞かせて",
+          "text": "さあ　歴史を塗り替えると",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "そんなことさせないわ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あなただけの想いを",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私に聞かせて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67398,115 +71177,73 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Bb - Gm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "煙のように浮かぶ空虚な時間 だけど 動き出せずにいる",
+          "text": "煙のように浮かぶ空虚な時間",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "隠したはずの大事な宝物は いつか 離さなくてはいけないのかな",
+          "text": "だけど　動き出せずにいる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "さあ 穢れなき自由へと どこまでも連れ出すわ 代え難い真実を 私に教えて",
+          "text": "隠したはずの大事な宝物は",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Ab - Bb - Cm - Gm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "君の声遠くから 外側へ手を伸ばす 掴まえてこの夜に 想いたい祈ってる",
+          "text": "いつか　離さなくてはいけないのかな",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "不確かな事だらけ でも一つ一つだけ 君の事温もりを 確かだと信じて",
+          "text": "さあ　穢れなき自由へと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "君の声聞こえるの 内側で響いてる 決められた導きを 壊してく君だから",
+          "text": "どこまでも連れ出すわ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Ab - Bb - Cm - Gm / Ab - Bb - Cm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "不確かな事ばかり でも君に私、今惹かれてく 惹かれ合う 夢じゃないこの場所で",
+          "text": "代え難い真実を",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "君の夢まだ醒めず 何時までも繰り返す 今はまだ知らないの 夢の意味知らないまま",
+          "text": "私に教えて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "君の夢まだ見てる 終わりなど掻き消して 今はもう知ってるの 夢の意味抱きしめて",
+          "text": "信じてたことなんて気づいていないけれど",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "続く想い果てしなくて 君と一緒に夢の中",
+          "text": "信じてただからこそ思い出す温もりと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "信じてた繋がりと変えられない想いと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "信じてた愛故の強い絆感じて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67528,7 +71265,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       146
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=CkEhvfhSd7E",
     "youtubeTitle": "緋色月下、狂咲ノ絶",
@@ -67560,7 +71297,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 778,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "緋色月下、狂咲ノ絶 (Hiiro Gekka, Kyoushou no Zetsu)",
+      "title": "Bajo la luna escarlata, floración demente de la aniquilación (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Cm",
       "capo": "0",
@@ -67575,26 +71312,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Cm - Ab - Bb - Gm (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: Cm - Ab - Bb - Eb - G",
+            "text": "Cm - Ab - Bb - Gm (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Ab - Bb - Gm - Cm / Fm - G7 - Cm",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Cm - Ab - Bb - Eb - G",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Ab - Bb - Gm - Cm / Fm - G7 - Cm",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -67605,20 +71360,20 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "Cm - Ab - Bb - Gm (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Sintetizadores Trance y Piano Clásico)",
+            "text": "(Sintetizadores Trance & Piano Clásico)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -67629,38 +71384,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "Cm - Ab - Bb - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Pupilas humedecidas en un rojo profundo, meciendo el borde de una falda dulce;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "mejillas infantiles teñidas de escarlata mientras el temblor doblega mis pasos.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Dominada por dulces alucinaciones, florece la melodía que interpretan mis cinco dedos;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "el sonido del té rojo goteando en la penumbra, jugando a herir hasta lo más hondo.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -67669,127 +71400,430 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Monólogo Interior]",
+            "text": "Ojos húmedos de un bermellón profundo, meciendo una falda de dulce color",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mejillas infantiles teñidas de carmesí, las piernas ceden ante el latido punzante",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dominada por dulces alucinaciones, florece la melodía que tocan cinco dedos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Té rojo, el sonido de sus gotas; mientras juego con ello, cavo profundamente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Acaso este sentimiento no te llegará?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Quién se refleja en esos ojos?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Estará roto mi corazón?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«Una vez aquí, ¿ya no regresará?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Acaso las heridas grabadas no sanarán?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Así es como marcas el paso del tiempo?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Deseo todo de ti, lo deseo tanto que estoy temblando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Date cuenta de este sentimiento, ¿por qué no te das cuenta?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Atravesaré por completo ese dulce latido tuyo hasta detenerlo?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La locura me va llenando, ¿qué debo hacer para detenerla?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Quien profane por completo esa piel y te humille seré solamente yo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando este sentimiento se quiebre, ¿a dónde llegará?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Acaríciame con amor, déjame estremecerme, mata este impulso",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El amor se desborda, ya no se puede detener…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Risa]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Cm - Ab - Bb - Eb - G",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "\"¿Acaso este sentimiento jamás te alcanzará?\" \"¿A quién reflejan esas pupilas tuyas?\"",
+            "text": "Lo que ilumina esa piel blanca es",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "\"¿Estará roto ya mi corazón?\" \"Y si se rompe, ¿nunca podrá volver atrás?\"",
+            "text": "una luna escarlata en una noche hermosa",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "\"¿Estas heridas talladas no sanarán jamás?\" \"¿Es así como marcamos el paso del tiempo?\"",
+            "text": "Si va a amanecer, la teñiré hasta el final",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "Desgarrando la garganta, la nota que canto al gritar se vuelve un arcoíris carmesí",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "Este colorido que te inmola desprende un tono dulce y profundo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desgarrando la garganta, la nota que canto al gritar, cuando se tiña de lluvia roja",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "un hermoso escenario quedará listo y yo bailaré allí completamente sola",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Acaso ese deseo se habrá desvanecido?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Acaso ese sentimiento habrá sido cortado?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "«¿Esa esperanza se habrá extinguido?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Esos ojos habrán sido quemados?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Esa piel habrá sido profanada?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "«¿Y así ya no quedará nadie?»",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Que tu vida sea desgarrada, escupe plata roja y desintégrate",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Porque mi verdadero yo no existe en ningún lugar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esparce las flores de esa vida, florece en colores intensos y sé mi sustento",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Qué vida tan efímera, hermosa y entrañable",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si esa vida eres tú, te devoraré por completo y te haré mi sangre y mi carne",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No te queda más remedio que ser mío para siempre",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ofrece esas extremidades como sacrificio y conviértete en un cadáver a mis pies",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Siempre a mi lado, porque ya no te dejaré ir…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Risa]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Ab - Bb - Gm - Cm / Fm - G7 - Cm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Deseo todo de ti con tanta intensidad que tiemblo sin control (date cuenta de lo que siento, ¿por qué no me miras?);",
+            "text": "Dentro de mí, dentro de mí, dentro de mí, mi otro yo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿debería atravesar y detener por completo ese dulce latido tuyo? (la locura me inunda, ¿cómo detenerla?).",
+            "text": "una por una, cada palabra",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Manchar tu piel y poseerla es un privilegio que solo me pertenece a mí (¿a dónde llegará este corazón roto?);",
+            "text": "una y otra vez, una y otra vez, una y otra vez,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "acaríciame con amor y apaga este impulso desbocado (el amor se desborda y ya nadie puede frenarlo...).",
+            "text": "una y otra vez, sin agotarse, repite",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "repite, repite, repite, repite",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Clímax]",
+            "text": "repite, repite, repite y canta",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La mano izquierda que aferra es tan dulce, la mano derecha que blande es tan dulce,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tan dulce, tan dulce, incluso si la boca que ríe se desgarra",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y eso otra vez es tan divertido, tan divertido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tan divertido, tan divertido que parece quemar el cerebro",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "temblando, temblando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tan divertido, TAN DIVERTIDO",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "[Risa]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Cm - Ab - Bb - Gm / Ab - Bb - Cm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Lo que alumbra la piel blanca es la luna escarlata; si amanece la noche hermosa, la teñiré de carmesí.",
+            "text": "Rojo Rojo Rojo Rojo Rojo Dulce Dulce Dulce Dulce Dulce Dulce Dulce Dulce Dulce Dulce",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Gritando hasta desgarrar mi garganta, la melodía se transforma en un arcoíris rojo;",
+            "text": "La melodía",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "este matiz que te consume desprende un fulgor dulce e insondable.",
+            "text": "tú y yo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cuando mi voz quebrada sea bendecida por la lluvia escarlata,",
+            "text": "Rojo Rojo Rojo Rojo Rojo Dulce Dulce Dulce Dulce Rojo Rojo Rojo Rojo Rojo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "el escenario perfecto estará completo... ¡y allí bailaré sola en mi floración de locura!",
+            "text": "Tú…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dulce… DULCE Rojo… ROJO",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ufufufufu",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¡Te mataré!",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Que tu vida sea desgarrada, escupe plata roja y desintégrate",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Porque quiero que mi mundo permanezca así de hermoso",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esparce las flores de esa vida, florece en colores intensos y sé mi sustento",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Los recuerdos danzan, deja que sean solo míos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si esa vida eres tú, te devoraré por completo y te haré mi sangre y mi carne",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Perdóname, porque esta era la última forma de amarte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ofrece esas extremidades como sacrificio y conviértete en un cadáver a mis pies",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Siempre a mi lado, quiero ir contigo…",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -67878,151 +71912,429 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "深く朱き潤む瞳 甘い色のスカート揺らす",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "幼き頬 朱を滲ませ 疼きに足を崩される",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "甘い幻視に支配され 奏でては咲く五指の調べ",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "赤い紅茶 滴る音 弄んでは深く抉る",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[語り / Monólogo]",
+          "text": "深く朱き潤む瞳　甘い色のスカート揺らす",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "幼き頬　朱を滲ませ　疼きに足を崩される",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "甘い幻視に支配され　奏でては咲く五指の調べ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "赤い紅茶　滴る音　弄んでは　深く抉る",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「この想い届かないのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「その瞳には誰が映るのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「心壊れているのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「来れたら戻らないのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「刻む傷は癒えないのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「そうして時を刻むの？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あなたのその全てが欲しくて欲しくて震えてる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この気持ち気付いて　どうして気付いてくれないの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "甘美なその鼓動を穿ち尽くして止めようか",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "狂気満ちて行くわ　どうすれば止まるの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "その肌を穢し尽し　辱めるのは私だけ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この気持ち壊れて　どこへ辿り着くのでしょうか",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愛で撫でて揺さぶらせて　この衝動を殺してよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愛溢れて行くわ　止めることはできない・・・",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Laughter]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Cm - Ab - Bb - Eb - G",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "「この想い届かないのかな？」「その瞳には誰が映るのかな？」",
+          "text": "白き肌　照らすのは",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "「心壊れているのかな？」「壊れたら戻らないのかな？」",
+          "text": "緋色月　綺麗な夜",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "「刻む傷は癒えないのかな？」「そうして時を刻むの？」",
+          "text": "明けるなら　染めるまで",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "喉を枯らし叫ウ(うたう)音色　旋律は朱の虹となり",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[サビ / Coro]",
+          "text": "君屠る此ノ色彩　甘く深き色を放つ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "喉を枯らし叫ウ(うたう)音色　赤キ雨に彩られたら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "綺麗な舞台の出来上がり　私独り其処で踊る",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「その願い潰えたのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「その想い断たれたのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "「その希望　絶えたのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「その瞳焼かれたのかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「その肌は穢されたかな？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "「そして誰もいなくなる？」",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生を引き裂かれて　赤銀を吐き消し飛べ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "どこにも本当の私なんていないのだから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生の華散らして　極彩に咲き我が糧に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "儚い命だわ　美しく愛おしい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生がお前ならば　喰らい尽くして血肉にす",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "永遠に私のものになるしかない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ四肢を贄と捧げ　わが足元の死屍となれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ずっと私の傍に　もういかさないから・・・",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Laughter]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Ab - Bb - Gm - Cm / Fm - G7 - Cm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "あなたのその全てが欲しくて 欲しくて震えてる (この気持ち気付いて どうして気付いてくれないの)",
+          "text": "私の中の　私の中の　私の中の　私が",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "甘美なその鼓動を 穿ち尽くして止めようか (狂気満ちて行くわ どうすれば止まるの)",
+          "text": "ひとつ　ひとつの単語を",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "その肌を穢し尽し 辱めるのは私だけ (この気持ち壊れて どこへ辿り着くのでしょうか)",
+          "text": "何度も　何度も　何度も",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "愛で撫でて揺さ振らせて この衝動を殺してよ (愛溢れて行くわ 止めることはできない…)",
+          "text": "何度も　無尽蔵に　繰り返し",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "繰り返し　繰り返し　繰り返し　繰り返し",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[クライマックス / Clímax]",
+          "text": "繰り返し　繰り返し　繰り返し　歌う",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "掴む左手が甘くて　振るう右手が甘くて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "甘くて　甘くて　笑う口が裂けても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それがまた　楽しくて　楽しくて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "脳髄を焼くように　楽しくて　楽しくて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "震えて　震えて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "楽しくて　タノシクテ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Laughter]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Cm - Ab - Bb - Gm / Ab - Bb - Cm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "白き肌 照らすのは 緋色月 綺麗な夜明けるなら 染めるまで",
+          "text": "赤い 赤い 赤い 赤い 赤い 甘い 甘い 甘い 甘い 甘い 甘い 甘い 甘い 甘い 甘い",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "喉を枯らし叫ウ音色 旋律は朱の虹となり",
+          "text": "音色が",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "君屠る此ノ色彩 甘く深き色を放つ",
+          "text": "私とあなたが",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "喉を枯らし叫ウ音色 赤キ雨に彩られたら",
+          "text": "赤い 赤い 赤い 赤い 赤い 甘い 甘い 甘い 甘い 赤い 赤い 赤い 赤い 赤い",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "綺麗な舞台の出来上がり 私独り其処で踊る... 狂咲ノ絶!",
+          "text": "あなた…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "甘い…アマイ　赤い…アカイ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ウフフフフ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "殺してあげる！",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生を引き裂かれて　赤銀を吐き消し飛べ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私のセカイは　綺麗なままでいて欲しいから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生の華散らして　極彩に咲き我が糧に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "思い出が舞うわ　私のものにさせて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ生がお前ならば　喰らい尽くして血肉にす",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ごめんなさい　これが最後の愛し方だったから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "其ノ四肢を贄と捧げ　わが足元の死屍となれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ずっと私の傍に　あなたといきたいの・・・",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68076,7 +72388,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 779,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "酷翼残下、堕空ノ絶 (Shuuyokuzanka, Dakuunozetsu)",
+      "title": "Bajo las crueles alas remanentes, aniquilación del cielo caído (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Dm",
       "capo": "0",
@@ -68089,28 +72401,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: C#m]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Dm - Bb - C - Am (x4)",
+            "text": "F#m - C#",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Dm - Bb - C - F - A7",
+            "text": "C# - G - C# - C",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Bb - C - Dm - Am / Bb - C - Dm",
+            "text": "B - Em - Bbm - Fm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Fm - Em - C# - C",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -68121,20 +72439,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Dm - Bb - C - Am (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Trance Electrónico y Cuerdas)",
+            "text": "(Electronic Trance & Strings)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -68145,32 +72457,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Dm - Bb - C - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Las palabras que se desbordan parecen a veces tan hermosas;",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "las palabras que tanto anhelaba lucen a veces tan manchadas.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Las alas que llevo clavadas en mi espalda ya estaban cubiertas de sombras.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -68179,127 +72467,140 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm - Am / Bb - C - Dm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Hasta el día en que finalmente caiga, me ahogaba en la inmensidad de las alturas;",
+            "text": "Las palabras desbordadas también parecían hermosas",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "incluso la propia libertad se esfuma en el aire porque no hay nada que pueda alcanzar.",
+            "text": "Las palabras anheladas también parecieron impuras",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Elevándome más y más alto, hacia aquel rincón donde no habita nadie,",
+            "text": "Si son unas alas clavadas en esta espalda,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "desde el día en que brotaron mis alas quedé encadenada a este cielo.",
+            "text": "ya estaban manchadas",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Dm - Bb - C - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aquellas palabras derramadas parecen impuras ante mis ojos;",
+            "text": "Hasta el día en que finalmente caiga, me ahogaba en lo alto del cielo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "aquellas promesas buscadas brillan como un espejismo lejano.",
+            "text": "Incluso la libertad alza el vuelo porque nada se puede obtener",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Las alas que aún sobreviven en mi espalda permanecen heridas y grises.",
+            "text": "Ascendiendo más y más alto hacia ese lugar donde no hay nadie",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm - Am / Bb - C - Dm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "El único valor que esperaban de mí era que pudiera cruzar el firmamento;",
+            "text": "Desde aquel día en que brotaron las alas, quedé encadenada al cielo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "hasta la última esperanza se desmorona al saber que nada me pertenece.",
+            "text": "Las palabras desbordadas también parecieron impuras",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Lejos, muy lejos sigo ascendiendo hacia un cielo vacío y solitario;",
+            "text": "Las palabras anheladas también parecían hermosas",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "desde el instante en que nacieron mis alas fui prisionera de las nubes.",
+            "text": "Si son las alas que permanecen en esta espalda,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Alguien deseó estas alas rotas... que eran absolutamente todo lo que yo tenía.",
+            "text": "ya estaban manchadas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ese valor que me exigían era únicamente poder volar por el cielo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso la esperanza se desmorona porque nada se puede obtener",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ascendiendo más y más lejos hacia ese lugar donde no hay nadie",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desde aquel día en que brotaron las alas, quedé encadenada al cielo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Alguien deseó estas alas horribles",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Estas alas horribles eran todo mi ser",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta el día en que finalmente caiga, me ahogaba en lo alto del cielo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso la libertad alza el vuelo porque nada se puede obtener",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Ascendiendo más y más alto hacia ese lugar donde no hay nadie",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Desde aquel día en que brotaron las alas, quedé encadenada al cielo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -68364,127 +72665,139 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "溢れた言の葉 綺麗にも見えて",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "求めた言の葉 穢れにも見えて",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "この背に刺さる翼なら汚れていた",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "いつか堕ちるその日まで 高い空に溺れてた",
+          "text": "溢れた言の葉　綺麗にも見えて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "自由さえも舞い上がる 何も得られないから",
+          "text": "求めた言の葉　穢れにも見えた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "高く高く駆け上がる 誰も居ないその場所に",
+          "text": "この背に刺さる翼なら",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "翼生えたその日から 空につながれていた",
+          "text": "汚れていた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "溢れた言の葉 穢れにも見えて",
+          "text": "いつか堕ちるその日まで　高い空に溺れてた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "求めた言の葉 綺麗にも見えて",
+          "text": "自由さえも舞い上がる　何も得られないから",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "この背に残る翼なら汚れていた",
+          "text": "高く高く駆け上がる　誰も居ないその場所に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "求められたその価値は 空を飛べる事だけで",
+          "text": "翼生えたその日から　空につながれていた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "希望さえも崩れ去る 何も得られないから",
+          "text": "溢れた言の葉　穢れにも見えて",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "遠く遠く駆け上がる 誰も居ないその場所に",
+          "text": "求めた言の葉　綺麗にも見えた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "翼生えたその日から 空につながれていた",
+          "text": "この背に残る翼なら",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "醜い翼をだれかが求めた... 醜い翼が自分の全てで.",
+          "text": "汚れていた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "求められたその価値は　空を飛べる事だけで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "希望さえも崩れ去る　何も得られないから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "遠く遠く駆け上がる　誰も居ないその場所に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "翼生えたその日から　空につながれていた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "醜い翼をだれかが求めた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "醜い翼が自分の全てで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "いつか堕ちるその日まで　高い空に溺れてた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "自由さえも舞い上がる　何も得られないから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "高く高く駆け上がる　誰も居ないその場所に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "翼生えたその日から　空につながれていた",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68538,7 +72851,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 781,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "last station (con sakaue nachi)",
+      "title": "Última estación (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -68551,28 +72864,28 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Bbm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Em - C - D - Bm (x4)",
+            "text": "Bbm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Em - C - D - G",
+            "text": "Bbm - Fm - Ebm - Cm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C - D - Em",
+            "text": "Fm - C# - Ab - Bbm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -68583,20 +72896,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - Bm (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Sintetizador Electrónico y Guitarra Acústica)",
+            "text": "(Electronic Synth & Acoustic Guitar)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -68607,32 +72914,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - Bm / C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En el viaje hacia los recuerdos de un lejano atardecer, aquel paisaje se apaga con melancolía;",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "incluso un puñado de dulces mentiras y deseos termina por desmoronarse.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Hasta el hermoso color de la esperanza que tú me enseñaste se refleja hoy como una ilusión.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -68641,127 +72924,242 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Mira cómo la luz fluye suavemente (desde el cielo azul hasta el océano),",
+            "text": "En el viaje hacia los recuerdos de un lejano atardecer,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "en este mundo que sigue fingiendo sin cesar (yo flotaba en una realidad virtual).",
+            "text": "aquel paisaje se desvanece con tristeza, una dulce mentira.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mira cómo esos sentimientos silenciosos (del cielo azul hacia el mar)",
+            "text": "Hasta un puñado de deseos se desmorona una vez más.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "aún siguen reflejándose en tus pupilas (mientras lloraba en la realidad virtual).",
+            "text": "Incluso el hermoso color de la esperanza que me enseñaste",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - Bm / C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Perseguía aquella luz de nostalgia atrapada en una red invisible de silencios;",
+            "text": "algún día se refleja como una ilusión.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "hasta el último puñado de anhelos se quiebra entre mis manos.",
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿Dónde estará ahora aquel paisaje que vimos juntos? Todavía ninguna voz me responde.",
+            "text": "la luz va fluyendo suavemente a la deriva",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em - Bm / C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Mira cómo las estaciones van cambiando lentamente (del cielo azul al océano),",
+            "text": "A-ún flotaba en la realidad virtual",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sobre este latido que tiembla entre espejismos (flotando en un mundo virtual).",
+            "text": "en un mundo que sigue mintiendo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Aunque pronuncio tu nombre una y otra vez, aún no logro llegar hasta donde estás;",
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¿acaso es esto la realidad? No me importa lo que sea,",
+            "text": "los sentimientos mudos están en tus",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "siempre y cuando te quedes junto a mí en esta última estación.",
+            "text": "A-ún lloraba en la realidad virtual",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "reflejados dentro de tus ojos.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La luz hacia la nostalgia que había estado persiguiendo,",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "jugando con tristeza, narrando diferencias, una trampa invisible.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta un puñado de sentimientos se desmorona una vez más.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Dónde está ahora aquel paisaje que me enseñaste?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aún no hay ninguna voz que responda.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "las estaciones van cambiando suavemente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "A-ún flotaba en la realidad virtual",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en un latido que tiembla de falsedad",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque te llamo una y otra vez",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "A-ún lloraba en la realidad virtual",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin poder llegar hasta allí.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Esto es realidad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Esto es una ilusión)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aun así está bien",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Aun así está bien)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "si te quedas a mi lado.",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la luz va fluyendo suavemente a la deriva",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "A-ún flotaba en la realidad virtual",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en un mundo que sigue mintiendo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mi-ra, fue desde el cielo azul hasta el océano",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "los sentimientos mudos están en tus",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "A-ún lloraba en la realidad virtual",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "reflejados dentro de tus ojos.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -68820,127 +73218,241 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "遠い 夕べの 追憶への旅路の 寂しげに 消えて行く その景色",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "甘い嘘一握の 願いまで 崩れて また 君が教えてくれた",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "美しい希望の色さえも いつかは 幻に映る",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "ほら ゆらゆら 流れていく 光 (it was from the blue sky to the ocean)",
+          "text": "遠い　夕べの　追憶への旅路の",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "まだ 偽り 続けてる 世界に (I was floating in the virtual reality)",
+          "text": "寂しげに　消えて行く　その景色　甘い嘘",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ほら 物言わぬ 想いは 君の (it was from the blue sky to the ocean)",
+          "text": "一握の　願いまで　崩れて　また",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "まだ 瞳に 映りこんでいる (I was crying in the virtual reality)",
+          "text": "君が教えてくれた　美しい希望の色さえも",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "追いかけていた 郷愁への光を 寂しげに 弄び 語る差異 見えぬ罠",
+          "text": "いつかは　幻に映る",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "一握の 想いまで 崩れて また 君が教えてくれた",
+          "text": "ほ　ら　it was from the blue sky to the ocean",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "あの景色は今どこにある 未だ 応える声は無く",
+          "text": "ゆらゆら　流れていく　光",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "ほら ゆらゆら 移っていく 季節 (it was from the blue sky to the ocean)",
+          "text": "ま　だ　I was floating in the virtual reality",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "まだ 偽り 震えてる 鼓動に (I was floating in the virtual reality)",
+          "text": "偽り　続けてる　世界に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ほら 何度も 呼んでは いるのに (it was from the blue sky to the ocean)",
+          "text": "ほ　ら　it was from the blue sky to the ocean",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "まだ そこには たどり着けずに (I was crying in the virtual reality)",
+          "text": "物言わぬ　想いは　君の",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "これは現実？ それでもいいよ そばにいて くれるのなら... Last station.",
+          "text": "ま　だ　I was crying in the virtual reality",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "瞳に　映りこんでいる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "追い　かけていた　郷愁への光を",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "寂しげに　弄び　語る差異　見えぬ罠",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "一握の　想いまで　崩れて　また",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君が教えてくれた　あの景色は今どこにあるの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "未だ　応える声は無く",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ほ　ら　it was from the blue sky to the ocean",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ゆらゆら　移っていく　季節",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ま　だ　I was floating in the virtual reality",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "偽り　震えてる　鼓動に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ほ　ら　it was from the blue sky to the ocean",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "何度も　呼んでは　いるのに",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ま　だ　I was crying in the virtual reality",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "そこには　たどり着けずに",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "これは現実？",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(これは幻)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでもいいよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(それでもいいよ)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "そばにいて　くれるのなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ほ　ら　it was from the blue sky to the ocean",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ゆらゆら　流れていく　光",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ま　だ　I was floating in the virtual reality",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "偽り　続けてる　世界に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ほ　ら　it was from the blue sky to the ocean",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "物言わぬ　想いは　君の",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ま　だ　I was crying in the virtual reality",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "瞳に　映りこんでいる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -71716,7 +76228,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 889,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "砂の星 (Suna no Hoshi - con ほたる)",
+      "title": "Estrella de arena (Remix trance destello azul / Versión 2.0) (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "F#m",
       "capo": "0",
@@ -71731,26 +76243,44 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: F#m - D - A - E (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
+            "text": "Intro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Verso: F#m - D - Bm - C#m",
+            "text": "F#m - D - A - E (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: D - E - C#m - F#m / D - E - F#m",
+            "text": "Verso:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "F#m - D - Bm - C#m",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Coro:",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "D - E - C#m - F#m / D - E - F#m",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -71761,20 +76291,20 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro Trance Sintetizadores]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "F#m - D - A - E (x4)",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "(Sintetizador Trance y Arpegios)",
+            "text": "(Uplifting Trance Synth & Arpegios)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -71785,38 +76315,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "F#m - D - A - E",
             "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Al contemplar el cielo pensé en lo maravilloso que es ver brillar así a las estrellas;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "aunque lucirían aún más bellas si danzaran, permanecen fieles iluminando el firmamento.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Así se forma el universo, el cielo se tiñe de azul y las gotas de lluvia ruedan con naturalidad;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "cuando te emocionas amas con más fuerza: toma lo que más valoras y viajemos tras trazar un círculo hacia un astro desconocido.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -71825,73 +76331,248 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F#m - D - Bm - C#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En esos días en que todo promete alegría, hasta el destino fijado parece un juego divertido;",
+            "text": "Cuando estaba mirando el cielo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "todo comienzo nace de esa misma chispa: no detengas tu corazón desbordante y déjalo resplandecer.",
+            "text": "las estrellas brillaban",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "D - E - C#m - F#m / D - E - F#m",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aunque aquello se vuelva pasado y hoy parezca no quedar nada, nos entregamos al sueño sin dudar;",
+            "text": "con tanta hermosura",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "al creer con fe nuestro cariño crece, flotando en este cielo mágico donde los deseos se hacen realidad.",
+            "text": "qué misterioso, pensé",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Todo ello se convierte en universo, en cielo azul y en lluvia cristalina que acaricia el mundo;",
+            "text": "Si se movieran, se verían",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "aferra con fuerza tu tesoro más preciado y partamos juntos hacia esa estrella de arena que nadie más conoce.",
+            "text": "aún más hermosas, pero",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "brillan sin cesar, siempre",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en el cielo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Eso se convierte en el universo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el cielo se vuelve azul",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y la lluvia va rodando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "esto es lo correcto, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando me conmuevo, me gusta aún más",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tú sujetas aquello que es importante",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "partamos hacia una estrella que nadie conoce",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "después de trazar un círculo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En los días en que todo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "parece volverse divertido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "hasta lo que ya estaba decidido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "parece volverse alegre",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso el comienzo es así, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un corazón que rebosa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no importa si no puedes detenerlo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "brilla",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Eso se convierte en el pasado",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y ahora ya no queda nada",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin embargo, absorta en ello",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya no comprendo nada",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando sigo creyendo, me gusta aún más",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Seguro que si flotamos en ese cielo misterioso",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "siento que sabremos que no hay error",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "para que el sueño se haga realidad",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Eso se convierte en el universo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "el cielo se vuelve azul",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y la lluvia va rodando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "esto es lo correcto, ¿verdad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cuando me conmuevo, me gusta aún más",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Tú sujetas aquello que es importante",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "partamos hacia una estrella que nadie conoce",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "después de trazar un círculo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -71980,97 +76661,247 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "空を見ていたら星が綺麗に輝いていたの不思議だなと思う",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "動くともっと綺麗になりそうだけどひたすらずっと空で輝く",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "それが宇宙になって空は青くなって雨が転がってゆくこれが正しいでしょう",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "感動するともっと好きになる君は大事なものを握って誰も知らない星に旅立とう円を描いてから",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F#m - D - Bm - C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "何でも楽しくなりそうな日には決められたことも愉快になりそう",
+          "text": "空を見ていたら",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "始まりだってそうでしょうあふれる心とめられなくていいから輝いて",
+          "text": "星が綺麗に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D - E - C#m - F#m / D - E - F#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "それが過去になって今は何もないけれど夢中になって何もわからない",
+          "text": "輝いていたの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "信じているともっと好きになるきっと不思議な空に浮かべば間違いないとわかる気がする夢がかなうように",
+          "text": "不思議だなと思う",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "それが宇宙になって空は青くなって雨が転がってゆくこれが正しいでしょう",
+          "text": "動くともっと綺麗に",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "感動するともっと好きになる君は大事なものを握って誰も知らない星に旅立とう円を描いてから",
+          "text": "なりそうだけど",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひたすらずっと空で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "輝く",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それが宇宙になって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "空は青くなって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "雨が転がってゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "これが正しいでしょう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "感動するともっと好きになる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君は大事なものを握って",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰も知らない星に旅立とう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "円を描いてから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "何でも楽しく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "なりそうな日には",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "決められたことも",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愉快になりそう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "始まりだってそうでしょう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "あふれる心",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "とめられなくていいから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "輝いて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それが過去になって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "今は何もない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "けれど夢中になって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "何もわからない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "信じているともっと好きになる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "きっと不思議な空に浮かべば",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "間違いないとわかる気がする",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "夢がかなうように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それが宇宙になって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "空は青くなって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "雨が転がってゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "これが正しいでしょう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "感動するともっと好きになる",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君は大事なものを握って",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰も知らない星に旅立とう",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "円を描いてから",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -72092,7 +76923,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       164
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=avVZp-pAmlg",
     "youtubeTitle": "【東方Vocalアレンジ】Fall-in' leaf【ティアオイエツォン(withered leaf)】",
@@ -72124,7 +76955,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 898,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "Fall-in' leaf",
+      "title": "Hoja que cae (Fall-in' leaf) (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Dm",
       "capo": "0",
@@ -72137,28 +76968,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: C#m]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Dm - Bb - C - F (x4)",
+            "text": "D - E - Ebm - C#m - B - E - Abm - B",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Dm - Bb - C - F",
+            "text": "B - E - B - E",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: Bb - C - Dm - F",
+            "text": "B - C#m - E - B",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "E - F# - C#m - F#m",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -72169,20 +77006,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Dm - Bb - C - F (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Cayendo, cayendo suavemente... Hojas que caen en el otoño.",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -72191,133 +77016,346 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1]",
+            "text": "Cayendo, cayendo hacia abajo…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cayendo, cayendo hacia abajo…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La estación en que las hojas secas danzan en el viento",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "se disuelve en el cielo anaranjado",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque busque tus huellas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "solo pasa un viento frío",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Dm - Bb - C - F / Bb - C - Dm - A7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En la estación donde las hojas secas danzan al viento y se funden con el cielo naranja,",
+            "text": "Recuerdos que se desvanecen en el crepúsculo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "por más que busco tus pisadas solo el viento helado pasa a mi lado.",
+            "text": "Persiguiendo sombras a través de la noche fría",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Recuerdos que se apagan en el crepúsculo, persiguiendo sombras en la noche fría;",
+            "text": "No puedo olvidar la forma en que sonreías",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "no puedo olvidar tu forma de sonreír antes de dejarme aquí como una niña perdida.",
+            "text": "dejándome aquí como un niño perdido",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Girando y girando como engranajes silenciosos que no se detienen,",
+            "text": "Gira, gira como un engranaje",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "mientras la lluvia fría humedece mis mejillas cayendo hasta el suelo.",
+            "text": "Dando vueltas sin hacer ningún ruido",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm - F",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Revoloteando caen las hojas de otoño mientras mi corazón se desgarra de pena;",
+            "text": "La lluvia fría humedece mis mejillas",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "bajo las farolas color ámbar de la ciudad bailo a solas sin rumbo fijo.",
+            "text": "¡Cayendo hacia el suelo!",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Aunque el viento arrastre las hojas marchitas, sigo buscando la luz en el arrebol,",
+            "text": "Cae revoloteando, hoja que cae",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "escondiendo mi soledad dentro del ritmo mientras vago por una noche sin final.",
+            "text": "Mis sentimientos también son lágrimas en duelo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bb - C - Dm - F / Bb - C - Dm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Descienden las hojas doradas llevándose mis suspiros en la brisa;",
+            "text": "En la ciudad iluminada por luces anaranjadas",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "ocultando mi nostalgia en cada compás, seguiré esperando por tu regreso...",
+            "text": "bailo sin rumbo alguno",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cayendo, cayendo en silencio... sobre el sendero del otoño.",
+            "text": "Hoja marchita, aunque el viento me arrebate",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "buscando la luz en el resplandor final",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "oculto la soledad en el ritmo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y vago por una noche que no termina",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Detrás de mis párpados cerrados",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "tu sonrisa tiembla suavemente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "Hasta que llegue la próxima estación",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "seguiré esperando aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Los colores se vuelven blanco y negro",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "perdiendo el enfoque en la luz que se apaga",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada paso que doy hace eco",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sigo cantando una canción silenciosa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Gira, gira como un engranaje",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dando vueltas sin hacer ningún ruido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La lluvia fría humedece mis mejillas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¡Cayendo hacia el suelo!",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cae revoloteando, hoja que cae",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mis sentimientos también son lágrimas en duelo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En la ciudad iluminada por luces anaranjadas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "bailo sin rumbo alguno",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hoja marchita, aunque el viento me arrebate",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "buscando la luz en el resplandor final",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "oculto la soledad en el ritmo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y sigo danzando completamente sola",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque las estaciones giran y van cambiando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mi corazón sigue atrapado en el pasado",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aun así, sigo buscando la luz",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "caminando por fin entre las sombras",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cae revoloteando, hoja que cae",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mis sentimientos también son lágrimas en duelo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En la ciudad iluminada por luces anaranjadas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "bailo sin rumbo alguno",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hoja marchita, aunque el viento me arrebate",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "buscando la luz en el resplandor final",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "oculto la soledad en el ritmo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sigo esperándote…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cayendo, cayendo hacia abajo…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cayendo, cayendo hacia abajo…",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -72364,121 +77402,345 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Falling, falling down.. Falling, falling down..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "枯れ葉が風に舞う季節 オレンジの空に溶けていく",
+          "text": "Falling, falling down...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "君の足跡探しても 冷たい風が通り過ぎる",
+          "text": "Falling, falling down...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Fading memories in the twilight, chasing shadows through the cold night",
+          "text": "枯れ葉が風に舞う季節",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I can't forget the way you smiled, leaving me here like a lost child",
+          "text": "オレンジの空に溶けていく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "回る、回る 歯車のように Spinning around without a sound",
+          "text": "君の足跡探しても",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "冷たい雨が頬を濡らして Falling to the ground!",
+          "text": "冷たい風が通り過ぎる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "ひらひらと落ちる Fall-in' leaf 私の想いも Tear in grief",
+          "text": "Fading memories in the twilight",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "オレンジの明かり 照らす街で 当てもなく踊ってる私",
+          "text": "Chasing shadows through the cold night",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Withered leaf 風にさらわれても Looking for the light in the afterglow",
+          "text": "I can't forget the way you smiled",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "寂しさをビートに隠して 終わらない夜を彷徨う",
+          "text": "Leaving me here like a lost child",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "ひらひらと落ちる Fall-in' leaf 私の想いも Tear in grief",
+          "text": "回る、回る 歯車のように",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "寂しさをビートに隠して 貴方を待ち続けるの..",
+          "text": "Spinning around without a sound",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Falling, falling down.. Falling, falling down..",
+          "text": "冷たい雨が頬を濡らして",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Falling to the ground!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひらひらと落ちる Fall-in' leaf",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の想いも Tear in grief",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "オレンジの明かり 照らす街で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "当てもなく踊ってる私",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Withered leaf 風にさらわれても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Looking for the light in the afterglow",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "寂しさをビートに隠して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "終わらない夜を彷徨う",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "閉じた瞳の裏側で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の笑顔が揺れている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "次の季節が来るまでは",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ここで待っているから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Colors turning into black and white",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Losing focus in the fading light",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Every step I take is echoing",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I keep on singing a silent song",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "回る、回る 歯車のように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Spinning around without a sound",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "冷たい雨が頬を濡らして",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Falling to the ground!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひらひらと落ちる Fall-in' leaf",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の想いも Tear in grief",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "オレンジの明かり 照らす街で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "当てもなく踊ってる私",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Withered leaf 風にさらわれても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Looking for the light in the afterglow",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "寂しさをビートに隠して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ただ一人舞い続けるの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "季節は巡って 変わっていくのに",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But my heart is stuck in the past",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでも光を探し続けて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Walking through the shadows at last",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ひらひらと落ちる Fall-in' leaf",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の想いも Tear in grief",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "オレンジの明かり 照らす街で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "当てもなく踊ってる私",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Withered leaf 風にさらわれても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Looking for the light in the afterglow",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "寂しさをビートに隠して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "貴方を待ち続けるの...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Falling, falling down...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Falling, falling down...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -72500,7 +77762,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       166
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=ggZQM8TA20o",
     "youtubeTitle": "【東方Vocalアレンジ】sterile【凍り付いた永遠の都】",
@@ -72532,7 +77794,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 899,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "sterile",
+      "title": "Estéril (Sterile) (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Bm",
       "capo": "0",
@@ -72545,28 +77807,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Fm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Bm - G - A - D (x4)",
+            "text": "Fm - Eb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Bm - G - A - F#m",
+            "text": "Eb - Fm - Bb - Gm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: G - A - Bm",
+            "text": "Eb - Fm - Eb - Fm",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "Fm - Eb - Fm - Eb",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -72577,20 +77845,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Bm - G - A - D (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Tan silencioso... Tan inmaculado...)",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -72599,103 +77855,364 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Verso 1]",
+            "text": "(Tan silencioso...)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Tan limpio...)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Luz blanca a través del cristal",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aire frío llenando mis pulmones",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Sin aroma y sin una mota de polvo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo el latido congelado del sol",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Bm - G - A - D / G - A - Bm - F#7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Luz blanca atravesando el cristal, aire gélido llenando mis pulmones;",
+            "text": "Camino sobre el suelo pulido",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "sin aroma ni rastro de polvo, solo el latido congelado del sol.",
+            "text": "viendo cómo mi sombra se desvanece",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Camino sobre el piso pulido viendo cómo mi propia sombra se desvanece,",
+            "text": "Una ciudad que nunca necesita una puerta",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "en una metrópoli que no necesita puertas bajo este día brillante e infinito.",
+            "text": "en este día brillante e interminable",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "(Flotando en el vacío) Más allá del alcance del tiempo;",
+            "text": "(Flotando en el vacío)",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "(Sin nada que ocultar) Un azul perfecto y sublime.",
+            "text": "Más allá del alcance del tiempo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "(Nada más que ocultar)",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Coro]",
+            "text": "Un azul perfecto y sublime",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada aliento que tomo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es claro y artificial",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Contemplando las torres de blanco y oro",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Todo brilla, todo está frío",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el bucle eterno de la luz",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos vamos alejando lentamente de la vista",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más dolor y no más lágrimas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en esta ciudad sin ningún temor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo un hermoso lugar hueco",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "G - A - Bm - D / G - A - Bm",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "¡Contemplando las altas torres de blanco y oro!",
+            "text": "perdido en un espacio estéril",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "¡Todo reluce con esplendor, todo permanece helado!",
+            "text": "Mis dedos no pueden sentir el calor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "En el bucle eterno de la luz nos alejamos lentamente hasta perdernos de vista;",
+            "text": "Las paredes son lisas y tan divinas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "No oigo el sonido de ninguna calle",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "ya no existe dolor ni llanto en esta ciudad libre de todo temor:",
+            "text": "solo el zumbido de la línea",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Un sueño perfecto que nunca termina",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "solo un hermoso recinto vacío, suspendido en un espacio estéril.",
+            "text": "Un palacio construido con hielo congelado",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Donde nadie se quiebra y nadie se doblega",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en este paraíso sintético",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Desvaneciéndose en blanco)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El silencio es demasiado fuerte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Bajo la luz)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Estoy oculto en la nube",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada latido aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "es tenue y transparente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Contemplando las torres de blanco y oro",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Todo brilla, todo está frío",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el bucle eterno de la luz",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos vamos alejando lentamente de la vista",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más dolor y no más lágrimas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en esta ciudad sin ningún temor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo un hermoso lugar hueco",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "perdido en un espacio estéril",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "(Eternidad...)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Es esto lo que queríamos?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿Es esto lo que soñábamos?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más cicatrices, no más suciedad",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pero no puedo sentir la tierra",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Contemplando las torres de blanco y oro",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Todo brilla, todo está frío",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el bucle eterno de la luz",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "nos vamos alejando lentamente de la vista",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No más dolor y no más lágrimas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "en esta ciudad sin ningún temor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo un hermoso lugar hueco",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "perdido en un espacio estéril",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -72742,97 +78259,363 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "(So quiet.. So clean..)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "White light through the glass, cold air filling up my lungs",
+          "text": "(So quiet...)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No scent and no speck of dust, just the frozen beat of the sun",
+          "text": "(So clean...)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I walk on the polished floor, seeing my shadow fade away",
+          "text": "White light through the glass",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "A city that never needs a door in this bright and endless day",
+          "text": "Cold air filling up my lungs",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Floating in the void) Beyond the reach of time",
+          "text": "No scent and no speck of dust",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Nothing left to hide) A perfect blue sublime",
+          "text": "Just the frozen beat of the sun",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Watching the towers of white and gold!",
+          "text": "I walk on the polished floor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Everything is shining, everything is cold!",
+          "text": "Seeing my shadow fade away",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "In the eternal loop of the light, we are slowly drifting out of sight!",
+          "text": "A city that never needs a door",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No more pain and no more tears in this city without any fears!",
+          "text": "In this bright and endless day",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Just a beautiful hollow place, lost in a sterile space.",
+          "text": "(Floating in the void)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Beyond the reach of time",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Nothing left to hide)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A perfect blue sublime",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Every breath I take",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Is clear and fake",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Watching the towers of white and gold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Everything is shining, everything is cold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In the eternal loop of the light",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We are slowly drifting out of sight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more pain and no more tears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In this city without any fears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just a beautiful hollow place",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lost in a sterile space",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "My fingertips cannot feel the heat",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The walls are smooth and so divine",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "I hear no sound of any street",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just the humming of the line",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A perfect dream that never ends",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A palace built of frozen ice",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Where nobody breaks and nobody bends",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In this synthetic paradise",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Vanishing in white)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The silence is too loud",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Underneath the light)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm hidden in the cloud",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Every heartbeat here",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Is thin and clear",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Watching the towers of white and gold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Everything is shining, everything is cold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In the eternal loop of the light",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We are slowly drifting out of sight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more pain and no more tears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In this city without any fears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just a beautiful hollow place",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lost in a sterile space",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Eternity...)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Is it what we wanted?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Is it what we dreamed?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more scars, no more dirt",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But I cannot feel the earth",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Watching the towers of white and gold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Everything is shining, everything is cold",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In the eternal loop of the light",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We are slowly drifting out of sight",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No more pain and no more tears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "In this city without any fears",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Just a beautiful hollow place",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lost in a sterile space",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -72854,7 +78637,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       87
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=aE6T_YSLNn4",
     "youtubeTitle": "【東方Vocalアレンジ】インディゴレイン【阿礼の子供】",
@@ -72886,7 +78669,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 896,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "インディゴレイン",
+      "title": "Lluvia índigo (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Am",
       "capo": "0",
@@ -72899,28 +78682,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Cm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Am - F - G - C (x4)",
+            "text": "Ab - Bb - Cm - Bb - Cm - Gm - Fm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Am - F - G - C",
+            "text": "Gm - Eb - Cm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: F - G - Am",
+            "text": "Cm - Bb - Cm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
+          },
+          {
+            "text": "C - Bb - Cm - Bb",
+            "lineType": "chords",
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -72929,22 +78718,16 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Intro]",
+            "text": "[Intro Guitarra Acústica y Viento]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Am - F - G - C (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Piano Melancólico y Sonido de Lluvia)",
+            "text": "(Arpegio Acústico & Melodía de Viento)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -72955,44 +78738,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Am - F - G - C / F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Palabras escritas con una vieja pluma, entre el aroma de la tinta y el roce del papel;",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "apoyada en la ventana miro hacia el cielo buscando el rastro de tu semblante.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Un espejismo tiembla en el rincón de mi memoria; debo atraparlo antes de que se apague,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "mientras las agujas del reloj descuentan una a una las horas de mi vida.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Jamás quise pronunciar un adiós, pero ha llegado el momento...",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -73001,79 +78748,292 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Coro 1]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am - Em / F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Cae silenciosamente la lluvia azul, colmando los vacíos de mi corazón;",
+            "text": "Palabras escritas con una pluma envejecida",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "envolviéndome con fría ternura hasta hundirme y desaparecer en la lluvia índigo.",
+            "text": "el olor de la tinta y el sonido de la lluvia",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Antes de partir, deseo dejar en el mundo una sola prueba de que existí aquí.",
+            "text": "Apoyada en el borde de la ventana, alzo la vista al cielo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "F - G - Am - Em / F - G - Am",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Lluvia índigo que oculta mis lágrimas; no importa si nadie más llega a notarlo,",
+            "text": "buscando tu silueta en el recuerdo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "déjame dormir en paz y en soledad.",
+            "text": "Un espejismo que tiembla en un rincón de la memoria",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cuando cayó la última gota del cielo, mis labios seguían llamando tu nombre;",
+            "text": "tengo que anotarlo o acabaré olvidándolo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "solo quería decirte cuánto te amé... bajo esta lluvia de añil.",
+            "text": "Las manecillas del reloj hacen tic-tac",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "desgastando poco a poco mi tiempo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No quería decir algo como adiós",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "pero, sabes…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "lluvia azul que cae en silencio",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "como para llenar los huecos del corazón",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "me envuelve fría y suavemente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "antes de que se corra la tinta y desaparezca",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la prueba de que estuve aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quiero dejar al menos una en el mundo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "¿Será por el frío que tiemblan",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "las puntas de mis dedos al pasar la página?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿O acaso esto será miedo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "a ser engullida por la oscuridad?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si pudiera escapar del ciclo de la reencarnación",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y volver a verte una vez más",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin importar cuán profundo sea el abismo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "podría recorrerlo tarareando una canción",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Mañana por la mañana ya no estaré",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "por eso…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "lluvia azul que ocultó mis lágrimas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "no importa si nadie lo nota",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "déjame dormir en silencio, sola",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "cuando caiga la última gota",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "¿puedo pronunciar tu nombre?",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "quiero decirte que te amaba",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Si pudiera volver a nacer",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la próxima vez, en una estrella donde no llueva",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "los dos juntos…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "aunque no existe lluvia que nunca cese",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "mis sentimientos no se los lleva la corriente",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "seguirán esperando siempre en este lugar",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Lluvia índigo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "antes de que se corra la tinta y desaparezca",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "la prueba de que estuve aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "grábala profundamente en tu corazón",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -73138,169 +79098,291 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "季節が君を置き去りにしても 私はここで待っているから..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "泡沫の宴が終わり 夜の静寂が満ちてゆく",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "グラスに浮かぶ 欠けた月 一人飲み干す 秋の空",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "The shadows are long on the empty street, I feel your warm ghost in the summer heat",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "The wind is now turning so cold and gray, it takes all the memories far away",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "巡る時の狭間で 私だけが止まっている",
+          "text": "古びたペンで綴るコトバ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "手を伸ばしてもすり抜ける The cycle of the light..",
+          "text": "インクの匂いと雨の音",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "季節が君を置き去りにしても 私はここで待っているから",
+          "text": "窓辺にもたれ 空を見上げ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "色褪せてゆく景色の中で 君の鼓動を探している",
+          "text": "君の面影探してる",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Even if the world is moving forward, I'm still looking at the broken moon",
+          "text": "記憶の隅で揺れる陽炎",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "さよならさえ 言えないままで 秋の夜を揺蕩っている",
+          "text": "書き留めなくちゃ忘れちゃうから",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "足跡は落ち葉に埋もれ 道はどこにも続かない",
+          "text": "時計の針はチクタクと",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "それでもいいと思ったの 痛みが繋ぐ絆なら",
+          "text": "私の時間を削っていく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "To count all the days that will not return, I watch as the bridges we built now burn",
+          "text": "サヨナラなんて 言いたくなかった",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "The winter is coming, I feel it near, and I am just staying alone right here",
+          "text": "でもね...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "季節が君を置き去りにしても 私はここで待っているから",
+          "text": "インディゴレイン",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "深く沈んだ記憶の海で 君の面影 見つめている",
+          "text": "静かに降り注ぐ青い雨",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "春が来て 夏が過ぎて また秋が回ってきても",
+          "text": "心の隙間を埋めるように",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "私の時計はあの日のまま Waiting for you to call my name..",
+          "text": "冷たく 優しく 包み込んで",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Still here.. Waiting for you.. Leaving me behind..",
+          "text": "インディゴレイン",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "滲んで消えちゃう その前に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私がここにいたしるし",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "世界に一つ残したいの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "ページをめくる指先が",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "震えているのは寒さのせい？",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それともこれが恐れなのかな",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "闇に飲まれてしまうことが",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "輪廻のループを抜け出して",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もう一度君に会えるなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "どんなに深い奈落だって",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "鼻歌交じりで歩けるよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "明日の朝には 私はいない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "だから...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "インディゴレイン",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "涙を隠した青い雨",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰にも気づかれなくていい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "一人で静かに眠らせて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "インディゴレイン",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "最後の一滴 落ちるとき",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の名前を呼んでいい？",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愛してたって伝えたいの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もしも生まれ変われるなら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "次は雨の降らない星で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君とふたり...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "インディゴレイン",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "止まない雨などないけれど",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の思いは流れずに",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "この場所でずっと待ってるよ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "インディゴレイン",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "滲んで消えちゃう その前に",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私がここにいたしるし",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の心に刻み込んで",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -74120,7 +80202,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       87
     ],
-    "totalPages": 1,
+    "totalPages": 2,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=hujQRtSGvAI",
     "youtubeTitle": "【東方Vocalアレンジ】季節が君を置き去りにしても【砕月】",
@@ -74152,7 +80234,7 @@ window.STANDALONE_FALTANTES = [
     "playlistOrder": 896,
     "hasTranslation": true,
     "spanishVersion": {
-      "title": "季節が君を置き去りにしても",
+      "title": "Aunque las estaciones te dejen atrás (Versión en Español)",
       "subtitle": "[VERSIÓN TRADUCIDA AL ESPAÑOL – ADAPTACIÓN RÍTMICA Y MÉTRICA]",
       "tone": "Em",
       "capo": "0",
@@ -74165,34 +80247,34 @@ window.STANDALONE_FALTANTES = [
       "pages": [
         [
           {
-            "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
+            "text": "[Tonalidad Audio: Cm]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Intro: Em - C - D - G (x4)",
+            "text": "Ab - Bb - Cm - Bb - Cm - Gm - Fm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Verso: Em - C - D - Bm",
+            "text": "Gm - Eb - Cm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Pre-Coro: C - D - Em - Bm",
+            "text": "Cm - Bb - Cm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
-            "text": "Coro: C - D - G - Em / C - D - Em",
+            "text": "C - Bb - Cm - Bb",
             "lineType": "chords",
-            "bold": true,
-            "red": true
+            "red": true,
+            "bold": true
           },
           {
             "text": "",
@@ -74203,20 +80285,14 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Intro Guitarra Acústica y Viento]",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "Em - C - D - G (x4)",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "(Arpegio Acústico y Melodía de Viento)",
+            "text": "(Arpegio Acústico & Melodía de Viento)",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
             "text": "",
@@ -74227,44 +80303,8 @@ window.STANDALONE_FALTANTES = [
           {
             "text": "[Verso 1]",
             "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Incluso si las estaciones te dejan atrás, yo seguiré esperando por ti en este lugar...",
-            "lineType": "lyrics",
             "red": false,
-            "bold": false
-          },
-          {
-            "text": "El banquete efímero ha terminado y el silencio de la noche lo inunda todo.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "La luna menguante flota en mi copa mientras bebo a solas bajo el cielo de otoño;",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "las sombras se alargan en la calle desierta, sintiendo aún tu cálido recuerdo del verano,",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "mientras el viento se vuelve frío y gris llevándose las memorias a la distancia.",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
+            "bold": true
           },
           {
             "text": "",
@@ -74273,163 +80313,352 @@ window.STANDALONE_FALTANTES = [
             "bold": false
           },
           {
-            "text": "[Puente]",
+            "text": "Aunque las estaciones te dejen atrás",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "yo seguiré esperando aquí…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El banquete efímero termina",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y el silencio de la noche se va llenando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La luna menguante flota en mi copa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y bebo de un trago a solas el cielo de otoño",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Las sombras son largas en la calle vacía",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "siento tu cálido fantasma en el calor del verano",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El viento ahora se vuelve tan frío y gris",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y se lleva lejos todos los recuerdos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el intersticio del tiempo que gira",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "solo yo me he quedado detenida",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "C - D - Em - B7",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "En el umbral del tiempo que gira sin pausa, solo yo permanezco detenida;",
+            "text": "aunque extienda la mano, se me escapa entre los dedos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "por más que extienda mis manos, el ciclo de la luz se escapa entre mis dedos.",
+            "text": "El ciclo de la luz…",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
+            "text": "Aunque las estaciones te dejen atrás",
+            "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Coro 1]",
+            "text": "yo seguiré esperando aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En medio de un paisaje que se decolora",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sigo buscando tu latido",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Incluso si el mundo sigue avanzando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sigo mirando la luna quebrada",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "sin poder decir siquiera adiós",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "vago a la deriva por la noche de otoño",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Las huellas quedan sepultadas bajo las hojas caídas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          }
+        ],
+        [
+          {
+            "text": "y el camino no lleva a ninguna parte",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Pensé que aun así estaría bien",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "si es un lazo unido por el dolor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Para contar todos los días que no volverán",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "observo cómo ahora arden los puentes que construimos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "El invierno se acerca, lo siento próximo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "y yo simplemente me quedo sola aquí mismo",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el intersticio del tiempo que gira",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "solo yo me he quedado detenida",
             "lineType": "header",
-            "bold": true,
-            "red": false
+            "red": false,
+            "bold": true
           },
           {
-            "text": "C - D - Em - G",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aunque el paso de las estaciones te deje en el olvido, yo te esperaré aquí;",
+            "text": "aunque extienda la mano, se me escapa entre los dedos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "en medio de un paisaje que pierde su color, sigo buscando el latido de tu corazón.",
+            "text": "El ciclo de la luz…",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Incluso si el mundo entero sigue avanzando, yo continúo mirando aquella luna rota,",
+            "text": "Aunque las estaciones te dejen atrás",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "flotando en la brisa de la noche otoñal sin haber podido decirte adiós.",
+            "text": "yo seguiré esperando aquí",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "Em - C - D - G",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Nuestras huellas quedan cubiertas por las hojas caídas y el camino parece no llevar a ningún sitio;",
+            "text": "En el mar de recuerdos hundidos en lo profundo",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pero pensé que no importaba, si el dolor era el lazo que nos mantenía unidos.",
+            "text": "contemplo tu silueta",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Contando los días que jamás regresarán, contemplo arder los puentes que construimos;",
+            "text": "Si el tiempo se desvanece hacia la oscuridad",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "el invierno ya se acerca y yo permanezco aquí en silencio guardando tu lugar.",
+            "text": "sé que nunca volverás",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "",
-            "lineType": "empty",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "[Coro Final]",
-            "lineType": "header",
-            "bold": true,
-            "red": false
-          },
-          {
-            "text": "C - D - Em - G / C - D - Em",
-            "lineType": "chords",
-            "bold": true,
-            "red": true
-          },
-          {
-            "text": "Aunque las estaciones del mundo te dejen atrás, jamás me apartaré de este rincón;",
+            "text": "dejándome azotar por el viento helado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "en el mar profundo de los recuerdos sigo contemplando tu rostro con ternura.",
+            "text": "me voy disolviendo en la noche de otoño",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Vendrá la primavera, pasará el verano y regresará el otoño una vez más,",
+            "text": "Aunque llegue la primavera, pase el verano",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "pero mi reloj sigue detenido en aquel día, esperando que pronuncies mi nombre...",
+            "text": "y vuelva a girar el otoño",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sigo aquí... aguardando por ti a través del tiempo.",
+            "text": "mi reloj sigue detenido en aquel día",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "esperando a que pronuncies mi nombre…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Aunque las estaciones te dejen atrás",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "yo seguiré esperando aquí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "En el confín del mundo donde el sonido desaparece",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "abrazo un dolor eterno",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "La luna quebrada guía mi camino",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ya no queda nada que pueda decir",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "ocultando ahora mis lágrimas",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "me fundo con la noche de otoño",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Sigo aquí…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Esperándote…",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Dejándome atrás…",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 2
     },
     "pages": [
       [
@@ -74494,169 +80723,351 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "季節が君を置き去りにしても 私はここで待っているから..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "泡沫の宴が終わり 夜の静寂が満ちてゆく",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "グラスに浮かぶ 欠けた月 一人飲み干す 秋の空",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "The shadows are long on the empty street, I feel your warm ghost in the summer heat",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "The wind is now turning so cold and gray, it takes all the memories far away",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Puente]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "巡る時の狭間で 私だけが止まっている",
+          "text": "季節が君を置き去りにしても",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "手を伸ばしてもすり抜ける The cycle of the light..",
+          "text": "私はここで待っているから...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ / Coro 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "季節が君を置き去りにしても 私はここで待っているから",
+          "text": "泡沫の宴が終わり",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "色褪せてゆく景色の中で 君の鼓動を探している",
+          "text": "夜の静寂が満ちてゆく",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Even if the world is moving forward, I'm still looking at the broken moon",
+          "text": "グラスに浮かぶ 欠けた月",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "さよならさえ 言えないままで 秋の夜を揺蕩っている",
+          "text": "一人飲み干す 秋の空",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "足跡は落ち葉に埋もれ 道はどこにも続かない",
+          "text": "The shadows are long on the empty street",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "それでもいいと思ったの 痛みが繋ぐ絆なら",
+          "text": "I feel your warm ghost in the summer heat",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "To count all the days that will not return, I watch as the bridges we built now burn",
+          "text": "The wind is now turning so cold and gray",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "The winter is coming, I feel it near, and I am just staying alone right here",
+          "text": "It takes all the memories far away",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[サビ Final / Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "季節が君を置き去りにしても 私はここで待っているから",
+          "text": "巡る時の狭間で",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "深く沈んだ記憶の海で 君の面影 見つめている",
+          "text": "私だけが止まっている",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "春が来て 夏が過ぎて また秋が回ってきても",
+          "text": "手を伸ばしてもすり抜ける",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "私の時計はあの日のまま Waiting for you to call my name..",
+          "text": "The cycle of the light...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Still here.. Waiting for you.. Leaving me behind..",
+          "text": "季節が君を置き去りにしても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私はここで待っているから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "色褪せてゆく景色の中で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の鼓動を探している",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Even if the world is moving forward",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I'm still looking at the broken moon",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "さよならさえ 言えないままで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "秋の夜を揺蕩っている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "足跡は落ち葉に埋もれ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        }
+      ],
+      [
+        {
+          "text": "道はどこにも続かない",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "それでもいいと思ったの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "痛みが繋ぐ絆なら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "To count all the days that will not return",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I watch as the bridges we built now burn",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The winter is coming, I feel it near",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "And I am just staying alone right here",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "巡る時の狭間で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私だけが止まっている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "手を伸ばしてもすり抜ける",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The cycle of the light...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "季節が君を置き去りにしても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私はここで待っているから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "深く沈んだ記憶の海で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "君の面影 見つめている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "If the time is fading into black",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I know that you will never come back",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "凍える風 吹かれたままで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "秋の夜に溶け落ちてゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "春が来て 夏が過ぎて",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "また秋が回ってきても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の時計はあの日のまま",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Waiting for you to call my name...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "季節が君を置き去りにしても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私はここで待っているから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "音が消え去る 世界の果てで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "永遠の痛みを抱えている",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The broken moon is guiding my way",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "There is nothing left for me to say",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "涙を今隠したままで",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "秋の夜と交わってゆく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Still here...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Waiting for you...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Leaving me behind...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
