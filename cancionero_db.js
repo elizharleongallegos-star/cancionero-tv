@@ -1844,7 +1844,7 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "FA# SOL MI SOL FA# X4(a una cuerda)",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -2053,7 +2053,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "la tierra que te axfisia, la que se abrirá bajo tus pies.",
+          "text": "la tierra que te asfixia, la que se abrirá bajo tus pies.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2227,7 +2227,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "la tierra que te axfisia, la que se abrirá bajo tus pies.",
+          "text": "la tierra que te asfixia, la que se abrirá bajo tus pies.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2359,7 +2359,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que nadie sepa que hay detrás del muro. Ç",
+          "text": "Que nadie sepa que hay detrás del muro.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -2395,7 +2395,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "la tierra que te axfisia, la que se abrirá bajo tus pies.",
+          "text": "la tierra que te asfixia, la que se abrirá bajo tus pies.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10923,7 +10923,7 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "RE #  (muxas veces)",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "bold": false,
           "red": false
         },
@@ -11246,7 +11246,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Nuca seras un vendido (tu nunca te venderas )",
+          "text": "Nunca seras un vendido (tu nunca te venderas )",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -17000,10 +17000,58 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…X2",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "Esto empieza a subir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Esto empieza a vibrar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La adrenalina te vuelve a quemar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ponte a disfrutar, la vida se va",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En una recta y no ves el final.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Esto empieza a subir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Esto empieza a vibrar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La adrenalina te vuelve a quemar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ponte a disfrutar, la vida se va",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -18205,7 +18253,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y tú estarás diez metros bajo el suelo. (bis hasta el final)",
+          "text": "Y tú estarás diez metros bajo el suelo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y volveré a ver el cielo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y tú estarás diez metros bajo el suelo.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -24280,7 +24340,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Vivo en el momento x4",
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -24408,7 +24486,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Vivo en el momento x4",
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vivo en el momento",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -25451,7 +25547,7 @@ window.STANDALONE_SONGS = [
           "red": false
         },
         {
-          "text": "Cómo te lo montabas tú de chaval  Fa#9",
+          "text": "Cómo te lo montabas tú de chaval",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -27710,7 +27806,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y apuras el tiempo que se se escapa entre tus manos",
+          "text": "Y apuras el tiempo que se escapa entre tus manos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -28704,7 +28800,7 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "(Re’ = quinta 2 dedos)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -28752,7 +28848,7 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "– Do – Re’ – Do",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "bold": false,
           "red": false
         },
@@ -28805,7 +28901,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "O si estabas allí por error  Re",
+          "text": "O si estabas allí por error",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -29278,7 +29374,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "El recuerdo de la última ves",
+          "text": "El recuerdo de la última vez",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -29326,7 +29422,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Con más ganas de beber|",
+          "text": "Con más ganas de beber",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -29338,7 +29434,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "//Son los primeros días//",
+          "text": "Son los primeros días",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -29358,7 +29454,7 @@ window.STANDALONE_SONGS = [
       ],
       [
         {
-          "text": "//Son los primeros días//",
+          "text": "Son los primeros días",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -29418,7 +29514,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "//Son los primeros días//",
+          "text": "Son los primeros días",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -29430,7 +29526,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "//Son los primeros días//",
+          "text": "Son los primeros días",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31645,7 +31741,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "¿y mi destinto? me tiene olvidao.",
+          "text": "¿y mi destino? me tiene olvidao.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31837,10 +31933,52 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "Una noche más recorro la ciudad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "mis ojos se cierran, mi mente no va.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Una noche más me animo a caminar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me aburren los sueños, me aburre pensar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Una noche más recorro la ciudad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "mis ojos se cierran, mi mente no va.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Una noche más me animo a caminar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me aburren los sueños, me aburre pensar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -32334,13 +32472,13 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "D  SKA|--7-----|  E*|--9-----|",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
         {
           "text": "de al lado tambien",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -36257,7 +36395,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "morbo, suerte sol y arena, !Pide dios!",
+          "text": "morbo, suerte sol y arena, ¡Pide dios!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -36407,10 +36545,28 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:….",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "Cuando el acero me traspasa el corazón",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y se le llama fiesta; y otra vuelta de tuerca",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "cuando el sadismo se convierte en tradición",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y la faena en gesta, y nadie se molesta.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -36437,10 +36593,40 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…",
-          "lineType": "header",
-          "bold": true,
-          "red": false
+          "text": "Cuando el acero me traspasa el corazón",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y se le llama fiesta; y otra vuelta de tuerca",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "cuando el sadismo se convierte en tradición",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y la faena en gesta, y nadie se molesta.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nadie, nadie, nadie, nadie",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nadie, nadie, nadie, nadie",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -37114,7 +37300,7 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "A>RE        SI   Mi(7ºt)",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "bold": false,
           "red": false
         },
