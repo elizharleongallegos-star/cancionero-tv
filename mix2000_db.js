@@ -4876,7 +4876,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em              Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4888,7 +4888,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C                        Em     Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4900,7 +4900,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4912,7 +4912,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4924,7 +4924,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C            Em           Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4936,7 +4936,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4948,7 +4948,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4960,7 +4960,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4972,7 +4972,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4984,7 +4984,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -4996,7 +4996,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5008,7 +5008,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5020,7 +5020,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5032,7 +5032,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em       Bm          Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5050,7 +5050,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5062,7 +5062,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5074,7 +5074,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em            Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5098,7 +5098,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5110,7 +5110,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em             D",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5121,14 +5121,20 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "(Repete)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "I can’t do well when I think you’re gonna leave me, but I know I try",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Are you gonna leave me now",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Can’t you be believing now",
+          "lineType": "lyrics"
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5140,7 +5146,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5152,7 +5158,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C                 Em       Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5164,7 +5170,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5176,7 +5182,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5188,7 +5194,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5200,7 +5206,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5212,7 +5218,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5224,7 +5230,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C                       Em                                 D",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5236,7 +5242,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5248,7 +5254,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em.            D",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5259,14 +5265,20 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "(Repete)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "I can’t do well when I think you’re gonna leave me, but I know I try",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Are you gonna leave me now",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Can’t you be believing now",
+          "lineType": "lyrics"
         },
         {
           "text": "Em",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5278,7 +5290,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5290,7 +5302,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C            Em     Bm",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5301,14 +5313,20 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "(Repete)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "I know everything about you",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "You know everything about me",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Know everything about us",
+          "lineType": "lyrics"
         },
         {
           "text": "C                      Em                                 D",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5320,7 +5338,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5332,7 +5350,7 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em             D",
-          "lineType": "lyrics",
+          "lineType": "chords",
           "red": false,
           "bold": false
         },
@@ -5343,10 +5361,16 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "(Repete)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "I can’t do well when I think you’re gonna leave me, but I know I try",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Are you gonna leave me now",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Can’t you be believing now",
+          "lineType": "lyrics"
         }
       ]
     ]
@@ -12565,4 +12589,3 @@ window.STANDALONE_MIX2000 = [
     ]
   }
 ];
-if (typeof module !== 'undefined' && module.exports) { module.exports = window.STANDALONE_MIX2000; }

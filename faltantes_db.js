@@ -2347,7 +2347,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "D  F.  G.  C.  A#  F  A       (Los acordes con . solo se rasguean una vez)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -2772,12 +2772,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Visita mi blog: http://palomfly.blogspot.com.es/",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         }
@@ -14284,7 +14278,7 @@ window.STANDALONE_FALTANTES = [
     "pdfPages": [
       32
     ],
-    "totalPages": 1,
+    "totalPages": 16,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=rH50e4hdd6M",
     "youtubeTitle": "Deltoya",
@@ -14320,7 +14314,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "palm mute.............................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14438,7 +14432,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14498,19 +14492,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L------------L---2-|--L------------2---3-|--L------------L---5-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---0-|--L------------0---3-|--L------------L---5-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L-----|-------------------1-|--L------------L---3-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -14524,19 +14518,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L------------L---2-|--L------------L---5-|--L------------L---2-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---2-|--L------------L---5-|--L------------L---2-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---0-|--L------------L---3-|--L------------L---0-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14554,19 +14548,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L----------------|-----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L----------------|--7------7------7------0-3---|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L----------------|--5--x-x-5--x-x-5--x-x---1---|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14590,7 +14584,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "PM",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14616,7 +14610,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "PM",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14646,7 +14640,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14684,7 +14678,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14726,7 +14720,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14764,7 +14758,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14806,7 +14800,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "palm mute.......................................",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -14868,19 +14862,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L------------L---2-|--L------------2---3-|--L------------L---5-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---0-|--L------------0---3-|--L------------L---5-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L-----|-------------------1-|--L------------L---3-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -14894,19 +14888,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L------------L---2-|--L------------L---5-|--L------------L---2-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---2-|--L------------L---5-|--L------------L---2-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L------------L---0-|--L------------L---3-|--L------------L---0-|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14924,19 +14918,19 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "--L----------------|-----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L----------------|--7------7------7------0-3---|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "--L----------------|--5--x-x-5--x-x-5--x-x---1---|",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14960,7 +14954,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "PM",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -14986,7 +14980,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "PM",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -15016,7 +15010,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "H        H",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -15275,6 +15269,220 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "bold": true,
           "red": false
+        }
+      ],
+      [
+        {
+          "text": "Am                F                       Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Se apagó el fogón, no funciona nada",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "¿dónde está la luz? ¿qué hay en tu mirada?",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am                F                       Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Me cuelgo de su pelo, me engancho de su miel,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am                   F                        G",
+          "lineType": "chords"
+        },
+        {
+          "text": "me encuentro con mi hada, que está loca también,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "G                   E                     G",
+          "lineType": "chords"
+        },
+        {
+          "text": "he vuelto a las andadas, he vuelto a enloquecer",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "G                     E                Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "lo vi escrito en la luna, luna creciente:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Es menester",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "C",
+          "lineType": "chords"
+        },
+        {
+          "text": "en la cañada",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "F",
+          "lineType": "chords"
+        },
+        {
+          "text": "dejar el arroyo",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "G",
+          "lineType": "chords"
+        },
+        {
+          "text": "con sus ruidos:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am                 C",
+          "lineType": "chords"
+        },
+        {
+          "text": "y yo me quedo en casa, me duele todo,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "F                      G",
+          "lineType": "chords"
+        },
+        {
+          "text": "quién va a aguantarme con este mono.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Fotos de un cajón rompen mi cabeza",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "recuerdo su olor y se me pone tiesa:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Me cuelgo de su pelo, me engancho de su miel,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "me encuentro con mi hada, que está loca también,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "he vuelto a las andadas, he vuelto a enloquecer",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "lo vi escrito en la luna, luna creciente:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Delicada gasa",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "fuerte envoltura.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "tope gansa",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "con la natura.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Y yo me quedo en casa, no necesito",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "tenerte cerca cuando vomito.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Me da igual.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "G             F           Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "me voy a poner deltoya sin parar.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "F    G",
+          "lineType": "chords"
+        },
+        {
+          "text": "me da igual deltoya.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am            G        F                   Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Voy a dar la vuelta a tó y no sé muy bien porqué:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "F  G",
+          "lineType": "chords"
+        },
+        {
+          "text": "y a romper deltoya.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am           G        F               Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Y a firmar en todas las paredes con mi piel:",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "F   G",
+          "lineType": "chords"
+        },
+        {
+          "text": "a empezar deltoya.",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am        F",
+          "lineType": "chords"
+        },
+        {
+          "text": "deltoyaaaaaaa, deltoya",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Am          G",
+          "lineType": "chords"
+        },
+        {
+          "text": "deltoya, delto, delto, delto",
+          "lineType": "lyrics"
         }
       ]
     ],
@@ -28614,7 +28822,7 @@ window.STANDALONE_FALTANTES = [
       [
         {
           "text": "INTRO CORO",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -29283,7 +29491,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "CORO: X2",
+          "text": "CORO:",
           "lineType": "header",
           "red": false,
           "bold": true
@@ -29337,6 +29545,30 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "Sigue la luz sino encuentras el camino.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sigue la luz que se esconde en tu interior.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aprende a volar con las alas del destino.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aprende a soñar y podrás tener el Sol.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "",
           "lineType": "empty",
           "red": false,
@@ -29368,13 +29600,13 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "***NOTA***",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
         {
           "text": "RECOMENDACIÓN: USAR NOTAS QUINTAS, SONARÁ MÁS METAL ROCK",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -30012,24 +30244,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Estaré subiendo acordes de mago de oz del album irae dei",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ya que he visto que no están las nuevas canciones,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "se aceptan comentarios y correcciones, saludos desde México!",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         }
@@ -37473,7 +37687,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "La primera letra q escribi",
+          "text": "La primera letra que escribí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37497,7 +37711,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "La primera estrofa que cante",
+          "text": "La primera estrofa que canté",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37521,7 +37735,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Por los gritos cuentan q elegí",
+          "text": "Por los gritos cuentan que elegí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37617,7 +37831,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Pues tu eres mi amor",
+          "text": "Pues tú eres mi amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37641,7 +37855,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "No te cambiare",
+          "text": "No te cambiaré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37678,7 +37892,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "INSTRUMENTAL:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -37709,7 +37923,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "El primer país al q viaje",
+          "text": "El primer país al que viajé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37733,7 +37947,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Una melodía me llevo",
+          "text": "Una melodía me llevó",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37757,7 +37971,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "La primera vez q dije : amor!",
+          "text": "La primera vez que dije: ¡amor!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37769,7 +37983,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Un piano habló por mi",
+          "text": "Un piano habló por mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37781,7 +37995,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "La primera vez q me vendí",
+          "text": "La primera vez que me vendí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37865,7 +38079,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Pues tu eres mi amor",
+          "text": "Pues tú eres mi amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37889,7 +38103,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "No te cambiare",
+          "text": "No te cambiaré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37926,7 +38140,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "INSTRUMENTAL:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -37976,7 +38190,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "INTERLUDE:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -38047,7 +38261,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Pues tu eres mi amor",
+          "text": "Pues tú eres mi amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38071,7 +38285,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "No te cambiare",
+          "text": "No te cambiaré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38108,7 +38322,7 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "SUBE 1 TONO:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -38131,7 +38345,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Solo abrazame",
+          "text": "Solo abrázame",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38179,7 +38393,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "Sobre el ataúd de una cancion",
+          "text": "Sobre el ataúd de una canción",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38187,8 +38401,8 @@ window.STANDALONE_FALTANTES = [
       ],
       [
         {
-          "text": "INTRUMENTAL",
-          "lineType": "lyrics",
+          "text": "INSTRUMENTAL",
+          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -38207,12 +38421,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Se reciben comentarios, sugerencias y reclamos...",
-          "lineType": "lyrics",
           "red": false,
           "bold": false
         }
@@ -45749,388 +45957,248 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Intro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C - Bb - F - Bb - F - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C - Bb - F / Bb - F - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C - Dm - Bb - F - C - F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C - Bb - F - Bb - F - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "F - C - Bb - F / Bb - F - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "F   C   A#          F",
+          "lineType": "chords"
         },
         {
           "text": "Duelen más que la herida",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "lyrics"
         },
         {
-          "text": "las cicatrices en el corazón.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "A#        F       A#     C",
+          "lineType": "chords"
         },
         {
-          "text": "Y es que el dolor te pinta arrugas,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Las cicatrices en el corazón",
+          "lineType": "lyrics"
         },
         {
-          "text": "marcas de guerra que arañan la piel.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "F             C    A#         F",
+          "lineType": "chords"
         },
         {
-          "text": "Cada mañana libras batallas,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y es que el dolor te pinta arrugas",
+          "lineType": "lyrics"
         },
         {
-          "text": "pero esta vez contigo iré.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "A#           F          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Y en la tempestad, te guiaré a un nuevo amanecer.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Marcas de guerra que arañan la piel",
+          "lineType": "lyrics"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "Dm     Am     A#       F",
+          "lineType": "chords"
         },
         {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "Cada mañana libras batallas",
+          "lineType": "lyrics"
         },
         {
-          "text": "F - C - Dm - Bb - F - C - F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Gm        Am    A#      C",
+          "lineType": "chords"
         },
         {
-          "text": "No estás solo en esta tormenta,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Pero esta vez contigo iré",
+          "lineType": "lyrics"
         },
         {
-          "text": "mi mano te sostendrá.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Cuando las fuerzas se apaguen,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y en la tempestad, te guiaré a un nuevo amanecer",
+          "lineType": "lyrics"
         },
         {
-          "text": "mi voz te levantará.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm                      Am",
+          "lineType": "chords"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "Y si llora el mar, te secaré",
+          "lineType": "lyrics"
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "A#        C        Dm",
+          "lineType": "chords"
         },
         {
-          "text": "F - C - Dm - Bb - F - C - F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Seré tu abrigo, mi amor",
+          "lineType": "lyrics"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Seré tu escudo y tu espada!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y en la oscuridad, encontraré cómo llegar a ti",
+          "lineType": "lyrics"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm                Am",
+          "lineType": "chords"
         },
         {
-          "text": "Aunque la noche esté helada!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "No te soltaré, confía en mí,",
+          "lineType": "lyrics"
         },
         {
-          "text": "Caminaremos juntos hasta el final,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "A# C    Dm",
+          "lineType": "chords"
         },
         {
-          "text": "ninguna sombra nos vencerá!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Yo nunca te fallaré",
+          "lineType": "lyrics"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "F   C   A#      F",
+          "lineType": "chords"
         },
         {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "Besos, dispara besos",
+          "lineType": "lyrics"
         },
         {
-          "text": "F - C - Bb - F / Bb - F - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "A#        F       A#     C",
+          "lineType": "chords"
         },
         {
-          "text": "Seca ese llanto de tus mejillas,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Clava sonrisas como munición",
+          "lineType": "lyrics"
         },
         {
-          "text": "mira de frente con dignidad.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "F          C    A#        F",
+          "lineType": "chords"
         },
         {
-          "text": "Que los tropiezos enseñan a andar,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y si el dolor vuelve a la carga",
+          "lineType": "lyrics"
         },
         {
-          "text": "y las derrotas te hacen más fuerte.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "A#           F          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Aquí me tienes, leal a tu lado,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Entre mis brazos trincheras tendrás",
+          "lineType": "lyrics"
         },
         {
-          "text": "tu compañero inquebrantable.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm     Am     A#           F",
+          "lineType": "chords"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "Y si la vida te abre otra herida",
+          "lineType": "lyrics"
         },
         {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "Gm     Am       A#      C",
+          "lineType": "chords"
         },
         {
-          "text": "F - C - Dm - Bb - F - C - F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "La coseré con rosas a mí",
+          "lineType": "lyrics"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Seré tu escudo y tu espada!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y en la tempestad, te guiaré a un nuevo amanecer",
+          "lineType": "lyrics"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm                      Am",
+          "lineType": "chords"
         },
         {
-          "text": "Aunque la noche esté helada!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y si llora el mar, te secaré",
+          "lineType": "lyrics"
         },
         {
-          "text": "Caminaremos juntos hasta el final,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "A#        C        Dm",
+          "lineType": "chords"
         },
         {
-          "text": "ninguna sombra nos vencerá!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Seré tu abrigo, mi amor",
+          "lineType": "lyrics"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "[Solo de Guitarra Emotivo]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "Y en la oscuridad, encontraré cómo llegar a ti",
+          "lineType": "lyrics"
         },
         {
-          "text": "Dm - Bb - F - C (x2)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Dm                Am",
+          "lineType": "chords"
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "No te soltaré, confía en mí,",
+          "lineType": "lyrics"
         },
         {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
+          "text": "A# C    Dm",
+          "lineType": "chords"
         },
         {
-          "text": "F - C - Dm - Bb - F - C - F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Yo nunca te fallaré",
+          "lineType": "lyrics"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "[Solo de Guitarra]",
+          "lineType": "header"
         },
         {
-          "text": "Seré tu escudo y tu espada!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
         },
         {
-          "text": "Nunca te fallaré!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Y en la tempestad, te guiaré a un nuevo amanecer",
+          "lineType": "lyrics"
         },
         {
-          "text": "Caminaremos juntos hasta el final!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "Dm                      Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "Y si llora el mar, te secaré",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "A#        C        Dm",
+          "lineType": "chords"
+        },
+        {
+          "text": "Seré tu abrigo, mi amor",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Dm              Am          A#       C",
+          "lineType": "chords"
+        },
+        {
+          "text": "Y en la oscuridad, encontraré cómo llegar a ti",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "Dm                Am",
+          "lineType": "chords"
+        },
+        {
+          "text": "No te soltaré, confía en mí,",
+          "lineType": "lyrics"
+        },
+        {
+          "text": "A# C    Dm",
+          "lineType": "chords"
+        },
+        {
+          "text": "Yo nunca te fallaré",
+          "lineType": "lyrics"
         }
       ]
     ]
@@ -103360,6 +103428,3 @@ window.STANDALONE_FALTANTES = [
     ]
   }
 ];
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = window.STANDALONE_FALTANTES;
-}
