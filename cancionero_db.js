@@ -124078,8 +124078,8 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "Segiyo……",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -124101,7 +124101,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que oscuro tienes el pelo",
+          "text": "Qué oscuro tienes el pelo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -124269,7 +124269,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "yo vivo donde tu quieras",
+          "text": "yo vivo donde tú quieras",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -124281,7 +124281,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "confundeme con tu sombra",
+          "text": "confúndeme con tu sombra",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -124335,7 +124335,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "cuando no estas no te veo",
+          "text": "cuando no estás y no te veo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -124473,7 +124473,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "yo vivo donde tu quieras",
+          "text": "yo vivo donde tú quieras",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -124485,7 +124485,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "confundeme con tu sombra",
+          "text": "confúndeme con tu sombra",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -124521,10 +124521,208 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…………..x2",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Porque las penas con rumba",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "son menos penas morena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "mi corazón se derrumba",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FA#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que es un castillo de arena.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "RE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Yo ya no vivo en tu alfombra",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "yo vivo donde tú quieras",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "confúndeme con tu sombra",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FA#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "quiero quemarme en tu hoguera.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Porque las penas con rumba",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "son menos penas morena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "mi corazón se derrumba",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FA#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que es un castillo de arena.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "RE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Yo ya no vivo en tu alfombra",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "yo vivo donde tú quieras",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "confúndeme con tu sombra",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "FA#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "quiero quemarme en tu hoguera.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -126616,8 +126814,8 @@ window.STANDALONE_SONGS = [
       [
         {
           "text": "SI7 (un toque y después chasquedos)",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         },
         {
@@ -126645,7 +126843,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "cuando cayo la noche te fui a buscar",
+          "text": "cuando cayó la noche te fui a buscar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -126663,7 +126861,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Hace ya tanto tiempo que no se nada de ti",
+          "text": "Hace ya tanto tiempo que no sé nada de ti",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -126723,7 +126921,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que suerte la mia de verte de día,",
+          "text": "Qué suerte la mía de verte de día,",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -126747,7 +126945,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "que ya no veia la luz que lucia,",
+          "text": "que ya no veía la luz que lucía,",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -126813,7 +127011,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "en la lotería que si jugar toca",
+          "text": "en la lotería que sin jugar toca",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -126873,7 +127071,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "en la lotería que si jugar toca...",
+          "text": "en la lotería que sin jugar toca...",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -126939,10 +127137,172 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:………..",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "           SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué suerte la mía de verte de día,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           MI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hace tantas noches de juergas vacías",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que ya no veía la luz que lucía,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           MI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "flores de alegría!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           MI      LAm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Que suerte la mía de verte tendía,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que pena que no sea así todos los días,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque a veces me lío y a veces me lían,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en la lotería que sin jugar toca",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡La vida está loca!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "            LAm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mejor que me ría,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que pena que no sea así todos los días,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque a veces me lío y a veces me lían,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en la lotería que sin jugar toca...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -126952,9 +127312,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(mismo ritmo)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "           SI7",
@@ -126999,7 +127359,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "de cerveza fría. Hay vientos que faltan,",
+          "text": "de cerveza fría. Alientos que faltan,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -127095,10 +127455,118 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:……",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "           MI      LAm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Que suerte la mía de verte tendía,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que pena que no sea así todos los días,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque a veces me lío y a veces me lían,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en la lotería que sin jugar toca",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡La vida está loca!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "            LAm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mejor que me ría,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que pena que no sea así todos los días,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "porque a veces me lío y a veces me lían,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en la lotería que sin jugar toca...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ],
       []
@@ -130413,7 +130881,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y en las botas del pirata",
+          "text": "y en la bota del pirata",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130455,7 +130923,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "han dicho en la prensa con las plumas negras",
+          "text": "han dicho en la prensa con la pluma negra",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130599,7 +131067,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "lo más lejos el cielo que el puchero,",
+          "text": "veo más lejos el cielo que el puchero,",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -130647,7 +131115,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "escuchando la lavadora pero no entiendo de que me habla",
+          "text": "escuchando la lavadora pero no entiendo de qué me habla",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130665,7 +131133,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "!ay si yo fuera libre me cagaba en su fresquillo!",
+          "text": "¡ay si yo fuera libre me cagaba en su flequillo!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130725,10 +131193,124 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:……….",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy un pájaro encerrado que ya no puede volar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "  D      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me han puesto barrotes y no puedo escapar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bm7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "con lo que me gustaba la palmera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "          Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y ahora estoy de exhibición comiendo de un cucharón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy un pájaro rumbero que ya no puede cantar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ya no vuelvo a mi rama ni por navidad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bm7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "veo más lejos el cielo que el puchero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a ver si viene mi abogá y arregla esta situación",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que no aguanto más.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -130767,7 +131349,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "voy ha hacer un boquete en la reja de atrás",
+          "text": "voy a hacer un boquete en la reja de atrás",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130779,7 +131361,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "no me veras las plumas me han dejado un disfraz",
+          "text": "no me verán las plumas me han dejado un disfraz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130791,7 +131373,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "cuando salga de aqui te voy ha denunciar",
+          "text": "cuando salga de aquí te voy a denunciar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -130803,10 +131385,172 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:……..",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy un pájaro encerrado que ya no puede volar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "  D      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me han puesto barrotes y no puedo escapar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bm7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "con lo que me gustaba la palmera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "          Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y ahora estoy de exhibición comiendo de un cucharón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy un pájaro rumbero que ya no puede cantar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ya no vuelvo a mi rama ni por navidad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bm7      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "veo más lejos el cielo que el puchero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a ver si viene mi abogá y arregla esta situación",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que no aguanto más.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a ver si viene mi abogá y arregla esta situación",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que no aguanto más.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "           Am      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a ver si viene mi abogá y arregla esta situación",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que no aguanto más.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -166261,6 +167005,12 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(y sigue con los mismos akordes y el mismo ritmo)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(Papi, papi, papi)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166272,7 +167022,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "El día que perdí, reíste junto a mi",
+          "text": "El día que perdí, reíste junto a mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166290,7 +167040,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "tengo tu higuera, y tus plantas nuevos",
+          "text": "tengo tu higuera, y tus plantas nuevas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166314,13 +167064,13 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y sigo suspirando tu decepción, lejos de kasa",
+          "text": "Y sigo suspirando tu decepción, lejos de casa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y ando llevando restos de vos ,por todos lados",
+          "text": "y ando llevando restos de vos , por todos lados",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166342,6 +167092,12 @@ window.STANDALONE_SONGS = [
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "(Papi, papi, papi)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -166392,7 +167148,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y sigo suspirando tu decepción, lejos de kasa",
+          "text": "Y sigo suspirando tu decepción, lejos de casa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166404,7 +167160,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Y sigo suspirando tu decepción, lejos de kasa",
+          "text": "Y sigo suspirando tu decepción, lejos de casa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166428,7 +167184,19 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "(PAPI PAPI PAPI)",
+          "text": "(Papi, papi, papi)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Papi, papi, papi)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Papi, papi, papi)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -166441,8 +167209,8 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "FINAL: Em",
-          "lineType": "lyrics",
-          "bold": false,
+          "lineType": "header",
+          "bold": true,
           "red": false
         }
       ]
@@ -169710,7 +170478,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que representa la desdicha en mi",
+          "text": "Que representa la desdicha en mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169728,13 +170496,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "enséñaaaaaaameeee",
+          "text": "enséñame",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "me enseñas?",
+          "text": "¿me enseñas?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169782,7 +170550,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "me enseñas?",
+          "text": "¿me enseñas?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169800,7 +170568,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me quiero informar si piensa en mi",
+          "text": "Me quiero informar si piensa en mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169818,7 +170586,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Pero no servirá de nada, yo se que no existe",
+          "text": "Pero no servirá de nada, yo sé que no existe",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169872,7 +170640,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Pero si tu no estás nada podré yo hacer",
+          "text": "Pero si tú no estás nada podré yo hacer",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -169885,9 +170653,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "BREAK",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "F5 / G5 / G#5(x2)",
@@ -169908,13 +170676,13 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que tal si lo mejor está por venir (que tal si lo mejor)",
+          "text": "¿Qué tal si lo mejor está por venir? (¿qué tal si lo mejor?)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que la distancia deje ya de existir (Que la distancia deje ya de existir)",
+          "text": "Que la distancia deje ya de existir (deje ya de existir)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172476,13 +173244,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Al pensar que la eternidad Iba a ser,",
+          "text": "Al pensar que la eternidad iba a ser,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¡¡¡para siempre esta vez!!!",
+          "text": "para siempre estaré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172500,7 +173268,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Fíjate, ¡¡¡un castigo igual he de merecer!!!",
+          "text": "Fíjate, ¡un castigo has de merecer!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172524,7 +173292,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y al final tu lo hiciste algo real",
+          "text": "y al final tú lo hiciste algo real",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172542,7 +173310,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Retiro lo dichoo uouo",
+          "text": "Retiro lo dicho uouo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172566,7 +173334,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Recuerda que siempre tu fuiste",
+          "text": "Recuerda que siempre tú fuiste",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172584,19 +173352,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "No tienes mas corazón",
+          "text": "No tienes más corazón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "lo diste a beneficencia de el",
+          "text": "lo diste a beneficencia de él",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pobre de el.",
+          "text": "Pobre de él.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172656,7 +173424,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Te arrepentirás ya veras",
+          "text": "Te arrepentirás, ya verás",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172680,7 +173448,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y al final tu lo hiciste algo real",
+          "text": "y al final tú lo hiciste algo real",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172722,7 +173490,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Recuerda que siempre tu fuiste",
+          "text": "Recuerda que siempre tú fuiste",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172752,7 +173520,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Muchas veces me encajaste tus promesas C#m",
+          "text": "Muchas veces me encajaste tus promesas",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -172765,9 +173533,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "MI7 – C#m  ………",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "Descansa Guitarra:",
@@ -172800,7 +173568,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Batalle pero te deje entrar",
+          "text": "Batallé, pero te dejé en paz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172854,7 +173622,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Recuerda que siempre tu fuiste",
+          "text": "Recuerda que siempre tú fuiste",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -172878,13 +173646,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "lo diste a beneficencia de el",
+          "text": "lo diste a beneficencia de él",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pobre de el.",
+          "text": "Pobre de él.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173243,7 +174011,7 @@ window.STANDALONE_SONGS = [
     "id": "pxndx_hata_el_final",
     "order": 421,
     "artist": "Pxndx",
-    "title": "Hata el final",
+    "title": "Hasta el final",
     "tone": "A",
     "capo": "1",
     "two_col": true,
@@ -173314,7 +174082,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "me desconcentrare a la primera",
+          "text": "me desconcentraré a la primera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173326,7 +174094,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "que nunca fuiste tu la mas sincera.",
+          "text": "que nunca fuiste tú la más sincera.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173362,7 +174130,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "que nunca fuiste la mas sincera",
+          "text": "que nunca fuiste la más sincera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173386,19 +174154,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "que yo aqui estare siempre que quieras",
+          "text": "que yo aquí estaré siempre que quieras",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "lo que tendras que hacer solo resucitar",
+          "text": "lo que tendrás que hacer, solo resucitar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "pues yo termine siempre recuerda",
+          "text": "pues yo terminé siempre recuerda",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173428,7 +174196,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "recuerda que todo lo sigues siempre hasta el final",
+          "text": "recuerda que todo nos sigue siempre hasta el final",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173464,19 +174232,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "pues ya no estaras para cumplirla",
+          "text": "pues ya no estarás para cumplirla",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "pero tu estaras aqui junto a mi",
+          "text": "pero tú estarás aquí junto a mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "si no es por voluntad sera por fuerza",
+          "text": "si no es por voluntad será por fuerza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173488,10 +174256,34 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "(1) ... ...",
+          "text": "(1)",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "fácil yo pude haber muerto",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "junto a ti a la primera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y en tu tumba debe decir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "que nunca fuiste la más sincera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -173500,10 +174292,40 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "(3) ... ...",
+          "text": "(3)",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "hasta el final conmigo vas a estar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "conmigo vas a estar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "recuerda que todo nos sigue siempre hasta el final",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "conmigo vas a estar conmigo vas a estar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "promesas son promesas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -173524,7 +174346,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "pues ya estas con alguien mas, el tiempo te va a enseñar",
+          "text": "pues ya estás con alguien más, el tiempo te va a enseñar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -173536,19 +174358,55 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y ahora ya no es igual, contigo vete ya",
+          "text": "y ahora ya no es igual, contigo batallo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "(Regresa...)",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Regresa... regresa...",
+          "text": "no tienes una idea de la soledad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Regresa, regresa...)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pues ya estás con alguien más, el tiempo te va a enseñar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Regresa...)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "yo siempre fui el mejor para perdonar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Regresa, regresa...)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y ahora ya no es igual, contigo batallo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175369,7 +176227,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Oh, gran impostora escúchame",
+          "text": "Oh, grande impostora, escúchame",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175387,7 +176245,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "No es mejor difamacion",
+          "text": "No, eres mejor difamación",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175453,7 +176311,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Lider mundial,pudieses ser, lo sabes,",
+          "text": "Líder mundial, pudieses ser, lo sabes,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175477,7 +176335,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "¿Serás real,serás ficción?, ¿cuál es tu versión?",
+          "text": "¿Serás real, serás ficción?, ¿cuál es tu versión?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175489,13 +176347,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Tu cualidad es la persuasión, a nivel mayor",
+          "text": "Tu cualidad es la persuasión, a un nivel mayor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "El mundo en espera, de una falsa protección  DO#",
+          "text": "El mundo en espera, de una falsa protección",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -175561,7 +176419,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "¿Serás real,serás ficción?, ¿cuál es tu versión?",
+          "text": "¿Serás real, serás ficción?, ¿cuál es tu versión?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175573,13 +176431,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Tu cualidad es la persuasión, a nivel mayor",
+          "text": "Tu cualidad es la persuasión, a un nivel mayor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu público en espera de, solo un falso salvador   DO#",
+          "text": "Tu público en espera de, solo un falso salvador",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -175674,7 +176532,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "AMPLIFICA MIS TEMORES, SICLO CABAL A-A-AL.",
+          "text": "AMPLIFICA MIS TEMORES, SIMPLE O CABAL, AH-AH-AL.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175722,7 +176580,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "ME HACE FALTA ASTUCIA, Y PAZ MENTAL A-A-AL.",
+          "text": "ME HACE FALTA ASTUCIA, Y PAZ MENTAL, AH-AH-AL.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175735,9 +176593,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(AKI SE ENPIEZA UN RASGEO RAPIDO)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "D#/F      Gm",
@@ -175782,7 +176640,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "DICEN QUE EL AMOR MANCHA, Y YA ME ENSUCIE E-E-EHH",
+          "text": "DICEN QUE EL AMOR MANCHA, Y YA ME ENSUCIÉ, EH-EH-EH.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175795,9 +176653,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "(AKI ENTRA LA PARTE FUERTE)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -175866,7 +176724,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "SENTIR QUE MUERE MI FLAMA CUANDO NO ESTÁS A-A-AAS",
+          "text": "SENTIR QUE MUERE MI FLAMA CUANDO NO ESTÁS, AH-AH-AS",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175914,7 +176772,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "SENTIR QUE ME ROMPEN LAS PIERNAS, CUANDO NO ESTÁS A-A-AS",
+          "text": "SENTIR QUE ME ROMPEN LAS PIERNAS, CUANDO NO ESTÁS, AH-AH-AS",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -175962,7 +176820,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y ASÍ JUNTOS ENVEJECER, MAS NO PODRE HACERTE FELIZ",
+          "text": "Y ASÍ JUNTOS ENVEJECER, MAS NO PUDE HACERTE FELIZ",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -176937,7 +177795,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Ignoro como cuando y donde nos",
+          "text": "Ignoro cómo, cuándo y dónde nos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -176985,7 +177843,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "familia que apenas vas a conocer  G# - A#",
+          "text": "familia que apenas vas a conocer",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -177003,7 +177861,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "No hables mas no quiero que digas",
+          "text": "No hables más no quiero que digas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -177021,7 +177879,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "no tendrá que terminar nunca jamás  Cm",
+          "text": "no tendrá que terminar nunca jamás",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -177057,7 +177915,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "ciencia que diga como proseguir",
+          "text": "ciencia que diga cómo proseguir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -177069,7 +177927,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y ahora desciendo en otra dirección  G#",
+          "text": "y ahora desciendo en otra dirección",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -177087,7 +177945,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "No hables mas no quiero que digas",
+          "text": "No hables más no quiero que digas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -177111,7 +177969,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "No hables mas no quiero que",
+          "text": "No hables más no quiero que",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -177123,13 +177981,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "es un lugar que es mas bello de lo",
+          "text": "es un lugar que es más bello de lo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que jamás podrás imaginar.  Cm",
+          "text": "que jamás podrás imaginar.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -179277,7 +180135,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "he estado pensado de ti",
+          "text": "he estado pensando de ti",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179307,7 +180165,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me hacia falta un abrazo",
+          "text": "Me hacía falta un abrazo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179319,7 +180177,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Tal vez un apreton de manos y...",
+          "text": "Tal vez un apretón de manos y...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179331,7 +180189,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Una folladita no estaria nada mal Y en todo caso",
+          "text": "Una folladita no estaría nada mal Y en todo caso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179349,7 +180207,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Quedate aqui conmigo",
+          "text": "Quédate aquí conmigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179361,7 +180219,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Spend the night with me I want to be mi abrigo",
+          "text": "Spend the night with me, won't you be mi abrigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179373,7 +180231,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "El beso ke de borracho te robee",
+          "text": "El beso que de borracho te robé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179385,7 +180243,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Por dios esta matandome",
+          "text": "Por Dios está matándome",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179433,13 +180291,13 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "He pasado todo el dia comiendome",
+          "text": "He pasado todo el día comiéndome",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cada una de mis uñas preguntadome",
+          "text": "Cada una de mis uñas preguntándome",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179451,7 +180309,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Como hacer que ella se fije en mi",
+          "text": "Cómo hacer que ella se fije en mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179487,7 +180345,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Imaginarme haciendote el usted ya sabe que eso",
+          "text": "Imaginarme haciéndote el usted ya sabe que eso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179505,7 +180363,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Quedate aqui conmigo",
+          "text": "Quédate aquí conmigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179517,7 +180375,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Spend the night with me I want to be mi abrigo",
+          "text": "Spend the night with me, won't you be mi abrigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179529,7 +180387,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "El beso ke de borracho te robee",
+          "text": "El beso que de borracho te robé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179541,7 +180399,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Por dios esta matandome",
+          "text": "Por Dios está matándome",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179565,7 +180423,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Los miles de ella me ama no me ama",
+          "text": "Los miles de ella me ama o no me ama",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179577,7 +180435,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Seguro que me estan comiendo el alma",
+          "text": "Seguro que me están comiendo el alma",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179601,7 +180459,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me esta matando",
+          "text": "Me está matando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179643,7 +180501,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Quedate aqui conmigo",
+          "text": "Quédate aquí conmigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179655,7 +180513,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Spend the night with me I want to be mi abrigo",
+          "text": "Spend the night with me, won't you be mi abrigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179667,7 +180525,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "El beso ke de borracho te robee",
+          "text": "El beso que de borracho te robé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -179679,7 +180537,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Por dios esta matandome",
+          "text": "Por Dios está matándome",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181546,7 +182404,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "A) Ella tenía 20 y decidió darle fin a su vida así,",
+          "text": "Ella tenía 20 y decidió darle fin a su vida así,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181600,7 +182458,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "A) Alguna vez oí que todo lo que termina, termina mal",
+          "text": "Alguna vez oí que todo lo que termina, termina mal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181624,7 +182482,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Y porque sé que nadie entiende porque decidiste no seguir,",
+          "text": "Y porque sé que nadie entiende por qué decidiste no seguir,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181714,7 +182572,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "A) Supe que tu madre anda diciendo que tú lo hiciste por mí",
+          "text": "Supe que tu madre anda diciendo que tú lo hiciste por mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181774,7 +182632,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Siento que esta vez fui yo el que estaba en lo correcto...",
+          "text": "Siento que esta vez fui yo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "el que estaba en lo correcto,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "por ella, por ella,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "por ella esta canción.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181792,7 +182668,19 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Na na na na na na na na na na ná (por ti)...",
+          "text": "Na na na na na na na na na na ná (por ti).",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Na na na na na na na na na na ná (por ti).",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Na na na ná, na ná ná ná.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -181805,9 +182693,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Intermedio: (La guitarra hace ésto, mientras el bajo marca Re - Sol - La)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -181883,9 +182771,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Intermedio:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "SOL - LA - SIm - MIm",
@@ -181906,7 +182794,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Na na na na na na na na na na ná (por ti) x4",
+          "text": "Na na na na na na na na na na ná (por ti).",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Na na na na na na na na na na ná (por ti).",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Na na na na na na na na na na ná (por ti).",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Na na na na na na na na na na ná (por ti).",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185189,7 +186095,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Hoy tratamos de entender por que los malos viven bien",
+          "text": "Hoy tratamos de entender ¿por qué los malos viven bien?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185213,7 +186119,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "por que llorar nos hace bien  por que pensar hace crecer...",
+          "text": "¿por qué llorar nos hace bien? ¿por qué pensar hace crecer?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185231,7 +186137,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "hoy tratamos de entender por que la moda estan weona",
+          "text": "hoy tratamos de entender ¿por qué la moda es tan weona?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185249,7 +186155,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "yo quiero este quiere ver mejor se ve peor y mas weon...",
+          "text": "y el que se quiere ver mejor se ve peor y más weón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185267,7 +186173,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "no puedo creer un punky coger... eso es.. detente... y es la moda",
+          "text": "no puedo creer, un punky con gel, eso es de TV y es la moda",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185285,7 +186191,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mama llegue queremos beber el ron de papa y escuchar Green Day",
+          "text": "Mamá llegué, queremos beber el ron de papá y escuchar Green Day",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185303,7 +186209,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "y es bueno saber que tengo a quien querer.",
+          "text": "y es bueno saber que tengo a quién querer.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185321,7 +186227,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Casi olvido mensionar nunca antes en la humanidad...",
+          "text": "Casi olvido mencionar nunca antes en la humanidad...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185339,7 +186245,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "un ser humano y un gato se han amado con pasion..",
+          "text": "un ser humano y un gato se han amado con pasión..",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185357,7 +186263,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "no puedo creer un punky coger... eso es.. detente... y es la moda",
+          "text": "no puedo creer, un punky con gel, eso es de TV y es la moda",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185375,7 +186281,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mama llegue queremos beber el ron de papa y escuchar Green Day",
+          "text": "Mamá llegué, queremos beber el ron de papá y escuchar Green Day",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185393,7 +186299,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "y es bueno saber que tengo a quien querer.",
+          "text": "y es bueno saber que tengo a quién querer.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185411,7 +186317,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mama llegue queremos beber el ron de papa y escuchar Green Day",
+          "text": "Mamá llegué, queremos beber el ron de papá y escuchar Green Day",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185429,7 +186335,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "y es bueno saber que tengo a quien querer.",
+          "text": "y es bueno saber que tengo a quién querer.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185506,7 +186412,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Yo quiero fumar... quiero dejar de tomar yo quiero tomar yo quiero de fumar",
+          "text": "Yo quiero fumar... quiero dejar de tomar yo quiero tomar yo quiero dejar de fumar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185518,7 +186424,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "yo quiero viajar quiero llevarme mi hogar yo quiero jugar quiero tambien regalar",
+          "text": "yo quiero viajar quiero llevarme mi hogar yo quiero jugar quiero también regalar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185530,13 +186436,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "yo quiero reir no quiero pensar en morir yo quiero dormir siempre que tu estes en mi",
+          "text": "yo quiero reír no quiero pensar en morir yo quiero dormir siempre que tú estés en mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "yo quiero drogar y a nadie le importa",
+          "text": "me quiero drogar y a nadie le importa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185554,7 +186460,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Zem Zem Zem Zem... me subo a la cama tomo en mamadera mi mama me pega y yo le pego a ella",
+          "text": "Zem Zem Zem Zem... me subo a la cama tomo mamadera mi mamá me pega y yo le pego a ella",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185578,7 +186484,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "frente llega el abogado.",
+          "text": "llega el abogado.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185590,7 +186496,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Yo quiero fumar... quiero dejar de tomar yo quiero tomar yo quiero de fumar",
+          "text": "Yo quiero fumar... quiero dejar de tomar yo quiero tomar yo quiero dejar de fumar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185602,7 +186508,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "yo quiero reir no quiero pensar en morir yo quiero dormir siempre que tu estes en mi",
+          "text": "yo quiero reír no quiero pensar en morir yo quiero dormir siempre que tú estés en mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185632,13 +186538,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "tomo en mamadera",
+          "text": "tomo mamadera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "mi mama me pega",
+          "text": "mi mamá me pega",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185692,25 +186598,25 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "llega mi papa...",
+          "text": "llega mi papá...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "llega mi papa...",
+          "text": "llega mi papá...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "llega mi papa le pega a mi mama",
+          "text": "llega mi papá le pega a mi mamá",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "mi hermana se rie",
+          "text": "mi hermana se ríe",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -185782,14 +186688,14 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "familia muy linda... familia bonita... familia",
+          "text": "familia muy linda...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "familia bonita...",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -185798,11 +186704,9 @@ window.STANDALONE_SONGS = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
-          "text": "muy lindaaaaa....",
+          "text": "familia muy linda...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -186858,7 +187762,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Tiene un tatuaje en la piel",
+          "text": "Tiene un tatuaje en el pie",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -186900,13 +187804,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "//Miren",
+          "text": "Miren",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mirenla bien",
+          "text": "Mírenla bien",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -186924,7 +187828,31 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Tan free //",
+          "text": "Tan free",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Miren",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mírenla bien",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan linda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan free",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -187002,13 +187930,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "//// Miren",
+          "text": "Miren",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mirenla bien",
+          "text": "Mírenla bien",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -187026,7 +187954,85 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Tan free ////",
+          "text": "Tan free",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Miren",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mírenla bien",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan linda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan free",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Miren",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mírenla bien",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan linda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan free",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tan free",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Miren",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mírenla bien",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan linda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella es tan free",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188294,7 +189300,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Todo se Volvió lineal y asi no lo quiero yo",
+          "text": "Todo se Volvió lineal y así no lo quiero yo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188306,7 +189312,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Eso siento Y no se si decirteló.",
+          "text": "Eso siento Y no sé si decírtelo.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188402,7 +189408,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Tardé para hablarte... Que te tracioné.  INTRO(X2)",
+          "text": "Tardé para hablarte... Que te traicioné.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -188444,7 +189450,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "En un punto yo siento que te enga;e",
+          "text": "En un punto yo siento que te engañé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188594,7 +189600,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que te traicioné, que hable sin pensar",
+          "text": "Que te traicioné, que hablé sin pensar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188606,7 +189612,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que eras vulnerable talvez por demás",
+          "text": "Que eras vulnerable tal vez por demás",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188618,7 +189624,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Imbecil de mi, que no percibí",
+          "text": "Imbécil de mí, que no percibí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -188768,7 +189774,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Tardé para hablarte... Que te tracioné.",
+          "text": "Tardé para hablarte... Que te traicioné.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -198207,7 +199213,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "coral negro de La Habana,tremendísima mulata",
+          "text": "coral negro de La Habana, tremendísima mulata",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198219,7 +199225,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "cien libras de piel y hueso,cuarenta kilos de salsa",
+          "text": "cien libras de piel y hueso, cuarenta kilos de salsa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198261,7 +199267,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "La flaca duerme de día,dice que así al hambre engaña",
+          "text": "La flaca duerme de día, dice que así al hambre engaña",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198393,7 +199399,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mojé mis sabanas blancas, como dice la canción",
+          "text": "Mojé mis sábanas blancas, como dice la canción",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198649,6 +199655,42 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "      Am    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Aunque sólo uno fuera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      F     G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Aunque sólo uno fuera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Am    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Aunque sólo uno fuera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -198752,7 +199794,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "de algun perfume barato,",
+          "text": "de algún perfume barato,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198812,7 +199854,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "no se como llevarte, a mi rincón secreto.",
+          "text": "no sé cómo llevarte, a mi rincón secreto.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -198848,7 +199890,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "No quiero ningun gramo, que no sea de tu cuerpo.",
+          "text": "No quiero ningún gramo, que no sea de tu cuerpo.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -198866,7 +199908,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Yo﻿ para ver las estrellas,",
+          "text": "Yo para ver las estrellas,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198878,7 +199920,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Ya se volar sin motores,",
+          "text": "Ya sé volar sin motores,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198890,7 +199932,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "No se como convencerte,",
+          "text": "No sé cómo convencerte,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198908,7 +199950,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "no se porque coño tiemblo.",
+          "text": "no sé por qué coño tiemblo.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198920,10 +199962,82 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": " LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Te veo y siento miedo, tengo los ojos rojos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la cabecita loca, el corazón despierto,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no sé cómo llevarte, a mi rincón secreto.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Se me acaba la noche, la salud y el dinero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no te pierdo de vista, y ya te echo de menos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No quiero ningún gramo, que no sea de tu cuerpo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -198968,19 +200082,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "No es hora de que tu,",
+          "text": "No es hora de que tú,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "me digas que nooo!",
+          "text": "me digas que no!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que no! Que no! Que nooo!",
+          "text": "¡Que no! ¡Que no! ¡Que no!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -198992,10 +200106,166 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:………..",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": " LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Te veo y siento miedo, tengo los ojos rojos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la cabecita loca, el corazón despierto,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no sé cómo llevarte, a mi rincón secreto.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Se me acaba la noche, la salud y el dinero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no te pierdo de vista, y ya te echo de menos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No quiero ningún gramo, que no sea de tu cuerpo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": " LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Te veo y siento miedo, tengo los ojos rojos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la cabecita loca, el corazón despierto,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no sé cómo llevarte, a mi rincón secreto.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Se me acaba la noche, la salud y el dinero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "MI      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "no te pierdo de vista, y ya te echo de menos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "LA      SI7      DO#m",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No quiero ningún gramo, que no sea de tu cuerpo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -200952,9 +202222,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "INTRO (C Dsus9 Em) x 2",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "",
@@ -201317,7 +202587,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Me sobra el mundo si tengo tu nariz contra mi ombligo,",
+          "text": "Me sobra el mundo si tengo mi nariz contra tu ombligo,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -201329,7 +202599,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "quiero quedarme un ratito más,",
+          "text": "quiero quedarme un poquito más,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -201341,7 +202611,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "sólo un ratito más, sólo un ratito más,",
+          "text": "sólo un poquito más, sólo un poquito más,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -201431,7 +202701,61 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "me quedé en el rellanito con los gamberros.. (x4)",
+          "text": "me quedé en el rellanito con los gamberros.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me perdí en el mismo laberinto que tú,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "se me escapó algún pellizquito en la piedra,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me quedé en el rellanito con los gamberros.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me perdí en el mismo laberinto que tú,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "se me escapó algún pellizquito en la piedra,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me quedé en el rellanito con los gamberros.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me perdí en el mismo laberinto que tú,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "se me escapó algún pellizquito en la piedra,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "me quedé en el rellanito con los gamberros.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -201712,7 +203036,43 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "qué importa si es de noche ya. (bis)",
+          "text": "qué importa si es de noche ya.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Arranca que tengo tierra en los bolsillos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y agüita pa hacerte un castillo de fango,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "debajo de un puente que tengo los dientes,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pa darte un mordisco cuando te despiertes,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "qué importa si es de noche ya.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207652,7 +209012,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Ni salir en procesion",
+          "text": "Ni salir en procesión",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207688,7 +209048,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Revoltoso y jugueton",
+          "text": "Revoltoso y juguetón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207712,13 +209072,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Qe me tocaba de andar",
+          "text": "Que me tocaba de andar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y nunca seguia al rebaño",
+          "text": "Y nunca seguía al rebaño",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207784,7 +209144,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mas fuerte que los ladríos",
+          "text": "Más fuerte que los ladríos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207796,7 +209156,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "De los perros consentios",
+          "text": "De los perros consentíos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207904,7 +209264,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Porque no sé a dónde van.",
+          "text": "Porque no sé a dónde va.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -207916,7 +209276,163 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Como aquel que calla otorga…",
+          "text": "RE      LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Como aquel que calla, otorga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Sim",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque la ignorancia es sorda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Pude levantar la voz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "RE      LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Más fuerte que los ladríos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Sim",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De los perros consentíos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y que la voz del pastor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "RE      LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Como aquel que calla, otorga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Sim",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque la ignorancia es sorda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Pude levantar la voz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "RE      LA",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Más fuerte que los ladríos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Sim",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De los perros consentíos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      SOL",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y que la voz del pastor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -208490,10 +210006,58 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SOL – LA – SI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Mi sueño donde está?, durmiendo la tajá’,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que se ha pinchado con la rueca en el baño de un bar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que no es titiritero, ni perro cortijero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ni la cigarra ni la hormiga le han dejado entrar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo mando pa’ lo oscuro y ya le pueden dar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bien por el culo a los fantasmas de la soledad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me bastan cuarenta duros de felicidad.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -208503,9 +210067,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "FA                                          (arpegiados)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "Y si me canso de vender los perdigones",
@@ -208538,7 +210102,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Como me canso de embestir los corazones,            [acorde]",
+          "text": "Como me canso de embestir los corazones,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -208562,10 +210126,118 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "CORO:…",
+          "text": "CORO:",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SOL – LA – SI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Mi sueño donde está?, durmiendo la tajá’,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que se ha pinchado con la rueca en el baño de un bar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que no es titiritero, ni perro cortijero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ni la cigarra ni la hormiga le han dejado entrar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo mando pa’ lo oscuro y ya le pueden dar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bien por el culo a los fantasmas de la soledad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me bastan cuarenta duros de felicidad.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SOL – LA – SI",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Mi sueño donde está?, durmiendo la tajá’,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que se ha pinchado con la rueca en el baño de un bar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que no es titiritero, ni perro cortijero,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ni la cigarra ni la hormiga le han dejado entrar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo mando pa’ lo oscuro y ya le pueden dar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bien por el culo a los fantasmas de la soledad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me bastan cuarenta duros de felicidad.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -208645,7 +210317,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Contigo me despeño sin saber adonde vamos",
+          "text": "Contigo me despeño sin saber adónde vamos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -208765,7 +210437,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "A bellota, de hócico en hócico, de tanto dolernos,",
+          "text": "A bellota, de hocico en hocico, de tanto dolernos,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -208819,7 +210491,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Me quedan un poco de tinta para emborronar",
+          "text": "Me queda un poco de tinta para emborronar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -208838,6 +210510,174 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Que esperan que, envuelto en madera, los vaya a besar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SI5 Do#5/Re5           LA5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A bellota me saben los labios, a mierda la boca y a barro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Las manos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SI5 Do#5/Re5      MIm  SOL5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cuando no nos vemos, y al ladito estamos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SI5 Do#5/Re5            LA5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A bellota, de hocico en hocico, de tanto dolernos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "        SI5 DO#5/Re5 MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De meter el pico",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De no despiojarnos.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "CORO:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "SI5 Do#5/Re5           LA5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A bellota me saben los labios, a mierda la boca y a barro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Las manos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SI5 Do#5/Re5      MIm  SOL5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cuando no nos vemos, y al ladito estamos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SI5 Do#5/Re5            LA5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A bellota, de hocico en hocico, de tanto dolernos,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "        SI5 DO#5/Re5 MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De meter el pico",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      MIm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "De no despiojarnos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213381,7 +215221,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "que nos dará mas vueltas que una piedra en un barranco,",
+          "text": "que nos dará más vueltas que una piedra en un barranco,",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -213397,6 +215237,12 @@ window.STANDALONE_SONGS = [
           "lineType": "lyrics",
           "bold": false,
           "red": false
+        },
+        {
+          "text": "que una piedra en un barranco.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -213501,6 +215347,114 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
+          "text": "F            C      G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y tallo corazones a navaja en el torso desnudo de un naranjo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que quiero ver bajar de tu mirada,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "con las armas cargadas,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "bandoleros a caballo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C      G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y con sus crines hacerte una cama",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "para que siempre duermas a mi lado,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y darnos al vaivén de la mañana,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que nos dará más vueltas que una piedra en un barranco,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G           Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que una piedra en un barranco.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "que una piedra en un barranco.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "SOL",
           "lineType": "chords",
           "red": true,
@@ -213589,6 +215543,114 @@ window.STANDALONE_SONGS = [
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F            C      G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y tallo corazones a navaja en el torso desnudo de un naranjo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que quiero ver bajar de tu mirada,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "con las armas cargadas,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "bandoleros a caballo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C      G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y con sus crines hacerte una cama",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "para que siempre duermas a mi lado,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y darnos al vaivén de la mañana,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    G      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que nos dará más vueltas que una piedra en un barranco,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G           Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que una piedra en un barranco.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "que una piedra en un barranco.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -213660,9 +215722,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "Solo(8 compases)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "",
@@ -213689,7 +215751,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Niño levantate,  no me siento con cojones, hoy me quedare en la cama.",
+          "text": "Niño levántate,  no me siento con cojones, hoy me quedaré en la cama.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213713,7 +215775,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Hay prima mía, que quieres amor, pues ya somos dos, ya somos dos.",
+          "text": "Ay, prima mía, ¿qué quieres, amor?, pues ya somos dos, ya somos dos.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213743,7 +215805,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Ella empezo a correr, yo me quedo vigilando las ventanas de su casa",
+          "text": "Ella empezó a correr, yo me quedo vigilando las ventanas de su casa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213755,7 +215817,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Vamos que va a llover, mejor me quedo y me baño en saco de agüita clara",
+          "text": "Vamos que va a llover, mejor me quedo y me baño en charcos de agüita clara",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213767,7 +215829,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que estar a tu vera o pegado a la pared, mil pateras “pa” campo a través.",
+          "text": "Que estar a tu vera o pegado a la pared, mi patera va campo a través.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213779,7 +215841,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Vamos a ver, que se hace de día, te vienes o que, o que. (16 compases)",
+          "text": "Vamos a ver, que se hace de día, te vienes o qué, o qué.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213803,7 +215865,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que mas te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
+          "text": "Qué más te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -213815,7 +215877,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que mas da si me orino, en se destino, para el que he nacido,  te digo",
+          "text": "Qué más da si me orino, en ese destino, para el que he nacido,  te digo",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -213827,7 +215889,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que mas te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
+          "text": "Qué más te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -213839,7 +215901,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Que mas da si me orino, en ese destino, para el que he nacido,  te digo.",
+          "text": "Qué más da si me orino, en ese destino, para el que he nacido,  te digo.",
           "lineType": "lyrics",
           "bold": false,
           "red": false
@@ -213869,7 +215931,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mañana volvere, eso me lo dicen todos anda bésame y te marchas",
+          "text": "Mañana volveré, eso me lo dicen todos anda bésame y te marchas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213893,7 +215955,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Sera lo que dice el compadre David, ni siquiera me siento solo sin ti",
+          "text": "Será lo que dice el compadre David, ni siquiera me siento solo sin ti",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213905,7 +215967,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "En fin, a trasegar, sin mas ni mas, sin mas ni mas.",
+          "text": "En fin, a trasegar, sin más ni más, sin más ni más.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -213921,6 +215983,54 @@ window.STANDALONE_SONGS = [
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "C#m      A      E      B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué más te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m      A      E      B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué más da si me orino, en ese destino, para el que he nacido,  te digo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m      A      E      B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué más te da si trajino, si tuerzo el camino, si le meto al vino, te digo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#m      A      E      B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué más da si me orino, en ese destino, para el que he nacido,  te digo.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
