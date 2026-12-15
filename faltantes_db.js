@@ -4994,340 +4994,280 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Intro:",
+          "text": "Empieza la guitarra con trémulo junto con el trombón y acordeón",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Riff:",
+          "text": "(todo con trémulo)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E  ---15--12--14--17--15--12---",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "   Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7--0-|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "   Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7----|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "  Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Empieza el verso igual:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "  Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "      Mim                   Lam               SiM                 Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "Riff:",
+          "text": "(se repite)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E  ---15--12--14--17--15---",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "  Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7--0-|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "  Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7----|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "  Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Verso:",
+          "text": "Comienzan los bronces =)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "  Mim                   Lam                   SiM              Mim",
+          "text": "Em  -  Am  -  B  -  Em  x2",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "  Mim",
+          "text": "Em",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "  Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "Quiero vivir contigo aquí",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Riff:",
+          "text": "Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sólo si soy feliz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B                               Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Lo soy si eres mía y te dejas amar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                             Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y es así el fin porque yo amo a la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B                             Em       Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "No me va a sufrir, voy a lanzarme a volar... ¡sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bronces  Em  -  Am  -  B  -  Em  x2",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "  Mim                   Lam                   SiM              Mim",
+          "text": "Em                             Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7--0-|",
+          "text": "Sólo vivir mi vida por fin, sin ti seré muy feliz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B                       Em",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "  Mim                   Lam                   SiM              Mim",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "E-7s0--0-----0--0------|-5--5-----5--5------|-7--7-----7-----|-0-0--3-3--5-5--7-7----|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "Ni tú eres mía ni te dejas amar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "    Mim",
+          "text": "Em                            Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Intermedio:",
+          "text": "Y llega así el fin porque yo amo a la vida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "ReM              SolM              ReM              SolM",
+          "text": "No me va a sufrir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "SiM                 SolM            Lam       SiM         Mim       SolM",
+          "text": "Em        Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Voy a lanzarme a volar... ¡sin ti!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ReM                           SolM                  ReM",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "SolM              SiM                 SolM           Lam       SiM",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Riff:",
+          "text": "Bronces  Em  -  Am  -  B  -  Em  x2",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "E-9s2-----2-2-----|-7-7-----7-7-----|-9-9-------9-9-------|-2-2----------------2-|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "E-9s2-----2-2-----|-7-7-----7-7-----|-9-9-------9-9-------|-2-2------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Final:",
+          "text": "Solo trompeta",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "D  -  G  -  D  -  G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Sólo vivir!",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "| |__\\",
+          "text": "B  -  Em  -  Am  -  B  -  Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "D          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Y volaré sin tu calor!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D                                 G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi hojita amarilla me alegra el corazón",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B                          Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Antes muerto que vivir en pena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am             B              Em       Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sólo vivir feliz, voy a ponerme a flipar... ¡sin ti!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cambio de tono",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "|____  No estoy muy seguro de esto",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "/",
-          "lineType": "header",
-          "red": false,
+          "text": "F#m  -  A  -  C#  -  F#m",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "F#m  -  Bm  -  C#  -  F#m  x2",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "Bueno eso es todo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "C#  -  F#m  -  C#  -  F#m  x2",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Fin =)",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "CHAOOO!!!!!!!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "bold": true
         }
       ]
     ],
@@ -13172,73 +13112,103 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "[Tonalidad Audio: G]",
+          "text": "_______________________________",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Bm - D - G - C - Dm - E - Dm - Bm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "E - Dm - Bm - Am",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Em - G - C - D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "C - F# - Em - D",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro Arpegio / Tab]",
+          "text": "s ---> slide",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
+          "text": "h ---> hammer on",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Vive mirando una estrella,",
+          "text": "p ---> pull off",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "x ---> palm mute",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "b ---> bending",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "r ---> release bending",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "_______________________________",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "RIFF 1  (X2)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Este es el acompañamiento que suena en casi toda la canción",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(Llamemos 2a guitarra a la que lo toca)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "PUNTEO (1a guitarra)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "RIFF 1 (2a guitarra)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "RIFF1",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Vive mirando una estrella",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "siempre en estado de espera.",
+          "text": "siempre en estado de espera,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Bebe a la noche ginebra,",
+          "text": "bebe a la noche ginebra",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -13250,33 +13220,123 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Sueña con su calavera y viene un perro y se la lleva,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y aleja las pesadillas dejando en un agujero,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "unas flores amarillas p'acordarse de su pelo.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
+          "text": "(ahora con quintas)",
           "lineType": "header",
           "red": false,
+          "bold": true
+        },
+        {
+          "text": "xDO          xRE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sueña con su calavera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "xMIm             xRE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y viene un perro y se la lleva",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "xDO       xRE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y aleja las pesadillas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "xMIm           xRE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "dejando en un agujero",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "xDO         xRE",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "unas flores amarillas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "xMIm         xRE         DO",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "p'acordarse de su pelo...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Al tiempo que canta esto, la 1a guitarra hace un acompañamiento suave",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "y después más fuerte",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "En el estribillo hay una mezcla preciosa de guitarra y bajo.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(BAJO: SOL-RE-SOL, SOLASISOLDO-RE-MI)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Las notas que aparecen sobre la letra sirven de guía, lo que",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "realmente hace la guitarra es esto:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G         D        G",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
@@ -13286,82 +13346,148 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "y si en el infierno le espera,",
+          "text": "C            D         E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si en el infierno le espera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "quiere subir a la luna,",
+          "text": "G         D          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "quiero fundirme en tu fuego",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "a ver si baja o la quema.",
+          "text": "C        D        E",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "como si fuese de cera.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
+          "text": "RIFF1 (X2)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Pasa las horas despierto,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "con el suspiro en el pecho.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Va dibujando en el viento,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "lo que daría por su lecho.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Sabe que ya no regresa, pero mantiene la mesa,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "puesta con dos copas llenas y el corazón que le pesa.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
+          "text": "(En la estrofa siguiente hace un acompañamiento suave con la guitarra",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "que mejor se improvisa y asi me kito trabajo...  El resto es prácticamente",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "igual que en la primera mitad de la canción)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y antes de hacer la maleta",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y pasar la vida entre andenes",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "deja entrar a los ratones",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "para tener quien le espere.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sueña con su melena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y viene el viento y se la lleva",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y desde entonces su cabeza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "solo quiere alzar el vuelo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "bebe rubia la cerveza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "p'acordarse de su pelo...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sueña que sueña la estrella",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "siempre en estado de espera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "vuelve a coger la botella,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y pasa las noches en vela.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Sueña que sueña con ella,",
@@ -13370,19 +13496,61 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "y si en el infierno le espera,",
+          "text": "y si en el infierno le espera",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "quiere subir a la luna,",
+          "text": "quiero fundirme en tu fuego",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "a ver si baja o la quema.",
+          "text": "como si fuese de cera.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sueña que sueña la estrella",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "siempre en estado de espera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "vuelve a coger la botella,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y pasa las noches en vela.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Siempre en estado de espera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "siempre en estado de espera,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "siempre en estado de espera.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -13834,135 +14002,141 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "+ Tabulados de made in spain!                   +",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "+++++++++++++++++++++++++++++++++++++++++++++++++",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "La canción es siempre igual y solo tiene tres acordes; así que supongo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que no tendréis ningún problema a la hora de tocarla. Tampoco he puesto",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "los acordes a todas las letras, pero ya os digo; es siempre lo mismo.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "El punteo del principio tampoco es muy difícil (lo que es difícil es",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "tocarlo igual de bien que Iñaki) así que lo adjunto para que probéis.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "INTRO:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " DO          DO         SOL          RE         DO",
+          "text": "C         G          D         C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " DO          SOL         RE          DO",
+          "text": "C         G          D         C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "C         G          D         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "ARPEGIO 1ª ESTROFA:",
+          "text": "C          G         D          C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "mientras tanto, la 2ª guitarra acompaña durante la intro así:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " DO          DO         SOL          RE",
+          "text": "C          C         G          D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "ARPEGIO ESTROFA: (se repite durante casi toda la canción,",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "ACORDES:",
-          "lineType": "lyrics",
+          "text": "tapando bien las cuerdas con la mano derecha)",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "DO",
+          "text": "C          C         G          D",
           "lineType": "chords",
           "red": true,
+          "bold": true
+        },
+        {
+          "text": "VIOLÍN:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C          C         G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "RIFF DE UOJO (en la parte que dice \"por que no sale sola...\")",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C          C         G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "luego lo cambia por este",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C          C         G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "RIFF DE UOJO (en la parte que dice \"porque no le da la gana...\")",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C          C         G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "RIFF DE UOJO (en la parte de \"seguir la trayectoria que",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "llevan las nubes ...\")",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C          C         G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "El resto de la canción sigue la línea de los acordes del",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "arpegio (C C G D).",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
@@ -13972,36 +14146,16 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "SOL           RE      DO      SOL  RE",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
           "text": "Llaman a la puerta otra vez, ya va, ¿quién es?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "DO",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "Fue abrir",
+          "text": "Fui a abrir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "      SOL      RE    DO",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "y se metió en mi casa: un amanecer",
@@ -14010,20 +14164,8 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "            SOL   RE",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "¡ahí va! ¡que bien!",
+          "text": "¡ahí va, qué bien!",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -14046,12 +14188,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Nada",
           "lineType": "lyrics",
           "red": false,
@@ -14070,40 +14206,16 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      DO        SOL",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
           "text": "¿Y por qué no sale sola?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "RE           DO      SOL",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "porque no le da la gana,             [BIS]",
+          "text": "porque no le da la gana,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "RE          DO            SOL",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
         },
         {
           "text": "dice que si no se droga,",
@@ -14112,28 +14224,34 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "RE          DO            SOL   RE",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "dice que no siente nada",
+          "text": "dice que no siente nada.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "¿Y por qué no sale sola?",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "DO            SOL        RE",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "porque no le da la gana,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que si no se droga,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que no siente nada.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Si hace sol, se tira de la cama",
@@ -14142,19 +14260,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        DO           SOL         RE",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
           "text": "y por el ascensor, las nubes se levantan",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y ahí voy yo, a romper las telarañas de tu corazón,",
+          "text": "y ahí voy, a romper las telarañas de tu corazón,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -14166,8 +14278,8 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "¡Golfa!",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -14178,14 +14290,8 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "¡que me corro si me roza su piel!",
+          "text": "¡que corro si me roza su piel, ay, ay!",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -14208,12 +14314,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Jurad",
           "lineType": "lyrics",
           "red": false,
@@ -14226,14 +14326,8 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "fué ayer, ¡joder que bien!",
+          "text": "fue ayer, ¡joder, qué bien!",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -14254,9 +14348,91 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
+        {
+          "text": "¿Y por qué no sale sola?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "porque no le da la gana,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que si no se droga,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que no siente nada.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Y por qué no sale sola?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "porque no le da la gana,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que si no se droga,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "dice que no siente nada.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si hace sol, se tira de la cama",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y por el ascensor, las nubes se levantan",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y ahí voy, a romper las telarañas de tu corazón,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "verás cómo se escampa, ¡golfa!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Golfa!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Golfa!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
         {
           "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
           "lineType": "lyrics",
@@ -14276,46 +14452,160 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tú ...y yo estoy medio loco también y sin otra cosa que hacer,",
+          "text": "Tú y yo, estoy medio loco también y sin otra cosa que hacer,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "como un montón de palabras cogiditas de un papel.",
+          "text": "con un montón de palabras cogiditas de un papel.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "NOTAS:",
+          "text": "[Final / Contrapunto completo]",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "DO (x32010)",
+          "text": "G                         D",
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                        C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G                         D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Tú y yo, estoy medio loco también y sin otra cosa que hacer,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                        C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "con un montón de palabras cogiditas de un papel.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tú y yo, estoy medio loco también y sin otra cosa que hacer,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "con un montón de palabras cogiditas de un papel.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tú y yo, estoy medio loco también",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Seguir la trayectoria que llevan las nubes y volver por la mañana",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "igual que sale el sol, verás qué calentito retorcer las horas dando patadas al reloj.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ],
@@ -16286,121 +16576,289 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Aquí les va esta canción, que se la dedique",
-          "lineType": "lyrics",
+          "text": "tema: 'hasta que tu muerte nos separe'",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "a mi novia y espero que algún día sepa que",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "LA puse aquí...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   C           G",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
-          "text": ".....     p.m.",
-          "lineType": "lyrics",
+          "text": "album: 'jesus de chamberí'",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Uh......................",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¡Ooooooooooooooooooh!.............",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dm           Bb",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
-          "text": "Tan solo quiero que mi voz",
-          "lineType": "lyrics",
+          "text": "año: 1996",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "F      C",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
-          "text": "te desespere y robe la razon",
-          "lineType": "lyrics",
+          "text": "Mägo de oz son:",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dm            Bb",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
-          "text": "implorando que te abrase",
-          "lineType": "lyrics",
+          "text": "josé (voz/teclado)",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "F      C",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
-          "text": "eso esperas corazón.",
+          "text": "mohamed (violin)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "carlitos (guitarra)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "frank (guitarra)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "salva (bajo)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "txus (bateria)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "intro:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e--3----------------------------------------------------3--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B----3---3---------------1------3-----------------------3--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G------0---0---0-------0---0------0---0-----------------0--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D------------0---0---2-------2------4---4---4-----------0--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A------------------3----------------------5---5--2h5h2--2--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E-------------------------------------------------------3--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pm-          pm-       pm-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e----------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D----------9-----9-10--10----9-7--7-----7-9----------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--5-4-2---7-----7-8---8-----7-5--5-----5-7----------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E--3-2-0-----0-0---------0-0--------0-0--------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-------------------------------------------------------------10-8-7-8--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B------------10-----------------------------------10--------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--/12-11-12----12-11-12----------9-----/12-11-12----12-11-12-----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D------------------------10-10-12---12----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A-----------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E-----------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e--15-14-12----------------12-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B-----------15-13-12-13-15----15--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "versos: (riff 1)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "pm-   pm-   pm   pm          pm-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-----------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B-------------------------------------------8-8-7-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G-------9-----9----9----9-9-9--5------------7-7-7-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D-------9-----9----9----9-9-9--5----------7-7-7-7-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A-------7-----7----7----7-7-7--3-3-3-3-3--5-5-5-5-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---0-0---0-0---0----0--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tan solo quiero que mi voz te desespere y robe la razón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "y llorando que te abraces",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Espero el día muñequita linda",
+          "text": "a tus miedos, corazón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Espero el día 'muñequita linda'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -16412,90 +16870,148 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "que bañandote en recuerdos",
+          "text": "que bañándote en recuerdos,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "solo bebas el alcohol",
+          "text": "solo bebas el alcohol.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ESTRIBILLO:",
+          "text": "pre-coro: (riff 2)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "e---------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Y veras tu linda cara",
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--4-----------------------5-------------------------5-4-2------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--2-----------------------3-------------------------3-2-0------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y verás tu linda cara frente al espejo demacrada      y el dolor será tu amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "A",
+          "text": "e---------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B---12-12h13-12-13-13/15-13-12h13h12-10h2---12-10---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G-------------------------------------------------12-11-9-------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A---------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "masturbando tu mirada.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "frente al espejo demacrada",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "y el dolor será tu amor",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "A  (Riff2)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "masturbando tu mirada",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "CORO:",
+          "text": "coro: (riff 3)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dm      Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "e-------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B-----10-10----------10-10-------------------8-8--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--9--9--9-9---9-9---9--9-9----------5--5-7--7-7-7------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9--9--9-9---9-9---9--9-9----------5--5-7--7-7-7------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7--7--7-7---7-7---7--7-7----------3--3-5--5-5-5------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E-------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Tan solo quiero verte llorar",
@@ -16504,46 +17020,64 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "F      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "e----------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "he mandado a la muerte a buscar",
+          "text": "B-----10-10----------10-10-------------------8-8-----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--9--9--9-9---9-9---9--9-9----------5--5-7--7-7-7---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9--9--9-9---9-9---9--9-9----------5--5-7--7-7-7---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7--7--7-7---7-7---7--7-7----------3--3-5--5-5-5--5-4-2--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------3-2-0--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "He mandado a la muerte a buscar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dm      Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "tan solo quiero oírte gritar",
+          "text": "Tan solo quiero oírte gritar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "F      C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "en el infierno te he de encontrar",
+          "text": "En el infierno te he de encontrar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "versos: (riff 1)",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Tan solo quiero que tu alma",
@@ -16564,20 +17098,722 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "y que pages corazon",
+          "text": "y que pagues, corazón.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Intentaré pisar tu orgullo",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "p.m.= Palm mute (Apagado con la palma de la mano)",
+          "text": "tantas veces como pueda",
           "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "hasta que mi odio te parezca",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "aire para respirar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pre-coro: (riff 2)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y verás tu linda cara",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "frente al espejo demacrada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y el dolor será tu amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "masturbando tu mirada.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "coro: (riff 3)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Tan solo quiero verte llorar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "he mandado a la muerte a buscar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "tan sólo quiero oírte gritar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "en el infierno te he de encontrar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Intermedio",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "2ª guitarra                                    1ª guitarra",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e--------------------------------------------|----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B------------10------------------------------|--/12-10-12-13-12-10-12----------10-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--/12-11-12----12-11-12----------9----------|------------------------12-11-12----12--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D------------------------10-10-12---12--/12--|----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--------------------------------------------|----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E--------------------------------------------|----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e------------------------10-8-7-8--|------------------------10-8-7-8------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B------------10--------------------|--/12-10-12-13-12-10-12---------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--/12-11-12----12-11-12-----------|--------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A----------------------------------|--------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E----------------------------------|--------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e--15-14-------------------12------|--15-14-------------------12------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------15-13-12-13-15-15----15---|--------15-13-12-13-15-15----15---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A----------------------------------|----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E----------------------------------|----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "versos:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9----------------------5-------------------7-----------9-----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7----------------------3-------------------5-----------7-----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Con este anillo te desposo  hasta que tu muerte nos separe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--(9)-------------------5-----7--------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--(7)-------------------3-----5--------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "es tan fina la barrera   entre el odio y el amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lamerás tu cuerpo desnudo (riff 1)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "con ginebra en un portal",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "mendigando un poco de amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "las ratas te acariciarán.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pre-coro: (riff 2)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y verás tu linda cara",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "frente al espejo demacrada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "y el dolor será tu amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "masturbando tu mirada.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "coro: (riff 3)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Tan solo quiero verte llorar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "he mandado a la muerte a buscar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "tan solo quiero oírte gritar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "en el infierno te he de encontrar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tan solo quiero verte llorar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pre-solo",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "pm   pm-----    pm   pm   pm    pm-----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e---------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9----7----------9----7----9----7-----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7----5----------7----5----7----5--10-9-7-10-9-7-10-9-10-9-7-10-9-7-10-9--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E----0----0-0-0-0----0----0----0--------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pm   pm-----    pm   pm   pm    pm-----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e---------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9----7----------9----7----9----7-----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7----5----------7----5----7----5--10-9-7-10-9-7-10-9-10-9-7-10-9-7-10-9--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E----0----0-0-0-0----0----0----0--------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pm-------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--12-10-9-12-10-9-12-10-12-10-9-12-10-9-12-10-12-10-9-12-10-9-12-10-12-10-9-12-10-9-12-10--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E-------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ésta es la 2ª guitarra que toca junto al violin:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "pm-------   pm-------   pm-------   pm-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--9-----------9-----------5-----------7-----------9------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--7-7-7-7-7-7-7-7-7-7-7-7-3-3-3-3-3-3-5-5-5-5-5-5-7...etc------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E---------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-----15-14-15-17-15-14-15----15-14-15-17-15-14-15----15-14-15-17-15-14-15--------------15-17-15-14----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--17----------------------17--------------------------------------------------16-17-19-------------17-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------------------------17-----------------------16-------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-------15-14-15-17-15-14-15----15-14-15-17-15-14-15----15-14-15-17-15-14-15--------------15-17-15-14----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--(17)----------------------17--------------------------------------------------16-17-19-------------17-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G----------------------------------------------------17-----------------------16-------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E--------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e-----19-17-19-20-19-17-19----19-17-19-20-19-17-19----19-17-19-20-19-17-19--20-19-17----19-20-19---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--17----------------------20----------------------17--------------------------------20----------20-17---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E--------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e--------15-14-15-17-15-14-15----15-14-15-17-15-14-15----15-14-15-17-15-14-15--------------15-17-15-14-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B--(17)-----------------------17--------------------------------------------------16-17-19-------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G-----------------------------------------------------17-----------------------16----------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E------------------------------------------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "------------------------------------12--------12-------.........lo que viene despues es pura improvisación.-",
+          "lineType": "tab",
           "red": false,
           "bold": false
         }
@@ -19039,19 +20275,13 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "REm FA",
+          "text": "Dm F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm      FA DO",
+          "text": "Dm                     F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19063,7 +20293,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm                        F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19075,7 +20305,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA      DO",
+          "text": "Dm                          F      C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19087,7 +20317,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm    FA  DO  REm",
+          "text": "Dm    F  C  Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19099,25 +20329,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm FA",
+          "text": "Dm F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm      FA DO",
+          "text": "Dm                     F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19129,7 +20347,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm                        F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19141,37 +20359,31 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA    DO",
+          "text": "Dm                              F    C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Llego la hora de echar cuentas y el lloró",
+          "text": "Llegó la hora de echar cuentas y él lloró",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA      DO      REm      FA DO",
+          "text": "F       C          Dm        F C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Tu representas a todo ese horror que enferma y mata el planeta",
+          "text": "Tú representarás a todo ese horror que enferma y mata el planeta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "FA      DO      SOL",
+          "text": "F                C                  G",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19183,7 +20395,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO      REm      FA DO",
+          "text": "F        C       Dm        F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19195,25 +20407,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO      SOL",
+          "text": "F                       C                 G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Sangra por vuestra ambición yo soy parte de el",
+          "text": "Sangra por vuestra ambición yo soy parte de él",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      FA        DO        REm",
+          "text": "F        C        Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19225,7 +20431,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        FA     DO      LAm",
+          "text": "F     C      Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19237,19 +20443,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      FA        DO        REm         LAm",
+          "text": "F        C        Dm         Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y al igual que amar, también se castigar",
+          "text": "Y al igual que amar, también sé castigar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       SIb     DO      REm",
+          "text": "Bb     C      Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19261,43 +20467,29 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "(Aki van los acordes del estribillo)",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm                     F C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Toda su vida ante el desfiló",
+          "text": "Toda su vida ante él desfiló",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm                     F C",
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "Vio su niñez, no se reconoció",
           "lineType": "lyrics",
@@ -19305,7 +20497,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA       DO",
+          "text": "Dm                       F       C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19317,7 +20509,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm    FA  DO  REm",
+          "text": "Dm    F  C  Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19329,25 +20521,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm FA",
+          "text": "Dm F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm      FA DO",
+          "text": "Dm                    F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19359,7 +20539,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm                        F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19371,7 +20551,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA     DO",
+          "text": "Dm                       F     C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19383,13 +20563,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "FA      DO",
+          "text": "F                  C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19401,7 +20575,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    REm      FA DO",
+          "text": "Dm               F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19413,7 +20587,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO      SOL",
+          "text": "F                C                    G",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19425,7 +20599,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO",
+          "text": "F             C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19437,7 +20611,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      FA DO",
+          "text": "Dm             F C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19449,7 +20623,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO",
+          "text": "F                C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19461,7 +20635,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        SOL",
+          "text": "SOL",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19473,13 +20647,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "     FA         DO     REm",
+          "text": "F         C     Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19491,7 +20659,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        FA     DO      LAm",
+          "text": "F     C      Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19503,19 +20671,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      FA        DO        REm         LAm",
+          "text": "F        C        Dm         Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y al igual que amar, también se castigar",
+          "text": "Y al igual que amar, también sé castigar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       SIb     DO      REm",
+          "text": "Bb     C      Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19527,13 +20695,55 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "F        C        Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Todo mal que me hagas, a ti te lo harás",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "REm      LA#      DO",
+          "text": "F     C      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pues la Tierra es tu hogar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C        Dm         Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y al igual que amar, también sé castigar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bb     C      Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La venganza de Gaia tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm             A#           C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19545,7 +20755,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      LA#      DO",
+          "text": "Dm                             A#               C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19555,23 +20765,21 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "REm      LA#      DO         LAm   LA#      DO",
+          "text": "Dm        A#   C    Am A#      C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y no entiende porqué, si ellos tienen piel matan por otra tener",
+          "text": "Y no entiende por qué, si ellos tienen piel matan por otra tener",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "REm      LA#       DO       LAm    LA#      DO",
+          "text": "Dm       A#   C   Am  A#            C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19583,13 +20791,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm      LA#      FA      DO",
+          "text": "Dm             A#               F                C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19601,7 +20803,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm      LA#            FA      DO",
+          "text": "Dm          A#      F        C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19613,19 +20815,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "REm            LA#       DO          LAm    LA#          DO",
+          "text": "Dm      A#   C     Am  A#     C",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y la nutria lloró, pues vió que su amor de nuevo tenía piel",
+          "text": "Y la nutria lloró, pues vio que su amor de nuevo tenía piel",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "REm      LA#       DO      LAm      LA#       DO",
+          "text": "Dm              A#       C      Am      A#       C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19637,7 +20839,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      REm  DO  REm",
+          "text": "Dm  C  Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19649,25 +20851,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "(Super currada que dura lo suyo...)",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "FA      DO",
+          "text": "F                      C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19679,7 +20869,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      REm DO",
+          "text": "F                     Dm C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19691,7 +20881,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "FA      DO      SOL",
+          "text": "F                   C                  G",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19703,13 +20893,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      FA        DO        REm",
+          "text": "F        C        Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19721,7 +20905,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        FA     DO      LAm",
+          "text": "F     C      Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19733,19 +20917,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      FA        DO        REm         LAm",
+          "text": "F        C        Dm         Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y al igual que amar, también se castigar",
+          "text": "Y al igual que amar, también sé castigar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       SIb     DO      REm",
+          "text": "Bb     C      Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -19757,40 +20941,166 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "REm DO REm",
+          "text": "F        C        Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Esta se la dedico a mi novia que espero verla pronto. ^^",
+          "text": "Todo mal que me hagas, a ti te lo harás",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Anna!!! Reina!!! Karinyu!!!!",
+          "text": "F     C      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pues la Tierra es tu hogar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "; *********** Tatimu!!",
+          "text": "F        C        Dm         Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y al igual que amar, también sé castigar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "Bb     C      Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La venganza de Gaia tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C        Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Todo mal que me hagas, a ti te lo harás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F     C      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pues la Tierra es tu hogar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C        Dm         Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y al igual que amar, también sé castigar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bb     C      Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La venganza de Gaia tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C        Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Todo mal que me hagas, a ti te lo harás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F     C      Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "pues la Tierra es tu hogar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C        Dm         Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y al igual que amar, también sé castigar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bb     C      Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La venganza de Gaia tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La venganza de Gaia tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La venganza de Gaia... tendrás",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm C Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         }
       ]
     ]
@@ -20165,538 +21475,544 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Intro 0:00",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "0:07                                                                ¡OJO!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  G5      F5      D#5       G5      F5      A#5          D#5",
+          "text": "(Gm F D# Gm F A#  Gm F D# Gm F Dm Gm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  G5      F5      D#5       G5            F5       D5",
+          "text": "Gm              F     D#  Gm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "0:22",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Duermo en un acorde mágico y despierto al oírlo tocar",
+          "text": "Duermo en un acorde mágico,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Soy la esencia de la humanidad",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Represento la promiscuidad de las almas que enferman de paz",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Me presento: soy la libertad de tu cuerpo y no cobro con fe",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y ahora dime: ¿cuanto vale tu alma? y ahora pide: ¿dinero o placer?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿Sueñas con curar el cáncer? el SIDA fue cosa de Yahvé",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Quiero estar junto a ti y alimentar tu boca",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Hay veces que el dolor duerme en una canción",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y se que moriré de amor decadente lúgubres besos ¡quémate en mi!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Teclado 1:31",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " G      F G",
+          "text": "Gm                F      A#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Violín 1:38",
+          "text": "y despierto al oírlo tocar,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": " G5          A#5    F5    G5         A#5    C5",
+          "text": "Gm               F           D#   F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "1:46",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "El príncipe de la dulce pena soy y mi sangre alimenta tu ser",
+          "text": "soy la esencia de la Humanidad.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "La lujuria de mis alas roza tus pechos y araña tu piel",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Bebe! Embriaga tus vicios decide! Orgasmos o amor",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "La única iglesia que ilumina es la que arde  el nazareno duerme en su cruz",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Quiero estar junto a ti y alimentar tu boca",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hay veces que el dolor duerme en una canción",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y se que moriré de amor decadente lúgubres besos ¡quémate en mi!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Teclado 2:29",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Solo 2:33      se los debo",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Solo2 2:47",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  G5         F5            G5            F5",
+          "text": "Gm           F         D# Gm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "2:55",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "  G5      F5      D#5       G5      F5      A#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  G5      F5      D#5       G5        A A# C A#  A  A# A A# C D D#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "VIOLÍN 3:11",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "G           A#           F     G       A#       F",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Oh señor, rey de la tristeza ángel del dulce dolor",
+          "text": "Represento la promiscuidad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "G         A#        F        D#5      F5",
+          "text": "Gm                  F          A#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Bebe la hiel de mi boca blasfema, ven y hazme el amor",
+          "text": "de las almas que enferman de paz,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Se repite el coro 3:32",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "4:01",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "D5",
+          "text": "Gm             F      D#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "4:09",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "  D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "4:16",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": " G#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "4:20",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": " F#5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Violín (toquen lo mismo de arriba, ya me dio pereza) 4:23",
+          "text": "me presento: soy la libertad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "D5 G#5 F#5",
+          "text": "D#          F         F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "de tu cuerpo y no cobro con fe!",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "4:38",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "  D5 D5 D5",
+          "text": "Gm        Gm            A#      F",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "El solo espero sacarlo y ya lo subiré",
+          "text": "Y ahora dime: ¿cuánto vale tu alma?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Larga vida a los mago",
+          "text": "Gm        A#       Cm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y ahora pide: ¿dinero o placer?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Próximamente los demás temas de Gaia II: La voz dormida",
+          "text": "Gm         A#        Fº",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Sueñas con curar el cáncer?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "D#                   F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "El SIDA fue cosa de Yahvé.",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cabrones",
+          "text": "Dm      A#    F           Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quiero estar junto a ti y alimentar tu boca,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "F        A#       F             Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hay veces que el dolor, duerme en una canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm  A#     D#      A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y sé que moriré de amor decadente,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#       A#      F         Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lúgubres besos ¡Quémate en mí!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm  Gm  A#  F   Gm  A#  Cm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "E------------- 13----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B----11-10 11-----11 10 11-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G-12-----------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D--------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A--------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E--------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm                   F    D#   Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "El Príncipe de la Dulce Pena soy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm               F        A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y mi sangre alimenta tu ser.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm           F      D#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La lujuria de mis alas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#       D#        F        F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "roza tus pechos y araña tu piel.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm    A#           F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Bebe! Embriaga tus vicios.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm      A#        C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Decide! Orgasmos o amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm                   A#             F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La única Iglesia que ilumina es la que arde,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#                      F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "el Nazareno duerme en su Cruz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm      A#    F           Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quiero estar junto a ti y alimentar tu boca,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        A#       F             Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hay veces que el dolor, duerme en una canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm  A#     D#      A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y sé que moriré de amor decadente,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#       A#      F         Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lúgubres besos ¡Quémate en mí!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "SOLO: Gm F D# Gm F A#  Gm F D Gm F D Gm F Gm F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Gm F D# Gm F A#  Gm F D# Gm F D# F D#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Gm F Gm A# F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Gm         A#        F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Oh Señor, rey de la tristeza,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm        A#      F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ángel del dulce dolor,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Gm      A#         F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "bebe la hiel de mi boca,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#                   F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "blasfema, ven y hazme el amor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm      A#    F           Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quiero estar junto a ti y alimentar tu boca,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        A#       F             Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hay veces que el dolor, duerme en una canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm  A#     D#      A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y sé que moriré de amor decadente,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#       A#      F         Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "lúgubres besos ¡Quémate en mí!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm      A#    F           Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quiero estar junto a ti y alimentar tu boca,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        A#       F             Gm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hay veces que el dolor, duerme en una canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm      A#     D#              A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si tocas en mi honor, saldré de este infierno,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#       A#      F         Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "dame tu alma, no quiero morir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm G# F# Dm G# F# Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         }
       ]
     ],
@@ -20752,206 +22068,134 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Era una noche de luna llena y multitud de estrellas brillaban tanto que",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "parecían querer asomarse desde el cielo para no perderse detalle de tan",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "oscuro espectáculo: una misa negra, una orgía en la que los cuerpos se",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "entrelazaban dándose placer. Un aquelarre en el que todo valía... Y",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "presidiéndolo: Él. El Príncipe de la Dulce Pena.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "►Ålbum: Gaia II: La Voz Dormida  |",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "►Duración: 09:03                 |",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "*Intro:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "     E5",
+          "text": "E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ---------------------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. ---------------------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. *--------------------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. *--2-x-x-2-x-x-2--------------2-x-x-2-x-x-2--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. ---2-x-x-2-x-x-2--------------2-x-x-2-x-x-2--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. ---0-x-x-0-x-x-0--0-1-4h5p4-1-0-x-x-0-x-x-0--0-1-4h5p4-1-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      B5      E5",
+          "text": "B5                          E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------------------------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. -------------------------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -----------------------------4-x-x-4-x-x--------------------*|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. --2-x-x-2-x-x-2--------------4-x-x-4-x-x------------------2-*| ..X2",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. --2-x-x-2-x-x-2--------------2-x-x-2-x-x--2-3-2-----------2--|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. --0-x-x-0-x-x-0--0-1-4h5p4-1--------------------5-4-5-4-1-0--|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "(al terminar la segunda vez)",
           "lineType": "header",
-          "bold": true,
-          "red": false
+          "red": false,
+          "bold": true
         },
         {
           "text": "e. ----------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. ----------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
-          "text": "G. ----------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. ----------------------------9///////////////--|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. ----------------------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. --PickScratch'''''-----------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -20968,7 +22212,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C5",
+          "text": "C5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -20978,11 +22222,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "    D5      E5",
+          "text": "D5              E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -20994,55 +22236,43 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "e. ----------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ----------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. ----------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. -2-x-x-2------------2-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -2-x-x-2------------2-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -0-x-x-0--5-4-1-4-1-0-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "E5      E5-D5-E5",
+          "text": "E5               E5-D5-E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21054,7 +22284,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C5",
+          "text": "C5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21078,91 +22308,67 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "e. ----------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ----------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. ----------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. -2-x-x-2--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -2-x-x-2--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -0-x-x-0--5-4-1-4-1-0-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  F#5",
+          "text": "F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Empieza el ritual,              -So-",
+          "text": "Empieza el ritual,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "cuerpos a media luz             -do-",
+          "text": "cuerpos a media luz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "beben de otras bocas,           -mía-",
+          "text": "beben de otras bocas,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       F#5-B5-A#5-G5",
+          "text": "F#5-B5-A#5-G5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21174,49 +22380,31 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " F#5",
+          "text": "F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Lamen la lujuria                -So-",
+          "text": "Lamen la lujuria",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que lubrica su piel,            -do-",
+          "text": "que lubrica su piel,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y hasta las estrellas           -mía-",
+          "text": "y hasta las estrellas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      G5-F#5-B5-A#5",
+          "text": "G5-F#5-B5-A#5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21226,11 +22414,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "   E5       B5",
+          "text": "E5       B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21254,7 +22440,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "  A5        E5",
+          "text": "A5        E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21266,7 +22452,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     G5          D5",
+          "text": "G5          D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21278,13 +22464,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5      B5",
+          "text": "E5      B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21296,7 +22476,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": " C5  G5-F#5",
+          "text": "C5  G5-F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21308,7 +22488,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     A5      E5",
+          "text": "A5      E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21320,20 +22500,14 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    G5       D5",
+          "text": "G5       D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "dejate acariciar.",
+          "text": "déjate acariciar.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -21344,56 +22518,44 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      F5 D5 E5      B5 A5 F5 E5",
+          "text": "E5 F5 D5 E5 B5 A5 F5 E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. --------------------------|------------|----------------|----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. --------------------------|------ / ---|----------------|----- / --|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. --------------------------|---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. --------------------5-----|--- O / ----|----------------|-- O / ---|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -2-x-x-2-x-x--2--3--5--2--|---- / O ---|-------------2--|--- / O --|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -2-x-x-2-x-x--2--3--7--2--|--- / ------|-------------2--|-- / -----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -0-x-x-0-x-x--0--1-----0--|------------|---/7--5--1--0--|----------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -21404,50 +22566,38 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "e. ------------|---4-7-------5-------|------------|---4-7-------5-------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ------ / ---|-5-------5-6-----6-5-|------ / ---|-5-------5-6-----6-5-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. --- O / ----|-------7-------7-----|--- O / ----|-------7-------7-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ---- / O ---|---------------------|---- / O ---|---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. --- / ------|---------------------|--- / ------|---------------------|",
-          "lineType": "lyrics",
+          "text": "A. --- / ------|-----------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ------------|---------------------|------------|---------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------|-----------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -21456,11 +22606,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
-          "text": "E5      E5-D5-E5",
+          "text": "E5             E5-D5-E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21472,7 +22620,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C5",
+          "text": "C5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21484,7 +22632,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    D5            E5",
+          "text": "D5            E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21496,13 +22644,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "E5      E5-D5-E5",
+          "text": "E5                E5-D5-E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21514,7 +22656,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "      C5",
+          "text": "C5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21526,7 +22668,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "       D5      E5",
+          "text": "D5                E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21538,134 +22680,98 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "e. ----------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ----------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. ----------2-1---1-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -2-x-x-2------3---3-2-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -2-x-x-2--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -0-x-x-0--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " F#5",
+          "text": "F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Es la misa al revés,              -So-",
+          "text": "Es la misa al revés,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "se consagra lo inmoral,           -do-",
+          "text": "se consagra lo inmoral,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      B5-A#5-G5",
+          "text": "B5-A#5-G5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "es el aquelarre del pecado.       -mía-",
+          "text": "es el aquelarre del pecado.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " F#5",
+          "text": "F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Cuerpos entregados                -So-",
+          "text": "Cuerpos entregados",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en lasciva comunión,              -do-",
+          "text": "en lasciva comunión,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      G5-F#5-B5-A#5",
+          "text": "G5-F#5-B5-A#5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "santa bacanal en el altar.        -mía-",
+          "text": "santa bacanal en el altar.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -21676,13 +22782,7 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5       B5",
+          "text": "E5       B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21704,11 +22804,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "  A5        E5",
+          "text": "A5        E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21720,7 +22818,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     G5          D5",
+          "text": "G5          D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21732,13 +22830,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5      B5",
+          "text": "E5      B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21750,7 +22842,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": " C5  G5-F#5",
+          "text": "C5  G5-F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21762,7 +22854,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     A5      E5",
+          "text": "A5      E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -21774,20 +22866,14 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    G5       D5",
+          "text": "G5       D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "dejate acariciar.",
+          "text": "déjate acariciar.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -21798,546 +22884,470 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      E5        B5         C5      B5",
+          "text": "E5    B5    C5           B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------12-14-12~-10h12----|-12-14-15-14-12--------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -12-15-----------------12-|----------------15-12----------12~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. --------------------------|----------------------14-12-14-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. --------------------------|-----------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. --------------------------|-----------------------------------|",
-          "lineType": "lyrics",
+          "text": "D. --------------------------|---",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. --------------------------|-----------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. --------------------------|---",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. --------------------------|---",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "    G5       D5       B5-A5-G5-B5    E5       B5        C5",
+          "text": "G5 D5 B5-A5-G5-B5 E5 B5 C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. --------------------------------|-----------------14-15-14-------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -------12----------12-------12~-|-17-15-17-----17----------17-15-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -12-14----11-12-14----14-12-----|----------16~-------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. --------------------------------|--------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. --------------------------------|--------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. --------------------------------|--------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "      B5    G5       D5       B5-G5-F#5-E5",
+          "text": "B5  G5   D5   B5-G5-F#5-E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------|--------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -------------12~-|-------12----------12-----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -16-14-12-14-----|-12-14----11-12-14----12-11-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -----------------|----------------------------14~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. -----------------|--------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. -----------------|------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -----------------|--------------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. -----------------|------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "(sube el tempo)",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        }
-      ],
-      [
+          "red": false,
+          "bold": true
+        },
         {
-          "text": "    E5      B5      C5",
+          "text": "E5         B5         C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------------------------------------------------------19-17----",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -17-17-15-------------------------15-17-19-20-20-19-20-------20-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------16-14-12-14-16-16-14-16-------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. ----------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. ----------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "       G5          D5       E5",
+          "text": "G5          D5       E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------17----19-17-----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -19-20----19-------20-19-17~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -----------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. -----------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "A. -----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      B5      C5",
+          "text": "E5        B5         C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ----------------------------------------------------19-17----",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -17-15-------------------------15-17-19-20-20-19-20-------20-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -------16-14-12-14-16-16-14-16-------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. -------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. -------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "      G5  -  D5  -  E5",
+          "text": "G5  -  D5  -  E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. --20-19-17-17-16-17~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ---------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. ---------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "A. ---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. ---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      B5      C5",
+          "text": "E5         B5         C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------------------------------------------------------19-17----",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -17-17-15-------------------------15-17-19-20-20-19-20-------20-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------16-14-12-14-16-16-14-16-------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. ----------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. ----------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "       G5          D5       E5",
+          "text": "G5          D5       E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------17----19-17-----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -19-20----19-------20-19-17~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
           "text": "G. -----------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. -----------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "A. -----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -----------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      B5      C5",
+          "text": "E5        B5           C5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ----------------------------------------------------19-17----",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -17-15-------------------------15-17-19-20-20-19-20-------20-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -------16-14-12-14-16-16-14-16-------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. -------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. -------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "     G5 - D5 - E5",
+          "text": "G5 - D5 - E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -19-17-17-16-17~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -----------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "D. -----------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "A. -----------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -----------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -22348,67 +23358,49 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "e. -------------------------------7-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -8-----8-8-----8-8-----8-8-------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ---9-------9-------9-------9-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -----9-------9-------9-------9---|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. ---------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ---------------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "(arpegeando los acordes)",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": " Em",
+          "text": "Em",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22444,7 +23436,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "         Am",
+          "text": "Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22472,9 +23464,7 @@ window.STANDALONE_FALTANTES = [
           "lineType": "chords",
           "red": true,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "Morirás cada mañana",
           "lineType": "lyrics",
@@ -22490,12 +23480,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "y renacerás al anochecer.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -22518,13 +23502,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "mendigo de otras vidas,                   «Natalia»",
+          "text": "mendigo de otras vidas,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "E7      Am",
+          "text": "E7                    Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22532,12 +23516,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "duque del vicio, príncipe del sexo",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -22584,12 +23562,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "E5",
           "lineType": "chords",
           "red": true,
@@ -22614,7 +23586,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E5      A5",
+          "text": "E5                    A5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22626,31 +23598,25 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "un hombre o mujer.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "  D5",
+          "text": "D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Violaremos tu inocencia,                  «Natalia y Josë»",
+          "text": "Violaremos tu inocencia,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "  G5",
+          "text": "G5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22662,7 +23628,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "  B5",
+          "text": "B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22674,106 +23640,86 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      B5",
+          "text": "E5             B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -7-8-7--7-8-7-------7-8-7---|-7h8-7--7-8-7-------7-8-7---|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. --------------8---8-------8-|--------------8---8-------8-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------------9-----------|----------------8-----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. ----------------------------|----------------------------|",
+          "text": "D. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5                  A5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
-        {
-          "text": "A. ----------------------------|----------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "E. ----------------------------|----------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      A5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
         {
           "text": "e. -12-13-12--12-13-12-------12-13-12----|-12h13-12--12-13-12-------12-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. --------------------12--12---------12-|--------------------13--13---|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------------------13--------------|----------------------14-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. --------------------------------------|-----------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. --------------------------------------|-----------------------------|",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. --------------------------------------|-----------------------------|",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -22790,7 +23736,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "  G5",
+          "text": "G5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22802,7 +23748,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "B5      E5",
+          "text": "B5                     E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -22814,22 +23760,10 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "(Instrumental Flamenco)",
           "lineType": "header",
           "red": false,
           "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
         },
         {
           "text": "-Guitarra Acústica:",
@@ -22839,351 +23773,301 @@ window.STANDALONE_FALTANTES = [
         },
         {
           "text": "«Moraito Chico»",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      Em            B            E7      Am",
+          "text": "Em      B      E7          Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ---------------------7h8~-7---7~--9h10~-9-7-9~--13-13-13/12-10-9-10~--",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------7-9-11-9~---------9-----------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -10p9p7h9-------------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      D      G",
+          "text": "D                       G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -13/12------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -------14-12-11---------------------7-9-11-12-11h12~--",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ----------------14-12~--10p9p7-9-10-------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. ------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      B",
+          "text": "B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------------------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. -----------------------------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -14-14/12-11----11~--14-12-14p12-11----11---------11-----11------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -------------14---------------------14----13----13--13-----13----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. ----------------------------------------------14-------14----14--|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "E. -----------------------------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "    Em      B      E7",
+          "text": "Em B E7",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. -------------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -------11-------11----------11~-------------------13/14-13-11-13~--",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ----13-------13----14-13-14-----(13)----13-16p13-------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -14-------14-------------------------14----------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      Am      D      G",
+          "text": "Am          D            G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------------7-8-7------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -13-13-13/12-10-9-10~--------10-10-8-7--------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ---------------------------------------9-7~----------------7-9-11-12--",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ---------------------------------------------9h10p9p7-9-10------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      B",
+          "text": "B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ----------------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. ----------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -11-12-----12-12~-11------11------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ------------------------------10-9-10~-9-7---------7------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. ---------------------(14)------------------10-9-10---10-9-10p9--",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -------(3)------------------------------------------------------",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "(muy rápido)           Em",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "e. ------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -------------------7-8--------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -----------------9-----9-8-9~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -9-10-9-7-9-10-9--------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. ------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. ------------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -23194,336 +24078,290 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5",
+          "text": "E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -17b(19)-17b(19)~~~--17b(19)r17p15-17b(19)-(19-(19)-(19)-(19)~--17p15-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. ----------------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "G. ----------------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "D. ----------------------------------------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "B. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "G. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "    B5            E5      A5",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B5      E5                   A5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -19~-------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -----17-20-17b(19)-15----15p12--------------------15-------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ----------------------16-------16/13----13-14b(16)--(16)r14p12---12-11-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -------------------------------------14------------------------14------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. -----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -----------------------------------------------------------------------",
-          "lineType": "lyrics",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      D5      G5",
+          "text": "D5                     G5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------|-------------------------------------------1214151412",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -----------------|-------------------------------------121315----------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -12-11-----------|---------------------11h12p12---111214---------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -------12--------|-----------------1214--------12----------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. ----------12/14~-|-----14h15p141214------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -----------------|-1415------------------------------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "      B5",
+          "text": "B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. ---------1517b(19)-17(19)~~~--|-1415171514t17-------------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. -15121517---------------------|---------------131517131213151312------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. ------------------------------|---------------------------------141211",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. ------------------------------|---------------------------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. ------------------------------|---------------------------------------",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ------------------------------|---------------------------------------",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "e. --------------------14/15-17(19)-(19)-(19)-(19)-(19)~~~~--|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ----------1213121517--------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. -14p111214------------------------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "D. ----------------------------------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "A. ----------------------------------------------------------|",
-          "lineType": "lyrics",
+          "text": "D. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ----------------------------------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "    F#5           C#5            G#5       D#5      A5         B5",
+          "text": "F#5 C#5 G#5 D#5 A5 B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -----------------------|------------------------|----------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. -----------------------|------------------------|----------------------",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. -----------------------|------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -9/11~-11h13p11-10-----|-10h11/13~-15p13-12-----|--11h13h14~-13h14h16~-",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -------------------11~-|--------------------13~-|----------------------",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. -----------------------|------------------------|----------------------",
-          "lineType": "lyrics",
+          "text": "A. -----------------------|------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -----------------------|------------------------|----------------------",
-          "lineType": "lyrics",
+          "text": "E. -----------------------|------",
+          "lineType": "tab",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "      D5",
+          "text": "D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. -------------------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. -------------------------------|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. -/13-11-11---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -----------14-12~~--(14)/(16)~-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. -------------------------------|",
-          "lineType": "lyrics",
+          "text": "A. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. -------------------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------------------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -23540,7 +24378,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "       D#5           A5",
+          "text": "D#5           A5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23552,7 +24390,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "        B5",
+          "text": "B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23564,7 +24402,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "          D5",
+          "text": "D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23588,7 +24426,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "          A5         B5",
+          "text": "A5         B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23600,7 +24438,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "           D5",
+          "text": "D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23612,46 +24450,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "(Solo de Teclado)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "--E5E5E5 D5-E5-F5  F5F5-E5E5E5 E5E5E5  E5 E5 D5  C5-B5--",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "--E5E5E5 D5-E5-F5  F5F5-E5E5E5 E5E5E5  E5 E5 D5  C5  B5--",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "--F#5 F#5 F#5 F#5... (X16)--",
@@ -23666,25 +24480,13 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "(Coro)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5       B5",
+          "text": "E5       B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23708,7 +24510,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "  A5        E5",
+          "text": "A5        E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23720,7 +24522,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     G5          D5",
+          "text": "G5          D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23730,11 +24532,9 @@ window.STANDALONE_FALTANTES = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "   E5      B5",
+          "text": "E5      B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23746,7 +24546,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": " C5  G5-F#5",
+          "text": "C5  G5-F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23758,7 +24558,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     A5      E5",
+          "text": "A5      E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23770,25 +24570,19 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    G5       D5",
+          "text": "G5       D5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "dejate acariciar.",
+          "text": "déjate acariciar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5       B5",
+          "text": "E5       B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23812,7 +24606,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "  A5        E5",
+          "text": "A5        E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23824,7 +24618,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     G5          D5",
+          "text": "G5          D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23836,13 +24630,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   E5      B5",
+          "text": "E5      B5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23854,7 +24642,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": " C5  G5-F#5",
+          "text": "C5  G5-F#5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23866,7 +24654,7 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "     A5      E5",
+          "text": "A5      E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -23878,34 +24666,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "    G5       D5    E5",
+          "text": "G5       D5    E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "dejate acariciar.",
+          "text": "déjate acariciar.",
           "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
           "text": "(terminas con esto hasta el final)",
           "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "-Gtrra:",
@@ -23914,56 +24690,44 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "    E5      F5 D5 E5      B5 A5 F5 E5",
+          "text": "E5 F5 D5 E5 B5 A5 F5 E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
           "text": "e. --------------------------|------------|----------------|----------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "B. --------------------------|------ / ---|----------------|----- / --|",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
+          "text": "B. --------------------------|---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
         },
         {
           "text": "G. --------------------5-----|--- O / ----|----------------|-- O / ---|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. -2-x-x-2-x-x--2--3--5--2--|---- / O ---|-------------2--|--- / O --|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "A. -2-x-x-2-x-x--2--3--7--2--|--- / ------|-------------2--|-- / -----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "E. -0-x-x-0-x-x--0--1-----0--|------------|---/7--5--1--0--|----------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -23972,48 +24736,40 @@ window.STANDALONE_FALTANTES = [
           "lineType": "header",
           "red": false,
           "bold": true
-        }
-      ],
-      [
+        },
         {
           "text": "e. ------------|---4-7-------5-------|------------|---4-7-------5-------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "B. ------ / ---|-5-------5-6-----6-5-|------ / ---|-5-------5-6-----6-5-|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "G. --- O / ----|-------7-------7-----|--- O / ----|-------7-------7-----|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
           "text": "D. ---- / O ---|---------------------|---- / O ---|---------------------|",
-          "lineType": "lyrics",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "A. --- / ------|---------------------|--- / ------|---------------------|",
-          "lineType": "lyrics",
+          "text": "A. --- / ------|-----------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
         {
-          "text": "E. ------------|---------------------|------------|---------------------|",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
+          "text": "E. ------------|-----------------",
+          "lineType": "tab",
           "red": false,
           "bold": false
         },
@@ -24024,82 +24780,76 @@ window.STANDALONE_FALTANTES = [
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "[Outro - Diana Navarro]",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
-          "text": "Sedúceme, Príncipe de la Dulce Pena...              «Diana Navarro»",
+          "text": "Sedúceme",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Sedúceme",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "Príncipe de la dulce pena...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "/////////////////// Aquelarre ////////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "///////////////// CAPÍTULO XIV ///////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         },
         {
           "text": "►Música: «Mägo de Oz y Sergio Martínez»",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "►Letra: «Txus Di Fellatio»",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "►Con la colaboración de:",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "«Manuel Moreno .Moraito Chico. (Guitarra Flamenca),",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Natalia Martn (Voz) y Diana Navarro (Voz)",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "►Visiten www.magodeoz.com para leer la novela completa.",
-          "lineType": "lyrics",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dedicada a Rodolfo, Josue y Ariel. Los Metaleros.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "bold": true
         }
       ]
     ],
@@ -24155,55 +24905,7 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - Bb - C - Dm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - C - Bb - Gm - A7",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intro Coral]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - Bb - C - Dm",
+          "text": "Am     G   Dm      Am",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -24215,64 +24917,286 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "Dm   Am   F    G   Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Belial, Satán, Lucifer, Astaroth et Yahvé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 1]",
+          "text": "-Gtrra. Acústica:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dm - Bb - C - Dm",
+          "text": "«Frank»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Dm                A  Dm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Cae la noche, niebla eterna,",
+          "text": "e. --------------------------------...--------------| <<<<<<<<",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -6-6-----6-6-----6-6-----6-6----...-5----5-6-----| éste es el",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----7-------7-------7-------7--...---6------7---| arpegeo base,",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------7-------7-------7-------7...-----7------7-| luego entran los",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------------------...--------------| acordes de F, A#",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------------...--------------| y Gm..",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Flauta:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Dm        A  Dm     A  Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----13-------13-15-12-------13-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --15-------15----------13-15----------15-14-15--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-------14----------------------14-14----------*|X2",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *----------------------------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F     A#  F  Gm  A  Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------------------15-15-15/14-14-15-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -14-14-14-15-17-15-14-------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F     A#  F     Gm  A  Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------13-12-------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------------------15-15-------15-14-14-15-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -14-14-14-15-17-15-14-------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm                      A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cae la noche, niebla eterna.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ocúltase ya la luz.",
+          "text": "Dm        A    Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Ocúltase ya la luz.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Frío yermo, rompe y hiela,",
+          "text": "Dm                    A",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Frío yermo, rompe y hiela.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "lágrimas del corazón.",
+          "text": "Dm            A  Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Lágrimas del corazón.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Sueña la vida que se ve morir,",
+          "text": "F               A#       F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Sueña la vida que se ve morir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en trozos de miedo es duro vivir.",
+          "text": "Gm       A     Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "En trozos de miedo es duro vivir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "F                A#     F",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Sueños de muerte, desvélate,",
@@ -24281,25 +25205,265 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "santa condena, auto de fe.",
+          "text": "Gm     A      Dm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Santa condena, auto de fe.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Interludio del Inquisidor]",
+          "text": "-Gtrra. Eléctrica:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dm - Bb - C - Dm",
+          "text": "«Frank»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7--7--7--7--7--7--7--7...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -7--7--7--7--7--7--7--7...-|(se ahogan las cuerdas)",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -5--5--5--5--5--5--5--5...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Tapping:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. --------------------------...------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10t6p5p3h5h6t10t6p5p3h5h6...------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --------------------------...------|X8",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------...------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------------...------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------...------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "«Jorge Salán»                         |",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(entra A LA 4ta. vez de Carlitos)     |",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------...--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -13t10p8p6h8h10t13t10p8p6h8h10...--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------...--|X4",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------...--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------...--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------...--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Piano:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Sergio Kiskilla»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "D5 C5-D5 C5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------17--------17----17-------|--------17--------17---17----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---17-18-----17-18---------20-17-|---17-18-----17-18--------20-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -19--------19--------19----------|-19--------19--------19------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5 C5-D5 A5 D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------17--------17----17-------|--------17--------17----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---17-18-----17-18---------20-17-|---17-18-----17-18------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -19--------19--------19----------|-19--------19--------19----19-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------------------|------------------------19----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5                           C5-D5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -24311,10 +25475,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "C5  D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "dictamos sentencia y te condenamos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "C5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "a la piadosa purificación",
@@ -24323,10 +25499,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "A5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "del fuego y del dolor.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "D5               C5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "En manos de Dios tú debes de poner",
@@ -24335,10 +25523,22 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "C5  D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "tu alma, tu hacienda y todos tus pecados.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "C5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Acepta a Cristo y encomiéndate,",
@@ -24347,31 +25547,757 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "A5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "pues pronto darás cuentas a Él.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Diabulus in Gaia, Missit me Dominus)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
+          "text": "-Violín:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dm - Bb - C - Dm",
+          "text": "«Mohammed»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "D5          C5-D5         C5 D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------------|---------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------10-------|------------------10-------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-7-9-10-9-7-9-10----10-7--|--7-9-10-9-7-9-10----9~----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *--------------------------|---------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ---------------------------|--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------------|--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5          C5-D5         A5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------------------------|--------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------10-------|--------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7-9-10-9-7-9-10----10-7--|--7-9-10-9-7-10-9--6-7~--*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------|-------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------------|---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------|--------------------------|..X2",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-sube un tono:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5 D5-E5 D5 E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------|--------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------12-------|---------------------12---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-9-11-12-11-9-11-12----12-9--|--9-11-12-11-9-11-12----11~-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *-----------------------------|--------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5 D5-E5 B5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------|-----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------12-------|-----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-11-12-11-9-11-12----12-9--|--9-11-12-11-9-12-11--8-9~--*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------|----------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------------|-----------------------------|..X2",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5             D5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Diabulus in Gaia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5  E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Dominus,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Diabulus in Gaia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Dominus..",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Violín:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Mohammed»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5                                        -Gtrra:",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------------------------------|------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------------------|-12-10-----10-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9~-9-11-12-11-9~-9-11-12-11-9~-9-11-12-11-|------12-11--12-11---9~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------------------------------|------------------12----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------|--------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9~-9-11-12-11-9~-9-11-12-11-|--------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------------------------|--2---2-0-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------------|----0-----3-2-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5                                           -Gtrra.",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------------------------|----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10~-8-10-12-10-10~-8-10-12-10-10~-8-10-12-10-|-12-10-----10---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------------------------|------12-11--12-11--9-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------------------------|------------------12--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------|-Fill d/Bajo:",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------------------|«Pedro Díaz Peri»",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9~-9-11-12-11-9~-9-11-12-11-|---------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------------|-0235-7530235-7530235-7530235-75-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "*Solo d/Sintetizador:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Sergio Kiskilla»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5                     F5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------7h8p7----7--------------10-8-7---------7----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------8-10-------10---10-8----------------10-8-10---10-8-7---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-9p7h9-9----------------------7-9p7h9-------------------------7-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *----------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-A:        -B:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. --------------7h8p7----7---------|----------|-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------8-10-------10---10-8----|----------|-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9p7h9-9----------------------7-*|-----4-7/-|-4-7-4-1-4-1-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------------*|---6------|-------------3-2-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ---------------------------------|-7--------|-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Con Batería:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Frank»      «Txus»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------------------|-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------------------------------|-4-7-4-1-4-1-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -2-2-2--2-2/3-0-2-2-2--3-2-2-2-|-------------3-2-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -2-2-2--2-2/3-0-2-2-2--3-2-2-2-|-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Tapping:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Jorge Salán»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10t5-9t5-10t5-12t5-10t5-9t5--...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------...-|X16",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------...-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5 C5 G5 C5 A5E5G5 A5 C5 D5 B5 C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------------|-----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------8-8-8------------------|---8-------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-7-9-10-9--------10-9-7-9---------|-9---10-9----9-7----7--------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------10-7-10-|----------10-----10---10-9-7-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5 C5 G5 C5 A5E5G5 A5 C5 D5 B5 C5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------------|---------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------8-8-8------------------|---8-----------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-7-9-10-9--------10-9-7-9---------|-9---10-9----9-7----7------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------10-7-10-|----------10-----10---10-9-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5        (todo esto se toca muy rápido..)",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---------------------------------8~------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------7-----7-10---7-10----10-7---10-7-----7------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----6-9---6-9---6-9------9--------------9------9-6---9-6---9-6~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -5-8-----8------------------------------------------------8------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -24383,160 +26309,484 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "C5           B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "para poder huir de mí.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que calle el silencio, enmudezca el terror,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "quisiera no morir.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Me inventaré otra vida, mis sueños decoraré",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y los cubriré de tus besos —pensó—,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¡quemad mi alma también!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Interludio Acusatorio]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - Bb - C - Dm",
+          "text": "A5                    E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "¿Reniegas de Satán, de sus obras y sus vicios,",
+          "text": "Que calle el silencio, enmudezca el terror.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "de la necromancia, de la magia y el tarot?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Yo soy la virtud de la Iglesia y sus principios,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "si no te arrepientes, tu alma se condenará.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "G5        B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Hoy la Libertad se ha quedado dormida y en silencio.",
+          "text": "Quisiera no morir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hoy la Libertad ha cerrado por defunción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy la Libertad se ha muerto de pena y melancolía.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy no hay Libertad, Dios hoy no está aquí ni vendrá!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 3]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - Bb - C - Dm",
+          "text": "E5            B5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Quisiera ser olvido para nunca recordar.",
+          "text": "Me inventaré otra vida,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Quisiera ser brisa, y así acariciar la vida una vez más.",
+          "text": "C5         G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "mis sueños decoraré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Qué fría es la promesa de otra vida junto a Dios,",
+          "text": "A5           E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y los cubriré de tus besos -pensó-",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "G5      D5      E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Quemad mi alma también!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5     F5     G5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Reniegas de Satán, de sus obras y sus vicios?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5     D5          C5-B5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿De la Necromancia, de la Magia y el Tarot?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5     F5     G5       E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Yo soy la virtud de la Iglesia y sus principios.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5-C5-D5             D5-A5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si no te arrepientes tu alma se condenará.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Coro)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5           C5   G5   C5-A5-E5-G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad se ha quedado dormida y en silencio.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5     C5    D5  B5-C5-B5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad ha cerrado por defunción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5          C5    G5  C5-A5-E5-G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad se ha muerto de pena y melancolía.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5       C5    D5      B5-C5-B5 E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy no hay libertad, hoy Dios no está aquí ni vendrá.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Sintetizador:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Sergio Kiskilla»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5                     F5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------------7h8p7----7--------------10-8-7---------7----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------8-10-------10---10-8----------------10-8-10---10-8-7---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9p7h9-9----------------------7-9p7h9-------------------------7-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. --------------7h8p7----7------------|----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------8-10-------10---10-8-------|----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9p7h9-9----------------------7-9~-*|-----4-7/-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------------*|---6------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------------|-7--------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Flauta:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(se toca dos veces)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "-La Gtrra. toca E5E5E5E5E5E5E5.. al terminar la primera vez.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5 E5 G5 D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -8-7-8----7--------7-7-8----|-7----7-----------------7------12~-10~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------10---7-8-10-------10-|---10---7-8---7-8-10-10---8~-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------|------------9----------------9---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Frank»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -2-2-2--2-3-0--2-2-2-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -2-2-2--2-3-0--2-2-2-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quisiera ser olvido",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5        B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "para nunca recordar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5                   E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Quisiera ser brisa, y así acariciar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5          B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la vida una vez más.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5           B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Qué fría es la promesa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5           G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de otra vida junto a Dios",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5                 E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "si en esta ni estuvo, ni supo de Él.",
@@ -24545,46 +26795,58 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "G5       D5   E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "La hoguera es su ataúd.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Interludio Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "E5    F5      G5      E5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Antes de morir y que el fuego haga su oficio:",
+          "text": "Antes de morir y que el fuego haga su oficio,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¿Aceptáis a Cristo, a su Iglesia y su poder?",
+          "text": "E5     D5          C5-B5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿aceptáis a Cristo, a su iglesia y su poder?,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¿Renunciáis al Dios llamado Naturaleza?",
+          "text": "E5     F5   G5    E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿renunciáis al Dios llamado Naturaleza?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "E5-C5-D5             D5-A5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Gaia es sólo madre del pecado y del terror.",
@@ -24593,151 +26855,61 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
+          "text": "(Coro)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "A5           C5   G5   C5-A5-E5-G5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Hoy la Libertad se ha quedado dormida y en silencio.",
+          "text": "Hoy la libertad se ha quedado dormida y en silencio.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hoy la Libertad ha cerrado por defunción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy la Libertad se ha muerto de pena y melancolía.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy no hay Libertad, Dios hoy no está aquí ni vendrá!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Clímax Lírico]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "A5     C5    D5  B5-C5-B5-A5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Hoy la vida llueve penas, gotas de desesperación.",
+          "text": "Hoy la libertad ha cerrado por defunción.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mis lágrimas son ríos, venas desangrándome el corazón.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "La memoria de una mujer son los besos que recibió.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "En tus labios yo viviré, y en tu olvido yo moriré...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "...acurrucadas, morir en tu piel.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "A5          C5    G5  C5-A5-E5-G5",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Hoy la Libertad se ha quedado dormida y en silencio.",
+          "text": "Hoy la libertad se ha muerto de pena y melancolía.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hoy la Libertad ha cerrado por defunción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy la Libertad se ha muerto de pena y melancolía.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy no hay Libertad, Dios hoy no está aquí ni vendrá!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Outro]",
-          "lineType": "header",
-          "red": false,
+          "text": "A5       C5    D5      B5-C5-B5 E5",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
-          "text": "Dm - C - Bb - Gm - A7",
+          "text": "Hoy no hay libertad, hoy Dios no está aquí ni vendrá.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5    G5    D5     A5",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -24749,16 +26921,4282 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "D5   A5   F5    G5   A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Belial, Satán, Lucifer, Astaroth et Yahvé",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Gaia... Gaia...",
+          "text": "-Violín:                       -Gtrra:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------------------|------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------|-10-8------8------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7~-7-9-10-7~-7-9-10-7~-7-9-10-|------10-9---10-9-10-7~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Gaia!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "e. ------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------------------10~-11~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7~-7-9-10-7~-7-9-10----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------| (X2)",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Piano:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Sergio Kiskilla»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(sube a Em)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------17--18--|-18-19---------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10--11---10--11-----------|------19-20----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------(7)-(6)--(7)-(6)-|-----------19-20-16-17-----------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -(7)-(8)-------------------|----------------------16-17-13-14------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ---------------------------|---------------------------------13-14-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------------|--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. ---------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------------4-5-7--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------3-4--------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------4-5------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -9-10-6-7-----6-7----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------6-7--------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        Bm        C          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----15-------14-15-14--------------------12---------10-8-7----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---17-----17---------15-----------------8--------------------8------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --16---16--------------16---------11---9--------------------7-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -14----------------------16----12----10-------10-----------9------9-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------14-------------10----10------------10---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am     Em     G     D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---7----------7-------8-----5-----------7-----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -8---8---8-10---8---10-----5-----8---7-8----7-----7-----7-----7-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------7-----------9------5-----9---9------8----8---8--7----7---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------7------7-----9---9------9---9-------7---7-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------7-----7---------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------5----------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Solo d/Flauta:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Em Bm C Em Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -15~-15-14-12-12-14----------10-10-12~--------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------12~-10-12------------10-10-12~-12-10-8-10---7-8p7-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---------------------------------------12---------------------9-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       G  D     Em          Bm",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------7~---7----7-10-10-7~-----|--------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -8-10---10---10------------10~-|-10h12----7h8p7h8-7-8-10-8h10p8-10-12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------------------------------|-------9~-----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C  Em       Am     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------10-10/12-10-----10----10---10-------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10h12p10-12-------------12~----10----8----7~---------7-8-10-10/12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------------------------9-7-7/9--------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D  Em        Bm       C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------10-----|-15~-15-14-12-12-14-----------10-10-12~-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10h12p10-12----10~-|--------------------12~-10-12--------------10-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --------------------|----------------------------------------12----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------|---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------|---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------|---------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em      Am     Em       G D Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------------------------------7~----7----7-10-7~--------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10-12~-12-10-8-10---7-8p7-8-10----10---10---------10~----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------------------9-----------------------------------9~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Percusión con Gtrra. Acústica, rasgueando Em)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Txus»          «Frank»            E. ---3---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---5---  <<<<<<<<",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---4---   este Em...",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---2---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ---2---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em         D        E. ---0---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hoy la vida llueve penas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em         B     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "gotas de desesperación.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                       D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mis lágrimas son ríos, venas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        B         Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "desangrándome el corazón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G              C    G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La memoria de una mujer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am    B      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "son los besos que recibió.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G             C      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "En tus labios yo viviré,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am    B     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y en tu olvido, yo moriré.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G    D        C        Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy mis lágrimas se quieren suicidar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G        D          B",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "acurrucadas, morir en tu piel.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G     Em     C     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Han nacido secas, tienen sed.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G             D      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi llanto hoy se quiere morir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Flauta:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(se acompaña con G D C Em G D B,",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -------7------------------7----7-8-7-|-7-8-10-12-7-------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---7-8---10-8-8-7-------8---10-------|-------------10-8-8-10---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9----------------9-7----------------|-----------------------9-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------9--------------|-------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. ------7-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -8-10---10-7------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------------7-9~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Como un beso prometido",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        B     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a tu alma es mi voz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                     D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Soy lo muerto, y lo vivido.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em             B      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "soy la calma, soy tu Dios.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G               C      G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Cierra los ojos y te llevaré",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am         B      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "donde los sueños se hacen canción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G               C     G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "La vida duele, te curaré.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am         B      Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Duérmete y sueña, te acuna mi voz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5  D5       C5        E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy mis lágrimas se quieren suicidar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5      D5          B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "acurrucadas, morir en tu piel.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5    E5     C5    E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Han nacido secas, tienen sed.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5           D5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi llanto hoy se quiere morir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5  D5       C5       E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si tus lágrimas se quieren suicidar,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5         D5       B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "guárdalas, pues vas a llorar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5   E5  C5    E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Llorarás océanos de Paz.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5      D5      E5       G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Duérmete, ya no hay ¡dolor!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Solo de Guitarra, no. 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "G5                          E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------15~-----------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------12-14b16-----14b16~r14----12-14-14b~--14p12-14b~~~/--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----12h14------------------------14--------------------Whammy--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -14-----------------------------------------------------Bar----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5 B5 G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----15-14-12---------------------------|-----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -/15----------15-15b17-15b17~-12-15b17~-|-----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------------------|-/16-14p12----14-14b16r14-12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------------------|-----------14----------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5                      G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----12----------------------------------12----12-14b16r14p12----12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -14----14-14p12----12-14-14p12----12-14----14----------------14----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------14-------------14----------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5   E5   G5        E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------|-------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------|----------------15-------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -11----------------|----12-14-16-17----17-16-14-12-14b16~~-12--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----12-------------|-12---------------------------------------14--12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -------12~~-10-7~~-|-------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -------------------|----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5        B5          G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------------|-------15-17-17b19r17p15-17b19~~------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------|-15-17--------------------------20p17-20p17-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -12-14-16-17-16-12-14b~~-|--------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------------|----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -------------------------|----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -------------------------|----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5            G5     D5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------|---------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -19b20r19------------|-------------------15-15---------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------19-21~~~/--|-------12----14b16----14b16p12---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------Whammy--|-12h14----14-------------------14~~~/--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ---------------Bar---|---------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------|--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-muy rápido..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -------------------12-14-15-14-12----12----------------12-------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------12-13-15----------------15----15-13-12-13-15----15-13-12-13-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -/11-12-9-------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G5 F#5 D5    E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----12-14-14/15-15-14-10-10/12~--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -15------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "En nombre de la Libertad,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la fe en uno mismo y la Paz,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡¡quemad las banderas!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em            D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡¡No a la religión!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em                    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y que tu dios sea canción",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "compuesta con el corazón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em         D        Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y que tu país sea donde te lleven los pies.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gaita:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(se toca dos veces)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5        D5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. --------7-8-7----7-------7--------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----7-8-------10---8---8---10-10-10-8-7-8-7---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-9------------------9----------------------9-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *---------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5        A5   D5 B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------7-8-7----7-------7----------10-8-7~--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---7-8-------10---8---8---10-10-10----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9------------------9----------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Flauta:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5 E5 E5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -8-7-8----7--------7-7-8----|-7----7-----------------7------12~-10~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------10---7-8-10-------10-|---10---7-8---7-8-10-10---8~-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------|------------9----------------9---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Gaita)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5        D5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -7-8-7----7-------7--------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------10---8---8---10-10-10-8-7-8-7---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --------------9----------------------9-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5        A5   D5 B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------7-8-7----7-------7----------10-8-7~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---7-8-------10---8---8---10-10-10---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9------------------9----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5        D5     E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------7-8-7----7-------7--------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---7-8-------10---8---8---10-10-10-8-7-8-7---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9------------------9----------------------9-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5        A5   D5 B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------7-8-7----7-------7----------10-8-7~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---7-8-------10---8---8---10-10-10---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9------------------9----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Flauta)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5 E5 E5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -8-7-8----7--------7-7-8----|-7----7-----------------7------12~-10~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------10---7-8-10-------10-|---10---7-8---7-8-10-10---8~-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------|------------9----------------9---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------7-8-10~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------7---7-8-10---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-7-9---9----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5 E5 E5-D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -8-7-8----7--------7-7-8----|-7----7-----------------7------12~-10~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------10---7-8-10-------10-|---10---7-8---7-8-10-10---8~-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------------------------|------------9----------------9---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------------|-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Violín:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Mohammed»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5 D5-E5 D5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------|-----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------12-------|---------------------12------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-9-11-12-11-9-11-12----12-9--|--9-11-12-11-9-11-12----11~--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *-----------------------------|-----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5 D5-E5 B5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------|----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------12-------|----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-11-12-11-9-11-12----12-9--|--9-11-12-11-9-12-11-8-9~--*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------|---------------------------*| [X2]",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-sube a Am..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5 G5-A5 G5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------12-------|-----------------------12------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --10-12-13-12-10-12-13----13-10-|--10-12-13-12-10-12-13----12~--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-------------------------------|-------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *-------------------------------|-------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5 G5-A5 E5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------12-------|-------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -10-12-13-12-10-12-13----13-10-|--10-12-13-12-10-13-12-9-10~---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------------------------------|------------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------------------|------------------------------*| [X2]",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E5            D5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Diabulus in Gaia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5  E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Dominus",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Diabulus in Gaia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B5-E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Dominus",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Violín:                            -Guitarra:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------------|----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------------------------|-12-10-------10-------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9-11-12-11-9-11-12-11-9-11-12-11~-|-------12-11----12-11----9~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------------------|----------------------12----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Guitarra Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Frank»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5      A5       A5       C5 G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------------------------------------555------| (Fill 1)",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -5/7-7777777777-5/7-777777777777-5/7-777777777777--333-555--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -3/5-5555555555-3/5-555555555555-3/5-555555555555------333--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5      A5       A5       C5 D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------------------------------------555--7--|  (Fill 2)",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -5/7-7777777777-5/7-777777777777-5/7-777777777777--333--5--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -3/5-5555555555-3/5-555555555555-3/5-555555555555----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Solo de Guitarra, no. 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Jorge Salán»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(se acompaña con el Fill 1 y el Fill 2)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -8p5----------------------------8p5-----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------5-8p5----------------------------10-8-10-8/10~-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----8h9p8-7p5h7-------7-5p2-2~-----8h9p8-7p5h7-9---------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -8p5--------------------------10-8-----------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------5-8-5-------------10-8-7----------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----8h9p8-7p5h7-------7-5----------------9-9p8-5---------5----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------------7~---------------------7p5-5h7---7--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. ----------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------------------------------5--------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -8h9p8-7-8-9-8-7-9-8-7-9-8-7-9-7-8-8h9p8-7-5---7-5-7p5---7-7-5----7-5-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------------------------------7----------------7-5-----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-sube a B5...",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------14*~~-|-10p7------------------10-9-7-------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------|------10-7-10p7-7-10-7--------7-10-10-7---7~~~--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -5-------------------|----------------------------------------9-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---7p5-7-5-----------|------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------7-6-------|------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------|--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -------------------------------7-9-7~~~/-|------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------------7-10-----------|-------3----------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----7-7-----9-7------7-9----------------|-4p2-----4p2---4-2---2--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -7h9-----9-7-----9~-9--------------------|-----4-------4-----4----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -------------------------------------10--------10-12-10--------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----10-12p10-12b14r12-12b14r12-10h12--12-10-12--------10-8----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9h11-----------------9----------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------------------------------------7*~~-9*~~|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-baja a A5...",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------15-17p15----15------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -15b17~~r15----17----------17----17-15-17p15--15--------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------14------------------------------16--16-14-16p14-12/14~~-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -------------------|-------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------|----------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7b(9)~~~--7~~-5~~-|--19b(21)~------19p17----------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------|---------------------19~-17----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -------------------|-----------17~~------------17-15--------------7~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -------------------|---------------------------------15-10-8/10-8----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-sube a B5...",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------//////(15)/10~------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----/-----------------15-17p15--15-17p15--15-----------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -7*//----------------16--------16--------16-19t16p14-19t16p14-19-16-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. --------------------------|------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -15-----------------------|------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---14---------------------|-16b(18)*~~-16*-18b(20)*~~-19-20-17-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----16-14-12-14~~t16-14~-|------------------------------------19-17-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --------------------------|---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------|---",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. --------------------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----9t8t9t8t10t8t10t8t11t8t11t8t12t8t12t8t13t8t13t8t15t8-15b(17)~~--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -19-----------------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Sintetizador:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Sergio Kiskilla»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(se acompaña con D5  -  C5  -  F5  -  G5  )",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(Riff)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -18p15----15-17p15-18p15----15-17p15-18p15-------17--------15---17----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -------14----------------14----------------14-17----17---16--16----17-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -------------------------------------------------------17-------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. ----------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----15---17----------22-18----18-20-18-22-18----18-20-18-22-18----18-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---16--16----17----16-------17----------------17----------------17----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -17-------------17----------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -19------17---19----------17----19-----------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---20--20--20----20----20----20----20----20-22-18----18-20-18-22-18--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----19-------------19----------------19----------17-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. --13--13-13-13-13--12--12-12--12-12--20-17----17-18-17-20-17----17-18-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------------------18----------------18-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. -17-22-19---19-20-19-22-19----19-20-19-------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------20---------------20----------18-15----15-17-15-18-15----15-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ---------------------------------------------14----------------14----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Coda-",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. --15-12--12-13-12-15-12--12-13-12-15-12--20-17----17-18-17-20-17----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------------------------------------------18----------------18-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. *-------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. *-------------------------------------------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Coda-",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -17-18-17-20-17--17--22-19----19-20-19-22-19----19-20-19-22-19---19--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------18----------20----------------20----------------20----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --------------------------------------------------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------------------------------------------------*|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(solamente las guitarras)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "-Gtrra. 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -13-13-15-13-17-13-13-15-13-17-13-13-15-12-15-12----12-13-12-15-12----",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------------------------13----------------13-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ---------12----13---------12----13----------10----12---------10----12-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---15---------------15----------------13----------------13------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -12-13--20-17----17-18-17-20-17----17-18-17----17-22-19---19-20-19-22-",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------18----------------18----------18----------20------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------------------15----17----------15----17----------17----19--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------18----------------18----------------20----------------20--",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. 1:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -19----19-20-19-22-19----19-22~---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----20----------------20----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ------17-------19-----------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------------20~-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(solo guitarra)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --7--7--10--5--5--9--10--10--14--12--12--16--12--16--12--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --5--5--8---3--3--7--8---8---12--10--10--14--10--14--10--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(entra acompañamiento)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------|------------------|-------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ---------------------|--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --7--7--10--7--10--7-|-5--5--9--5--9--5-|-10--10--14--10--14--10--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---------------------|--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --5--5---8--5---8--5-|-3--3--7--3--7--3-|--8---8--12---8--12---8--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ---------------------|--------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. --12--12--16--12--16--12--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. --------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. --10--10--14--10--14--10--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. --------------------------| se repite 3 veces, junto con el Riff..",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Solo de Guitarra, no. 3:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5  G5  C5  G5  A5  G5  C5  G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ---------------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------8--------------------------8---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9---9-7-9-10---10-9-7-9-10-9---9-7-9-10---10-9-7--|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---7--------------------------7--------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5    G5     C5     G5     A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --------------8-------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9---9-7-9-10---10-9-7-9-10-9~--9---9-7-------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ---7------------------------------7-----10-9~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5          D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Dominus",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5          D5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Diabulus",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C5          D5    E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Missit me Satanas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Violín:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Mohammed»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "E5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Gaia!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "e. --------------------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -------------------------------------12-13~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -9~-9-11-12--9~-9-11-12--9~-9-11-12---------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       Bm    C     G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Ahora al fin soy aire, y mi maldición caerá.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am                     Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "El fin de la Iglesia muy pronto vendrá,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G      D   Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi voz despertará.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Flauta",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Fernando Ponce de León»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -12----12-13-12--15-15-15-13-12----12-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----15--------------------------15----13----13~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----------------------------------------14-----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. -----------------------|-----------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -----------------------|------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -----------------------|------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. -----------------------|------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. -----------------------|-------3---0-----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. -----------------------|---------------0---3---|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Coro)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "A5           C5   G5   C5-A5-E5-G5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad se ha quedado dormida y en silencio.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A5     C5    D5  B5-C5-B5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad ha cerrado por defunción.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(sube un tono)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "B5          D5    A5  D5-B5-F#5-A5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad se ha muerto de pena y melancolía.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B5 D5 E5 C#5-D5-C#5 B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy no hay libertad, hoy Dios no está aquí ni vendrá.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(sube un tono, a C#5)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#5 E5 B5 E5-C#5-G#5-B5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy la libertad se ha quedado dormida y en silencio.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#5      E5   F#5  D#5-E5-D#5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Hoy no hay libertad, hoy Dios no está aquí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#5    D#5-E5-D#5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hoy Dios no está aquí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F#5         D#5-E5-D#5   C#5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "hoy Dios no está aquí ni vendrá...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#5 E5 B5 E5-C#5-G#5-B5 C#5 E5 F#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. -------------7-7-7------------------|---7------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. -9-7-9-10-9~-------10-9-7-7/9-------|-9---10-9----9-7------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------------------------------9-6-9-|----------9~-----9-8-9-8-6~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Violín:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Mohammed»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. -6~-6-8-9-8-6~-6-8-9-8-6~-6-8-9-8-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ------------------------------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Gtrra. Eléctrica:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlitos»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "D5                    C#5",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "e. ----------------------|---------------------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. --9-7-----7-----------|--9-7-----7----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ------9-8---9-7---7~--|------9-8---9-8---6~-|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----------------9-----|----------------9----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----------------------|-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----------------------|-------",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "-Guitarra, junto con los Teclados:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C#5 C#5 C#5 (X4)",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "(despues sube de acorde de 1 en 1 hasta",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "que se te acabe el brazo de la guitarra,",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "y haz un slide ascendiente para terminar)",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "..y terminas en E5...",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "e. ----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "B. ----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G. ----------|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D. ----2~----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A. ----2~----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E. ----0~----|",
+          "lineType": "tab",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[El Salmo de los Desheredados]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Padre nuestro, de todos nosotros",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "De los pobres, de los sin techo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "De los marginados y de los desprotegidos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "De los desheredados y de los dueños de la miseria",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "De los que te siguen y de los que en ti ya no creemos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baja de los cielos, pues aquí está el infierno",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baja de tu trono, pues aquí hay guerras, hambre, injusticias",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No hace falta que seas uno y trino",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Con uno solo que tenga ganas de ayudar, nos bastaría",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Cuál es tu reino? ¿El Vaticano? ¿La banca? ¿La alta política?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nuestro reino es Nigeria, Etiopía, Colombia, Hiroshima",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El pan nuestro de cada día son las violaciones",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "La violencia de género, la pederastia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Las dictaduras, el cambio climático",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En la tentación caigo a diario",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No hay mañana en la que no esté tentado de crear a un Dios humilde, justo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios que esté en la Tierra, en los valles, los ríos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios que viva en la lluvia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que viaje a través del viento y acaricie nuestra alma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios de los tristes, de los homosexuales",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios más humano",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios que no castigue, que enseñe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios que no amenace, que proteja",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que si me caigo, me levante",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que si me pierdo, me tienda su mano",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un Dios que si yerro, no me culpe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y que si dudo, me entienda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pues para eso me dotó de inteligencia",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para dudar de todo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Padre nuestro, de todos nosotros",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Por qué nos has olvidado?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Padre nuestro, ciego, sordo y desocupado",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Por qué nos has abandonado?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "////////////////// La Cantata del Diablo /////////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "/////////////////// (Missit me Dominus) //////////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "////////////////// (Cantata en La Menor) /////////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "////////////////////// CAPÍTULO XVII /////////////////////////",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Narrador: «Leo Jiménez» de Sataroga & Stravaganzza..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Azaak: «José Andrëa» de Mägo de Oz..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Inquisidor: «Victor García» de Warcry..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Gaia: «Aurora Beltrán» de Tahures Zurdos..",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Música: «Txus Di Fellatio y Mägo de Oz»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Letra: «Txus Di Fellatio»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Arreglos Orquestales:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "«Carlos Prieto ♦Mohammed♦ y Pepe Herrero»",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "►Visiten www.magodeoz.com para leer la novela completa.",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         }
       ]
     ]
@@ -25515,998 +31953,715 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "Que tal gente, como están. Aquí estoy de nuevo con el tema que da nombre",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que falta son los solos rápidos de guitarra y el solo de teclado",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "de la mitad. Si encuentran alguna falla me la hacen saber pues estuvo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "medio complicado sacar esta canción.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Quiero mandar saludos a mis panas del cole, a los integrantes de mi",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "grupo Zatrias y un saludo muy especial para Daiyara Romo, la mujer más",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "importante en mi vida quien siempre me brinda su apoyo, su confianza",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y su cariño incondicionalmente. Le doy gracias a Dios por haberte puesto",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en mi camino y espero nunca fallarte. Te adoro mi chiquita preciosa.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Alguna petición, sugerencia, amenaza o insulto escriban a mi mail",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Violín",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "        C5       G5        F5      C5 G5",
+          "text": "C                        G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Soy de un sitio, de un lugar,",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "        C5       G5       A5       G5",
+          "text": "Am           G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "de un tiempo que...",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "        E5       D5        A5      C5 G5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "        C5       G5       A5       G5         F5....",
+          "text": "F            Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "llaman eternidad,",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "  G5..........",
+          "text": "Dm          G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Soy de un sitio, de un lugar, de un tiempo que",
+          "text": "y al viento, mi hogar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "llaman eternidad, y al viento mi hogar.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Donde la realidad la puedes cambiar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si sabes preguntar y no das nada por hecho",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿A qué sabe el dolor? ¿Es eterno el amor?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿La amargura es mujer? ¿De qué están hechos los sueños?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿Cuánto pesa un adiós? ¿Por qué es muda la paz?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "¿Puede dormir la traición? Pregúntate!!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Este es un tapping que van en la parte anterior",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...sabe el do........",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...lor ? ¿es e....",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        }
-      ],
-      [
-        {
-          "text": "...terno el a...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...mor? ¿la amar...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...gura es mu...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "..jer ?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "¿de que están hechos los...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        }
-      ],
-      [
-        {
-          "text": "...sue...               ...ños ? ¿cuánto ...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...pesa un a...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...dios ? ¿por qué es...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...muda la...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...paz?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t          t          t          t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        }
-      ],
-      [
-        {
-          "text": "¿puede dormir la trai..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...ción ?...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t          t          t          t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...pregunta...",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "t           t           t           t",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
-          "text": "...te",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Y verás que mi voz vive en ti, soy La Voz Dormida",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "de los que el Santo Oficio consiguió callar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si me quieres seguir, volaremos sobre el arco iris",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "donde mueren las penas y nacen los besos en flor. Mi voz vive en ti!!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "2:11",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "         A5           E5          F5          C5",
+          "text": "C             G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Donde la realidad",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "         A5           G5    F5      G5",
+          "text": "Am      G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "He visto a Roma caer, y a Egipto morir,",
+          "text": "la puedes cambiar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y a Jesús de Nazaret, expirar sin saber",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que en su nombre iba a nacer una secta de poder",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "traficantes de ilusión, mercaderes de almas rotas.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "¿Por qué es sorda la fe? ¿y ciego el que cree?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿Sabe un rezo besar? ¿Cuánto cobra el celibato?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "¿Está en venta el altar? ¿o lo alquiláis",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "para uso de un dictador? En uno Hitler folló!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "     A5      E5      F5           C5",
+          "text": "F              Am",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "He bajado hasta tu infierno, y a tus miedos pregunté",
+          "text": "si sabes preguntar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "       A5           G5           F5          G5",
+          "text": "Dm                C  G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "¿dónde viven los fracasos? Y si aceptan un talón.",
+          "text": "y no das nada por hecho.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "     A5            E5      F5        C5",
+          "text": "Em        D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "He subido hasta tu cielo, su Dios no me recibió,",
+          "text": "¿A qué sabe el dolor?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "     A5           G5      F5 F5 F5 F5 F5        G5 G5 G5",
+          "text": "C         G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "a se derecha está Franco y entre los dos hay un hueco para Pinochet",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Solo de teclado",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Solo de flauta",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Violín",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Ritmo que va con el violín de arriba",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        }
-      ],
-      [],
-      [
-        {
-          "text": "Violín que va con el ritmo anterior",
+          "text": "¿Es eterno el amor?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Armonización de guitarra",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "Solo de guitarra",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Punteado",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  E5      G5       A5    C5       D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "  E5      G5       A5  C5       D5",
+          "text": "Em         D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Solo de guitarra",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Punteado",
+          "text": "¿La amargura es mujer?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "            G5          D5          E5          D5",
+          "text": "C                        G  D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "            G5           D5          C5         D5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Cambio de tonalidad",
+          "text": "¿De qué están hechos los sueños?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "          E5      B5        C#5        B5",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        }
-      ],
-      [
-        {
-          "text": "          E5         B5           A5         B5",
+          "text": "Em        D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ooohhhhhhhhhhhhhhhhhhhhh",
+          "text": "¿Cuánto pesa un adiós?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "E5  B5  C#5  B5  E5  B5  A5  B5",
+          "text": "C       G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "¿Por qué es muda la Paz?",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "     E5     B5        C#5     B5",
+          "text": "C                    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Puede dormir la traición?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Pregúntate!!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y verás que mi voz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                 G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "vive en ti, soy La Voz Dormida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G             D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de los que el Santo Oficio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "consiguió callar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si me quieres seguir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                  G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "volaremos sobre el arco iris,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G         D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "donde mueren las penas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        D         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y nacen los besos en flor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C               D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi voz vive en ti!!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C               G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "He visto Roma caer,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am       G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y a Egipto morir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F              Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y a Jesús de Nazaret,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "expirar sin saber",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                        G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "que en su nombre iba a nacer",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "una secta de poder,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F                 Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "traficantes de ilusión,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm                  C  G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "mercaderes de almas rotas.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Por qué es sorda la fe?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C            G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿y ciego el que cree?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em      D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Sabe un rezo besar?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                  G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Cuánto cobra el celibato?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿Está en venta el altar?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿o lo alquiláis",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                    D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "para uso de un dictador?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "en uno Hitler folló!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G          D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y verás que mi voz",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                 G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "vive en ti, soy La Voz Dormida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G             D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de los que el Santo Oficio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em       D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "consiguió callar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si me quieres seguir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C                  G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "volaremos sobre el arco iris,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G         D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "donde mueren las penas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em        D         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y nacen los besos en flor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C               D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi voz vive en ti!!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am               Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "He bajado hasta tu infierno,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F           C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y a tus miedos pregunté",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¿dónde viven los fracasos?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y si aceptan un talón.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am            Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "He subido hasta su cielo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F          C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "su Dios no me recibió,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am           G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "a su derecha está Franco",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F                    G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y entre los dos hay un hueco",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "para Pinochet.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "E      B         C#     B",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -26518,251 +32673,301 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "E5    B5    A5          B5",
+          "text": "E    B      A           B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "sígueme, mi voz vive en ti!!!",
+          "text": "sígueme, mi voz vive en ti !!!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "F          C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y verás que mi voz",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Coro",
+          "text": "A#                F C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "vive en ti, soy La Voz Dormida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F             C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "de los que el Santo Oficio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm       C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "consiguió callar.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F        C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si me quieres seguir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A#                  F C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "volaremos sobre el arco iris,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "donde mueren las penas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dm       C         A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y nacen los besos en flor.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A#                   C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "(Vocalización: Oh...)",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Y verás que mi voz vive en ti, soy La Voz Dormida",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "de los que el Santo Oficio consiguió callar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si me quieres seguir, volaremos sobre el arco iris",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "donde mueren las penas y nacen los besos en flor. Oooooohhhhhhhhhhhh",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y verás que mi voz vive en ti, soy La Voz Dormida",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "de los que el Santo Oficio consiguió callar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Si me quieres seguir, volaremos sobre el arco iris",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "donde mueren las penas y nacen los besos en flor. Mi voz vive en ti!!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "     A5            E5            F5         C5",
+          "text": "G          D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "He ardido en mil hogueras, me violaron en Perú,",
+          "text": "Y verás que mi voz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "     A5          G5",
+          "text": "C                 G D",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "he vivido el holocausto",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        }
-      ],
-      [
-        {
-          "text": "la inquisición, apartheid, dictaduras, poder,",
+          "text": "vive en ti, soy La Voz Dormida",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "pederastia, la marca del diablo es la cruz",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "piano",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Final",
-          "lineType": "header",
-          "red": false,
+          "text": "G             D",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Fin. Sean felices",
+          "text": "de los que el Santo Oficio",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "Em       D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "Disculpen si es que hay algún error.",
+          "text": "consiguió callar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Los solos no pienso sacarlos pues son mucho para mis habilidades.",
+          "text": "G        D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Si me quieres seguir,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "C                  G D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "Próximamente ya publicaré más temas de este último disco de Mago.",
+          "text": "volaremos sobre el arco iris,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "text": "G         D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "Larga vida a los mago",
+          "text": "donde mueren las penas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Em        D         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "y nacen los besos en flor.",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cabrones",
+          "text": "C               D",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Mi voz vive en ti!!!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am            Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "He ardido en mil hogueras,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "me violaron en Perú,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am          G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "he vivido el holocausto,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F                     G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la inquisición, apartheid,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Am",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "dictaduras, poder, pederastia,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bm                    Em",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "la marca del Diablo es la Cruz.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -26821,145 +33026,67 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "ESQUEMA DE ACORDES Y AFINACIÓN:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
           "text": "Intro:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Cm - Ab - Eb - Bb (x4)",
+          "text": "C - G# -- D# - A#  x4",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Verso:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Eb - Bb",
+          "text": "C                             G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Coro:",
-          "lineType": "header",
+          "text": "Ahora que me he quedado solo, que me queda poco de ti.",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "D#                         A#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Solamente la culpa y un futuro que yo vendí.",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Intro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Eb - Bb (x4)",
+          "text": "C                             G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Ahora que se ha acabado todo, casi antes de comenzar,",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[Verso 1]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Eb - Bb",
+          "text": "D#                               A#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Ahora que me he quedado solo,",
+          "text": "voy buscando algunas respuestas pues no paro de preguntar.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que me queda poco de ti,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "solamente la culpa y un futuro",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que yo vendí.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ahora que se ha acabado todo,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "casi antes de comenzar,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "voy buscando algunas respuestas",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "pues no paro de preguntar.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "G#                    A#          C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -26971,76 +33098,82 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "F              Bb          G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Pa' curarme de mí y lo que soy.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¿Quién receta sonrisas por perder",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y dejar ir... lo único que yo amé?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "D#        A#     G     C A# G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y a pesar de que no estás,",
+          "text": "¿Quién receta sonrisas por perder y dejar ir?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "te llevo cosida a mi piel.",
+          "text": "A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Lo único que yo amé.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu recuerdo se ha instalado",
+          "text": "D#        A# G#         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y a pesar de que no estás, te llevo cosida a mi piel.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en mi a vivir...",
+          "text": "D#              A#               G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Tu recuerdo se ha instalado en mí a vivir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y aunque nunca volverás,",
+          "text": "D#         G    G#                      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque nunca volverás, busco en el trastero de mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "busco en el trastero de mí,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "F          Bb                Eb",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "ese beso abandonado que nunca te di.",
@@ -27049,79 +33182,43 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Intermedio]",
+          "text": "Intro:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Cm - Ab - Eb - Bb (x2)",
+          "text": "C - G# -- D# - A#  x2",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Verso 2]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Cm - Ab - Eb - Bb",
+          "text": "C                            G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Ahora que vivo en el olvido,",
+          "text": "Ahora que vivo en el olvido. Ahora que vivo en el ayer,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ahora que vivo en el ayer,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que mi corazón se ha partido",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en miles de trocitos de ti.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
+          "text": "D#                               A#",
+          "lineType": "chords",
+          "red": true,
           "bold": true
         },
         {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "que mi corazón se ha partido en miles de trocitos de ti.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "G#                 A#            C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -27133,76 +33230,82 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "F              Bb             G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Solo queda la mueca que inventé.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¿Quién derriba los muros que hace tiempo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "levanté... para esconderme de mí?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "D#         A#      G     C A# G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y a pesar de que no estás,",
+          "text": "¿Quién derriba los muros que hace tiempo levanté",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "te llevo cosida a mi piel.",
+          "text": "A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "para esconderme de mí?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu recuerdo se ha instalado",
+          "text": "D#        A# G#         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y a pesar de que no estás, te llevo cosida a mi piel.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en mi a vivir...",
+          "text": "D#              A#               G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Tu recuerdo se ha instalado en mí a vivir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y aunque nunca volverás,",
+          "text": "D#         G    G#                      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque nunca volverás, busco en el trastero de mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "busco en el trastero de mí,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "text": "F          Bb                Eb",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "ese beso abandonado que nunca te di.",
@@ -27211,37 +33314,37 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Puente / Solo de Guitarra y Violín]",
+          "text": "Intermedio:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Ab - Bb - Gm - Cm - Bb - Ab - Bb - Fm - G",
+          "text": "C - A# - G# - A#  x4",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Pre-Coro]",
+          "text": "Solo:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "C - G# - D# - A#  x2",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G# - A# - G - C - A# - G# - A# - F - G",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "G#                    A#          C",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -27253,82 +33356,148 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "F              Bb          G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
           "text": "Pa' curarme de mí y lo que soy.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "¿Quién receta sonrisas por perder",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y dejar ir... lo único que yo amé?",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro Final]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Eb - Bb - Ab - Cm / Eb - Bb - Ab - Eb / Gm - Ab - Cm - Fm - Bb - Eb",
+          "text": "D#        A#     G     C A# G#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Y a pesar de que no estás,",
+          "text": "¿Quién receta sonrisas por perder y dejar ir?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "te llevo cosida a mi piel.",
+          "text": "A#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Lo único que yo amé.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu recuerdo se ha instalado",
+          "text": "D#        A# G#         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y a pesar de que no estás, te llevo cosida a mi piel.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en mi a vivir...",
+          "text": "D#              A#               G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Tu recuerdo se ha instalado en mí a vivir.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y aunque nunca volverás,",
+          "text": "D#         G    G#                      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque nunca volverás, busco en el trastero de mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "busco en el trastero de mí,",
+          "text": "F          Bb                Eb",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ese beso abandonado que nunca te di.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "ese beso abandonado que nunca te di...",
+          "text": "D#        A# G#         C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y a pesar de que no estás, te llevo cosida a mi piel.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "D#              A#               G#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Tu recuerdo se ha instalado en mí a vivir.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "D#         G    G#                      C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "Y aunque nunca volverás, busco en el trastero de mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "F          Bb                Eb",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "ese beso abandonado que nunca te di.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Outro:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "C - G# -- D# - A#  x2",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         }
       ]
     ]

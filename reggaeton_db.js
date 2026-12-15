@@ -31178,40 +31178,64 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Coro",
+          "text": "[Intro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Aparentemente no, no te quierenconmigo,",
+          "text": "¡Damas y caballeros!",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Oh no, Oh no",
+          "text": "¡Ustedes van a ser testigos!",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Si tu supieras que yo también tengo lo mío, Oh no, Oh no",
+          "text": "¡De una evolución musical!",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Aparentemente no, no te quieren conmigo, Oh no, Oh no",
+          "text": "(¡Baby Records!)",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Si tu supieras que yo también tengo lo mío, Oh no, Oh no",
+          "text": "(¡De La Ghetto!)",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡Arcángel, pa'!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡Yaga y Mackie!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡De La Ghetto!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡Eso es así!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -31220,25 +31244,67 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Oh nena, tu padre no me quiere por mi flow nena",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Aparentemente no, no te quieren conmigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Por lo mucho que te quiero mami,",
+          "text": "Oh no, oh no",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh nena, porque no sabe lo que siento mami,",
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh nena No puedo entender",
+          "text": "Aparentemente no, no te quieren conmigo, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oh nena, tu padre no me quiere por mi flow, nena",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por lo mucho que te quiero, mami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oh nena, porque no sabe lo que siento, mami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oh nena, no puedo entender",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31262,7 +31328,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tengo diamantes, placeres mucha fragancia",
+          "text": "Tengo diamantes, placeres, mucha fragancia",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31292,7 +31358,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Uhh se siente bien",
+          "text": "Uhh, se siente bien",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31322,7 +31388,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Uhh te va a gustar, Oh",
+          "text": "Uhh, te va a gustar, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31340,10 +31406,40 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Coro: …",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Aparentemente no, no te quieren conmigo",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aparentemente no, no te quieren conmigo, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -31358,13 +31454,13 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Olvida a Ricky Ricón y llama a mi celli",
+          "text": "Olvida a Richie Ricon y llama a mi celi",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mi estilo es así bien maquiaveli",
+          "text": "Mi estilo es así bien Maquiaveli",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31376,13 +31472,13 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Uahh, no te sorprendas",
+          "text": "No te sorprendas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Sientan como brillan mis prendas, oh yeah",
+          "text": "Chequea cómo brillan mis prendas, oh yeah",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31394,25 +31490,61 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "No sé lo que piensas, de mí",
+          "text": "No sé lo que piensas de mí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pero sé que capto tu atención, mami",
+          "text": "Pero sé que capté tu atención, mami",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Uahh, no busques más sígueme",
+          "text": "No busques más, sígueme",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y dame bien tu yeah yeah",
+          "text": "Y dame bien tu yeah, yeah",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo sé que tú también...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "She got the body and looks to kill",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Blue eyes and brown skin make a nigga feel ill",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Girl, you know what's the deal, girl",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Can't you see, girl...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31430,7 +31562,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Cuando yo me acerca a tu cuerpo",
+          "text": "Cuando yo me acerco a tu cuerpo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31442,7 +31574,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Si tu me quieres bésame en la boca",
+          "text": "Si tú me quieres bésame en la boca",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -31454,10 +31586,40 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Coro: …",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Aparentemente no, no te quieren conmigo",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aparentemente no, no te quieren conmigo, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú supieras que yo también tengo lo mío, oh no, oh no",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -31466,37 +31628,49 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Hey, Baby records, Arcángel pa",
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Hey, Baby Records, Arcángel pa'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yaga y Micky pa, De la guetto",
+          "text": "Yaga y Mackie pa', De La Ghetto",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Flow factory.",
+          "text": "Flow Factory",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ésta es la reunión, nosotros somos los mejores",
+          "text": "Esta es la reunión, nosotros somos los mejores, ¿ok?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No te equivoques, no te equivoques Ppprrraaa..",
+          "text": "No te equivoques, no te equivoques, ¡prrra!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Arcángel pa', Flow Factory, Inc.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Me copias? Ja",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35497,151 +35671,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y enséñame alguito aunque sea de lejitos..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que me tienes mal y haciendo cerebrito..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y enséñame alguito aunque sea de lejitos..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que me tienes mal y haciendo cerebrito..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Te vo´a dejar con Kaponi Mami",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "El Mc la favorita de mi lista",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Nunca me pone a gatear esta pa mi sin que le insista",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ella sabe que no puedo prenderle la mia",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y ella dice tranquilo mi demon",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "(Yo te protego pa tenerte lista Muack!) (Ou)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Offline y m bloquea a los tipos estos",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que se friza la cam y el internet se pone lento",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "(Me estas viendo bien bebe)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ahora perfecto ! (Jajaja)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hasta el Reloj se ma salio de fecha",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Cuando vi que lo tenia echa ( Aooohh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro:",
+          "text": "[Coro]",
           "lineType": "header",
           "red": false,
           "bold": true
@@ -35653,7 +35683,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y enséñame alguito aunque sea de lejitos..",
+          "text": "Y enséñame alguito aunque sea de lejitos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35665,25 +35695,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que me tienes mal y haciendo cerebrito..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y enséñame alguito aunque sea de lejitos..",
+          "text": "Que me tienes mal y haciendo cerebrito",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35695,7 +35707,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que me tienes mal y haciendo cerebrito..",
+          "text": "Y enséñame alguito aunque sea de lejitos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam (uhh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que me tienes mal y haciendo cerebrito",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35707,67 +35731,49 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Enciende la camara",
+          "text": "Quítatelo to', no te dejes na'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que yo se que estas sola en tu recamara",
+          "text": "Sube la camarita un poquito ma'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No veo bien prendete la lampara",
+          "text": "Que ya casi ni te veo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Quiero verte mejor para´",
+          "text": "Ponte comodita en esa misma posición mami de espaldita",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Levantate de ese sillon",
+          "text": "Por encima del hombro tírame una guiñadita",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que Ganas Tengo Un Monton",
+          "text": "Si estuviera ahí te pasaría la lengüita",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y Recojerte en mi brazos Aserte mia",
+          "text": "Si estuviera ahí te comería completita",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "To´lo que por messenger pedias",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tu sabes que cumplo tu fantasias",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "No importa que sea de tarde de noche & de dia",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Prendela !!",
+          "text": "Pero tranquila que yo paso a buscarte ahorita",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35779,85 +35785,133 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y dime mami que es la que hay",
+          "text": "Qué no daría por escuchar tu voz",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "May cierra el myspace",
+          "text": "Baby, enséñamelo to-to-to-to",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que Te Espero en Skype",
+          "text": "Y quítate to-to-to modélame el baby doll",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Para ver si es verdad lo que me decias en twitter",
+          "text": "No lo pienses tanto y dame un call, amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que me ivas a modelar y me ivas a aser un striper",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Mami pon la webcam (uhh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Desnudate Despacio Y Enseñame tu cuerpo entero",
+          "text": "Y enséñame alguito aunque sea de lejitos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Imaginate Que estoy ahi besandote por el cuello",
+          "text": "Mami pon la webcam (uhh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Enseñame un poquito de esto de aquello",
+          "text": "Que me tienes mal y haciendo cerebrito",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que Tanto Te Gusta",
+          "text": "Mami pon la webcam (uhh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mientras Ago De Las Mias Tu Ases de las tuyas",
+          "text": "Y enséñame alguito aunque sea de lejitos",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ten may caramelo que tu echandome fiero",
+          "text": "Mami pon la webcam (uhh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y Yo pediendo compa al cielo",
+          "text": "Que me tienes mal y haciendo cerebrito",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ya que tengo ganas",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Desnúdate despacio y enséñame tu cuerpo entero",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu me tienes ganas",
+          "text": "Imagina que estoy ahí besándote por el cuello",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Haciéndote un poquito de esto y de aquello",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que tanto te gusta",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mientras hago de las mías tú haces de las tuyas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Embarradita en caramelo, tú echándome fiero y yo pidiendo pom pa'l cielo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo te tengo ganas y me tienes ganas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35869,25 +35923,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Desnudate en la cama",
+          "text": "Desnúdate en la cama, no te pongas la pijama",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No te pongas la piyama",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que quiero bacilar un rato",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Un rato !!!",
+          "text": "Que quiero vacilar un rato, un rato",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -35899,16 +35941,10 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mami pon la webcam (uhh)",
-          "lineType": "lyrics",
+          "text": "[Coro]",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y enséñame alguito aunque sea de lejitos..",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Mami pon la webcam (uhh)",
@@ -35917,7 +35953,115 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que me tienes mal y haciendo cerebrito.. (Auuu)",
+          "text": "Y enséñame alguito aunque sea de lejitos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam (uhh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que me tienes mal y haciendo cerebrito",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam (uhh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y enséñame alguito aunque sea de lejitos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam (uhh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que me tienes mal y haciendo cerebrito",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Mami súbela ahí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Un poquito más pa' arriba",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' verte mejor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Farruko",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "O.O.O.Pi, Durán The Little Wizard",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Young Hollywood",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Muchachos la carretera es de nosotros",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El talento del bloque",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami pon la webcam",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37834,19 +37978,55 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "C#      B         (D#m)          C#",
-          "lineType": "chords",
-          "red": true,
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
           "bold": true
         },
         {
-          "text": "¡Hello! solo llamo para ver como te encuentras",
+          "text": "(Baby, soy yo)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "    B      (D#m)",
+          "text": "(¿Te acuerdas de mí?)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Hey chula, regresa a mí)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(No te puedo olvidar, te extraño)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "C#             B         (D#m)          C#",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "¡Hello! Solo llamo para ver cómo te encuentras",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "    B             (D#m)",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -37858,31 +38038,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "          C#      B",
+          "text": "          C#                      B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Se que es tarde y no son horas de llamar",
+          "text": "Sé que es tarde y no son horas de llamar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "        C#      B",
+          "text": "        C#                       B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Pero necesito baby contigo hablar",
+          "text": "Pero necesito, baby, contigo hablar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "      C#      B",
+          "text": "                 C#                       B",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -37894,7 +38074,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "      C#",
+          "text": "                                            C#",
           "lineType": "chords",
           "red": true,
           "bold": true
@@ -37906,22 +38086,34 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "      B",
+          "text": "                B",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Mami en el sexo uuu",
+          "text": "Mami en exceso (uh-uh-uh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "X2",
-          "lineType": "header",
+          "text": "Porque me siento preso y extraño tus besos",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
+        },
+        {
+          "text": "Y las cositas que hacíamos cuando teníamos sexo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami en exceso (uh-uh-uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -37930,13 +38122,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Extraño las locuras que hacíamos a escondias en la casa de tu abuela",
+          "text": "Extraño las locuras que hacíamos a escondidas en casa de tu abuela",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y cuando nos encerramos los dos en el baño de la escuela",
+          "text": "Y cuando nos encerrábamos los dos en el baño de la escuela",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37966,13 +38158,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Como olvidar chula cuando te buscaba de madrugada",
+          "text": "Cómo olvidar, chula, cuando te buscaba de madrugada",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y esperar que tu mama se duerma pa que te escaparas",
+          "text": "Y esperar que tu mamá se duerma pa' que te escaparas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -37984,7 +38176,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Parkiandonos el carro pa que nadie nos viera porque",
+          "text": "Parqueábamos el carro donde nadie nos viera, que",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38008,16 +38200,226 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mami en el sexo uuu",
+          "text": "Mami en exceso (uh-uh-uh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "X2",
+          "text": "Porque me siento preso y extraño tus besos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y las cositas que hacíamos cuando teníamos sexo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami en exceso (uh-uh-uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Como aquella vez en la parte de atrás del carro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde nos cogió el guardia aquel bien charro",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y nos espantó",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lo que estábamos haciendo, ma' (abre la ventana, baby)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Son cosas, bebé, que nunca se olvidan",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Momentos que perduran contigo toda la vida",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Huellas que se quedan en tu mente que nunca vas a borrar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Jamás lo vas a olvidar (oh-oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A mí siempre me dan celos cuando con otro te veo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Siento que me muero y te tengo que llamar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Es que yo me desespero, sabes que te quiero",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que sin ti no puedo y no te puedo olvidar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Hello! Solo llamo para ver cómo te encuentras",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No quiero molestar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sé que es tarde y no son horas de llamar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero necesito, baby, contigo hablar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Porque me siento preso y extraño tus besos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y las cositas que hacíamos cuando teníamos sexo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami en exceso (uh-uh-uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Porque me siento preso y extraño tus besos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y las cositas que hacíamos cuando teníamos sexo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mami en exceso (uh-uh-uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "Espero que entiendas que no quería molestar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Simplemente llamé para saber de ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te extraño",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Musicólogo, Menes, \"Los de la Nazza\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Farruko, TMPR",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El Talento del Bloque",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -38935,13 +39337,55 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Báilame, despacio báilame no pierdas el control",
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Decisiones y consecuencias",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ya estas bañada en sudor y pide mas [x2]",
+          "text": "El león del área azul, el incomparable",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Jadiel, Nely el arma secreta",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Báilame, despacio báilame, no pierdas el control",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ya estás bañada en sudor y pide' más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Báilame, despacio báilame, no pierdas el control",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ya estás bañada en sudor y pide' más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38965,7 +39409,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y yo sin pero tengo que contestar",
+          "text": "Y yo sin pero' tengo que contestar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -38989,25 +39433,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Porque tengo gata linda",
+          "text": "Porque tengo gata linda y un carro de lujo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y un carro de lujo",
+          "text": "Tú me embruja', yo te embrujo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu me embruja yo te embrujo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tu me ruges yo te rujo",
+          "text": "Tú me ruge' y yo te rujo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39019,37 +39457,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "[Coro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Mi fashion girl yeeee yeee",
+          "text": "Mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mi fashion girl",
+          "text": "Mi fashion girl, uh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Uuu yeeee",
+          "text": "Tú eres mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu eres mi fashion girl yeee yee",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mi fashion girl  uhhhhhh",
+          "text": "Mi fashion girl, uh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39061,7 +39493,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y eso me agrada de que tu seas asi",
+          "text": "Y eso me agrada, de que tú seas así",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39079,37 +39511,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y yo sea el unico que pueda tocarte y besarte",
+          "text": "Y yo sea el único que pueda tocarte y besarte",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tambien me agrada",
+          "text": "También me agrada",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando te pones mami tus gafitas prada",
+          "text": "Cuando te pones, mami, tus gafitas Prada",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y te vas a janguear con el leon",
+          "text": "Y te vas a janguear con el león",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Con tu cartera luis boton",
+          "text": "Con tu cartera Louis Vuitton",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y tu mahon del mani que resalta el culani",
+          "text": "Y tu mahón de Armani que resalta el culani",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39121,37 +39553,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "[Coro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Mi fashion girl yeeee yeee",
+          "text": "Mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mi fashion girl",
+          "text": "Mi fashion girl, uh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Uuu yeeee",
+          "text": "Tú eres mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu eres mi fashion girl yeee yee",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mi fashion girl  uhhhhhh",
+          "text": "Mi fashion girl, uh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39163,13 +39589,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y tan chulinmaki",
+          "text": "Y tan chulinaqui",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando yo le doy un par de ñaki",
+          "text": "Cuando yo le doy un par de ñaqui",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39181,37 +39607,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ella me dice todo esto es para ti",
+          "text": "Ella me dice todo esto es para ti y de grati'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y de gratis [x2]",
+          "text": "Y tan chulinaqui",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Estoy envuelto con ella",
+          "text": "Cuando yo le doy un par de ñaqui",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Esque ella es tan bella",
+          "text": "Y le riego el liti porque soy su papi",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ella cuando me besa yo llego a las estrellas",
+          "text": "Ella me dice todo esto es para ti y de grati'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39223,25 +39643,49 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Uuuuuu",
+          "text": "Estoy envuelto con ella, es que ella es tan bella",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me gusta",
+          "text": "Es que cuando me besa yo llego a las estrellas, uh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yeeeee",
+          "text": "Me gusta, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me gusta me gusta [x2]",
+          "text": "Me gusta, me gusta",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Estoy envuelto con ella, es que ella es tan bella",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Es que cuando me besa yo llego a las estrellas, uh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me gusta, yeh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me gusta, me gusta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39253,37 +39697,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "[Coro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Mi fashion girl yeeee yeee",
+          "text": "Mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mi fashion girl",
+          "text": "Mi fashion girl, uh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Uuu yeeee",
+          "text": "Tú eres mi fashion girl, yeh, yeh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu eres mi fashion girl yeee yee",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mi fashion girl  uhhhhhh",
+          "text": "Mi fashion girl, uh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -39295,13 +39733,85 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Báilame, despacio báilame no pierdas el control",
+          "text": "Báilame, despacio báilame, no pierdas el control",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ya estas bañada en sudor y pide mas [x2]",
+          "text": "Ya estás bañada en sudor y pide' más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Báilame, despacio báilame, no pierdas el control",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ya estás bañada en sudor y pide' más",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y los protagonistas de este palo fueron",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Su servidor, Jadiel, el león del área azul, el incomparable",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nely, el arma secreta, Tainy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Jadiel, el tsunami",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cojan la orilla que voy a la milla",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Esto es decisiones y consecuencias",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The secret weapon, artillery",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dembow Music, mi compañía, el tsunami",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47039,25 +47549,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tiene par de amistade', pero no",
+          "text": "Tiene par de amistade', pero no quiere relación",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "quiere relación",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Donde va sobresale, en sus ojo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "se vela ilusión (Se ve la ilusión)",
+          "text": "Donde va sobresale, en sus ojos se ve la ilusión (Se ve la ilusión)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47111,7 +47609,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ponle",
+          "text": "Ponle música, pa' que esto no pare",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47141,55 +47639,49 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Me gusta como te ve' (Como te ve'-e'-e')",
+          "text": "Me gusta cómo te ves (Cómo te ve'-e'-e')",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": " G",
+          "text": "G",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Moviéndote, así e' (Así e'-e)",
+          "text": "Moviéndote, así e' (Así e'-e')",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "  Bm",
+          "text": "Bm",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Dejando la timide (Uoh-oh)",
+          "text": "Dejando la timidez (Uoh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": " A      C#m",
+          "text": "A                               C#m",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Me gustas demasiado, aquí me tienes",
+          "text": "Me gustas demasiado, aquí me tienes deseándote (Deseándote)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "deseándote (Deseándote)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Toda la noche imaginándote-e (Imaginándote)",
+          "text": "Toda la noche imaginándote (Imaginándote)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47201,19 +47693,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y por la mano agarrándote que",
+          "text": "Y por la mano agarrándote",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "conmigo tú te va' (Te va)",
+          "text": "Que conmigo tú te vas (Te va')",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hacer algo más (Algo más)",
+          "text": "A hacer algo más (Algo más)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47225,13 +47717,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Conmigo hace sentir lo que no ha",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "sentido con alguien más",
+          "text": "Conmigo vas a sentir lo que no has sentido con alguien más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47243,7 +47729,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Hacer algo más (Oh-oh)",
+          "text": "A hacer algo más (Oh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47255,7 +47741,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Conmigo va a sentirte mejor",
+          "text": "Conmigo vas a sentirte mejor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47267,7 +47753,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "baila, baila, baila (Baila, baila)",
+          "text": "Y baila, baila, baila (Baila, baila)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47291,13 +47777,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Baila, baila, baila (oh, oh)",
+          "text": "Baila, baila, baila (Baila, baila)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ponle música, pa que esto no pare",
+          "text": "Ponle música, pa' que esto no pare",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -47310,6 +47796,144 @@ window.STANDALONE_REGGAETON = [
         },
         {
           "text": "Tengo que besarte ante' que se acabe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ozuna, Lu Gial",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mambo Kings, Hydro, Johny",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y baila, baila, baila",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ponle música, pa' que esto no pare",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baila, baila, baila",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tengo que besarte ante' que se acabe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baila, baila, baila",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ponle música, pa' que esto no pare",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baila, baila, baila",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tengo que besarte ante' que se acabe",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ella casi ni sale, la traicionó el amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tiene par de amistade', pero no quiere relación",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Donde va sobresale, en sus ojos se ve la ilusión",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero llamó a su amiga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que se olvide, que esta es su canción",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "El negrito ojos claros (Uh, uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nibiru, oh-oh-oh (Uh, uh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dímelo Vi",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54602,13 +55226,19 @@ window.STANDALONE_REGGAETON = [
     "pages": [
       [
         {
-          "text": "DO -  Bm – DO – SOL# – LA#",
+          "text": "DO - Bm – DO – SOL# – LA#",
           "lineType": "chords",
           "red": true,
           "bold": true
         },
         {
-          "text": "Ya yo se... Que fue",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ya yo sé... qué fue",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54644,7 +55274,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ella Rompe la discoteca Mai'",
+          "text": "Ella rompe la discoteca mai'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54668,7 +55298,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "ella Rompe la discoteca Mai'",
+          "text": "Ella rompe la discoteca mai'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54746,13 +55376,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Fui-mo', métele al rit-mó",
+          "text": "Fuimo', métele al ritmo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Loco deja mini watch it to' lo pri-mos",
+          "text": "Loco deja mini watch it to' lo' primo'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54764,19 +55394,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Hasta en el lim-bo",
+          "text": "Hasta en el limbo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tengo gancho que conectan",
+          "text": "Tengo ganchos que conectan",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Como king boom",
+          "text": "Como King Boom",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54854,7 +55484,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Chupla chupla, chupa Pla' (We don't stop)",
+          "text": "Chupa, chupa, chupa, pla' (We don't stop)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54866,7 +55496,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ya yo se... Que fue",
+          "text": "Ya yo sé... qué fue",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54890,7 +55520,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que nos pasamos e la raya",
+          "text": "Que nos pasamos la raya",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54902,7 +55532,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Rompe la discoteca Mai'    (O-o-oh oh)",
+          "text": "Rompe la discoteca mai' (O-o-oh oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54914,7 +55544,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Rompe la discoteca Mai'     (O-o-oh oh)",
+          "text": "Rompe la discoteca mai' (O-o-oh oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54922,6 +55552,12 @@ window.STANDALONE_REGGAETON = [
         {
           "text": "Aquí nadie dirá nada",
           "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
         },
@@ -54944,7 +55580,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Como black label con ice",
+          "text": "Como Black Label con ice",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54956,25 +55592,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Uh... Chica move",
+          "text": "Uh... Chica move your body, uh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "You body, uh",
+          "text": "Tú tienes que hacerlo hasta ponerme confuse",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu tiene que hacerlo hasta ponerme confuse",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Mami yo no se que es lo vas a hacel tu",
+          "text": "Mami yo no sé qué es lo que vas a hacer tú",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -54998,7 +55628,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que se se le muestre (Aja)",
+          "text": "Que se le muestre (Ajá)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55016,19 +55646,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Aunque nos arresten (Aja)",
+          "text": "Aunque nos arresten (Ajá)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Daddy, on the to Jowell, Randy",
+          "text": "Daddy, on the track, Jowell, Randy",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mami, nos fuimos de pary",
+          "text": "Mami, nos fuimos de party",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55040,7 +55670,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Pero voy prenderme este mari",
+          "text": "Pero voy a prenderme este mari",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55082,7 +55712,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y cuando la luces te lambas",
+          "text": "Y cuando las luces te lambas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55112,13 +55742,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y cuando la luces te lambas",
+          "text": "Y cuando las luces te lambas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Arrasando con el trago en la mano (Si)",
+          "text": "Arrasando con el trago en la mano (Sí)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55142,7 +55772,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Trago en-)",
+          "text": "(Trago en...)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55154,13 +55784,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Seguimos en- (O-o-oh)",
+          "text": "Seguimos en... (O-o-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Como en la discoteca-)",
+          "text": "(Como en la discoteca...)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55178,7 +55808,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Con esta si que rompemos la discoteca",
+          "text": "Con esta sí que rompemos la discoteca",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55190,13 +55820,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Como en la disco-)",
+          "text": "(Como en la disco...)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Rompe la discoteca Mai'",
+          "text": "Rompe la discoteca mai'",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(O-o-oh oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aquí nadie dirá nada",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(O-o-oh oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Rompe la discoteca mai'",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -55214,25 +55868,73 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(O-o-oh oh)",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "You know men, The Big Boss",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Rompe la discoteca Mai'",
+          "text": "Daddy Yankee Mundial, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(O-o-oh oh)",
+          "text": "El máximo líder",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Aquí nadie dirá nada",
+          "text": "Los más sueltos y El Jefe, come on",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Jowell y Randy, Cartel Records, Live Music",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El Musicólogo... oh shit",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Directamente desde el planeta Vivone",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Menes, Daddy, DJ Giann, come on",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Da-ddy Yan-kee, el mejor de todos los tiempos",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Musicólogo, Menes, DaddyYankee.com",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60494,28 +61196,58 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "[Intro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Vamos cógele ritmo, cintura, rodillas al piso",
+          "text": "You know, ¡Masivo!",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "We run the world, ¡Daddy!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Vamos cógele el ritmo, cintura, rodillas al piso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Baja y pasa el limbo",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "X2",
-          "lineType": "header",
+          "text": "Vamos cógele el ritmo, cintura, rodillas al piso",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
+        },
+        {
+          "text": "Baja y pasa el limbo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -60524,58 +61256,52 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y Esto esta como, como pa', como pa', como pa' rumbiar",
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Pa' pasarla caliente, con toda mi gente",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "Nos favorece el sol, un bronceado y el calor",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "¡No puede estar mejor! (zu zu zumba)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y Esto esta como, como pa', como pa', como pa' rumbiar",
+          "text": "Nos favorece el sol, tu bronceado y el calor",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "Pa' bailarlo caliente, de espalda y de frente",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Nos favorece el sol, un bronceado y el calor",
+          "text": "Nos favorece el sol, tu bronceado y el calor",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "¡No puede estar mejor! (zu zu zumba)",
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -60590,43 +61316,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Suelta la cadera y mueve todo lo que tienes ahí",
+          "text": "Suelta la cadera y mueve to' lo que tienes ahí",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Sigue, síguelo así que el party no tiene fin",
+          "text": "Sigue, síguelo así que este party no tiene fin",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Activao, brinca la casa candela gasta las suelas",
+          "text": "Activao, brinca la casa candela, gasta las suelas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Funde esa tela, si que me paso qué?",
+          "text": "Funde esa tela, sígueme el paso, ¿qué?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Suena, la rumba es buena que hay muchas nenas",
+          "text": "Suena, la rumba es buena, que hay muchas nenas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mira la escena que.",
+          "text": "Mira la escena, ¿qué?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60638,19 +61358,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Oh eh oh!",
+          "text": "¡Oh eh oh!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mano arriba no la dejes caer",
+          "text": "Mano arriba, no la dejes caer",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh eh oh!",
+          "text": "¡Oh eh oh!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60668,10 +61388,88 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "[Coro]",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "Vamos cógele el ritmo, cintura, rodillas al piso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baja y pasa el limbo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Vamos cógele el ritmo, cintura, rodillas al piso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baja y pasa el limbo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' pasarla caliente, con toda mi gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nos favorece el sol, tu bronceado y el calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' bailarlo caliente, de espalda y de frente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nos favorece el sol, tu bronceado y el calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -60686,37 +61484,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que me tiene loco toda esta soltura",
+          "text": "Es que me tiene loco tanta soltura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Su movimiento es una dulzura ua",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "No importa las banderas, se forma el sal pa' fuera",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Aquí cabe todo el que quiera",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "No lo pare ahora dj..",
+          "text": "Ese movimiento es una dulzura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60728,7 +61502,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Oh eh oh!",
+          "text": "No importan las banderas, se forma y sal pa' fuera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aquí cabe to' el que quiera",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No lo pares ahora, dime",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Oh eh oh!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60740,7 +61538,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Oh eh oh! Seguimos hasta el amanecer",
+          "text": "¡Oh eh oh! Seguimos hasta el amanecer",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60752,31 +61550,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Vine llegando de Aruba, gozando la temperatura",
+          "text": "Mi vida, llegando de Aruba, gozando la temperatura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yo... te vi bailando limbo",
+          "text": "Yo... te vi bailando el limbo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me barriste puesto en la esquina",
+          "text": "Me barriste puesto en la esquina, DJ, par de bocinas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dj, par de bocinas",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Sí,todos llegarán por el ritmo",
+          "text": "Sí, todos llegarán por el ritmo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -60788,10 +61580,88 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "CORO:",
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' pasarla caliente, con toda mi gente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nos favorece el sol, tu bronceado y el calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y esto está como, como pa', como pa', como pa' rumbiar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pa' bailarlo caliente, de espalda y de frente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nos favorece el sol, tu bronceado y el calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡No puede estar mejor! (¡Zu-zu-zumba!)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
           "lineType": "header",
           "red": false,
           "bold": true
+        },
+        {
+          "text": "¡Ma-ma-masivo! ¡Ma-ma-masivo! ¡Ma-ma-masivo!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Da-Da-Daddy Yankee, yo!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Ma-ma-masivo! ¡Ma-ma-masivo! ¡Ma-ma-masivo!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Daddy Yankee, yo-yo-yo-yo-yo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ],
@@ -64706,37 +65576,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "abusadora, abusadora, abusadora",
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "(Eh-eh-eh) Yandel (Eh-eh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "bendita sea la hora",
+          "text": "Es imposible detenerla",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en que te encontré",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "abusadora, abusadora, abusadora",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "bendita sea la hora",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en que te encontré",
+          "text": "(Eh-eh-eh) W, ella es la mejor (La Revolución)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -64748,157 +65606,43 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Abusadora, abusadora, abusadora",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
+          "text": "Bendita sea la hora",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "En que te encontré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
+          "text": "Abusadora, abusadora, abusadora",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "se siente, se siente",
+          "text": "Bendita sea la hora",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "caliente!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "la disco en high",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "mujeres vengan",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "todo el mundo hi five",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "yo la llamo y le cai",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ella tiene millaje",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "ta buscando que le de",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en el Ferrari un righ",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "alineada veo una gata en traje, corbata",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "los líderes de nuevo!!",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "descontrolan las gatas",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "el negocio se trata de ganar mas plata",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "sedúceme negra ya yo prendí la fogata",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "se ven las luces de neon bien lumo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "chula yo quiero un campito",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "si tu me dejas te fumo,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "te consumo,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "dejame mudo,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "lamento decirle que usted",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "conmigo no pudo",
+          "text": "En que te encontré",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -64910,37 +65654,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "Hace calor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
+          "text": "En la disco subiendo el vapor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(bienvenidos a la revolución!!)",
+          "text": "Hace calor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "En la disco subiendo el vapor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "(haaaaaa!!)",
+          "text": "Se siente, se siente",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -64952,43 +65690,121 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "siento una energía",
+          "text": "¡Caliente!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que yo ya no puedo parar",
+          "text": "La disco en high",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "es algo que me controla",
+          "text": "Mujeres vengan",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y quiero más, más",
+          "text": "Tomen un bye, bye",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "de tu seducción",
+          "text": "Yo la llamo y le caigo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "amor, amor",
+          "text": "Ella tiene mi sal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "no te detengas",
+          "text": "'Tá buscando que le dé",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En el Ferrari un ride",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Aliñada'o con andar en traje, corbata",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¡Los Líderes de nuevo!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Descontrolan las gatas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El negocio se trata de ganar más plata",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sedúceme, negra, ya yo prendí la fogata",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Se ven las luces de neón y el humo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Chula, yo quiero un cantito",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si tú me dejas te fumo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te consumo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Déjame mudo,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Lamento decirte que usted",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Conmigo no pudo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65000,67 +65816,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(oye bebe por favor)",
+          "text": "Hace calor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "contágiame con tu flow",
+          "text": "En la disco subiendo el vapor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "prende el show",
+          "text": "(¡Bienvenidos a la Revolución!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "se pega con tequila rose",
+          "text": "Hace calor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "muévelo con con, con",
+          "text": "En la disco subiendo el vapor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "te ganaste las pantallas de don",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "janguea de noche como lechuza,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "sea gusa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "en su combo no quiere gentuza",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "cuando esta caliente la usa, la usa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "si me duermo me saca la gamuza",
+          "text": "(¡Haaaaaa!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -65072,61 +65858,235 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "abusadora, abusadora, abusadora",
+          "text": "Siento una energía",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "bendita sea la hora",
+          "text": "Que ya yo no puedo parar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en que te encontré",
+          "text": "Es algo que me controla",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "abusadora, abusadora, abusadora",
+          "text": "Y quiero más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "bendita sea la hora",
+          "text": "De tu seducción",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en que te encontré",
+          "text": "Amor, amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "No te detengas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(Oye bebé, por favor)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace calor",
+          "text": "Contágiame con tu flow",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "en la disco subiendo el vapor",
+          "text": "En el show",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Se pega con tequila rose",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Muévelo go, go, go",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te ganaste las pantallas de touch",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Janguea de noche como lechuza,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Se aguza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En su cama no quiere gentuza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Cuando estás caliente la usa, la usa",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Si me duermo me saca la gamuza",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Abusadora, abusadora, abusadora",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bendita sea la hora",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En que te encontré",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Abusadora, abusadora, abusadora",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Bendita sea la hora",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En que te encontré",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hace calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En la disco subiendo el vapor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hace calor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "En la disco subiendo el vapor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Seguiremos demostrándoles que, musicalmente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Estamos por encima de todos ustedes",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Así que seguirán cogiendo clases de nosotros, La Revolución",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y, W, Tainy, Víctor \"El Nazi\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Los campeones del pueblo, papi",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66833,10 +67793,34 @@ window.STANDALONE_REGGAETON = [
     "pages": [
       [
         {
-          "text": "  SI - C# - F# - G#",
+          "text": "SI - C# - F# - G#",
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "WY Records, W, Yandel",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hyde \"El Verdadero Químico\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -66851,7 +67835,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "es que pienso tanto en ti,",
+          "text": "Es que pienso tanto en ti,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66863,7 +67847,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "amarte hasta morir,",
+          "text": "Amarte hasta morir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66875,46 +67859,46 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "eres un ángel que cayó del cielo",
+          "text": "Eres un ángel que cayó del cielo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Le pido a mi Dios(Le pido a mi Dios)",
+          "text": "Le pido a mi Dios (Le pido a mi Dios)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "que me quieras como yo te quiero",
+          "text": "Que me quieras como yo te quiero",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Te Deseo,",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Mas Te Deseo",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Oh,oooh,oh)",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(x4)",
-          "lineType": "header",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
         },
         {
           "text": "",
@@ -66923,25 +67907,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Wisin)",
+          "text": "[Wisin]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Sea como sea, hará que la vea, le aflojaré la correa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Sea como sea, a la que la vea le aflojaré la correa",
+          "text": "Se menea, se menea tan fuerte que te marea",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Se mena, se menea tan fuerte que te marea",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tiene feco, en comentarios caricias siempre es correcto",
+          "text": "Tiene efecto, el comentario que dice siempre es correcto",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66959,25 +67943,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ella arriba yo abajo mi princesa viajo (en la nave)",
+          "text": "Ella arriba, yo abajo, mi princesa viajó (en la nave)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "40 regalos me dice sube la música",
+          "text": "40 relajos, me dice \"sube la música",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dale que se Sienta el bajo",
+          "text": "Dale que se sienta el bajo\"",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Sola nunca la dejo su cuerpo lo manejo",
+          "text": "Sola nunca la dejo, su cuerpo lo manejo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -66989,7 +67973,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Prendido con fuego y romance viejo",
+          "text": "Prendiendo en fuego y romance viejo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67001,10 +67985,10 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Yandel",
-          "lineType": "lyrics",
+          "text": "[Yandel]",
+          "lineType": "header",
           "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Extraño tu calor, eres un ángel que cayó del cielo",
@@ -67019,13 +68003,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Te Deseo, Mas Te Deseo (x2)",
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67037,19 +68021,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "W",
+          "text": "[Wisin]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Yo no sé qué me pasa que ya sin ella no puedo estar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yo no se que me pasa que ya sin ella no puedo estar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Cuando me acerco a ella si ella me toca me pone a volar",
+          "text": "Cuando me acerco a ella, si ella me toca, me pone a volar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67061,25 +68045,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "No paro de pensar en aquella noche que la fui a devorar",
+          "text": "No paro de pensar en aquella noche que la pude devorar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me tiene desarmado nos miramos y nos olvidamos del pasado",
+          "text": "Me tiene desarmado, nos miramos y nos olvidamos del pasado",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Atacame yo estoy preparado, los dos envueltos avión privado",
+          "text": "Atácame, yo estoy preparado, los dos envueltos, algo privado",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ella me atrae yo le llamo y cuando solita se cae (me roba el show)",
+          "text": "Ella me atrae, yo la llamo y con dos amigas le cae (me roba el show)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -67091,7 +68075,127 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Si guayando en la base ya",
+          "text": "Siempre llega a la base y algo me trae",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo no te puedo mentir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Es que pienso tanto en ti,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No puedo resistir,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Amarte hasta morir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Extraño tu calor,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Eres un ángel que cayó del cielo",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Le pido a mi Dios (Le pido a mi Dios)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que me quieras como yo te quiero",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te deseo, más te deseo (oh-oh-oh)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Sincero, en realidad todo lo que dice esta canción",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Es lo que me gustaría decirte de frente",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "W, Yandel, Hyde \"El Verdadero Químico\", Tainy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hydrosonics, tú sabes quiénes son",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Te deseo, te deseo, más te deseo, más te deseo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68108,67 +69212,43 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Hace rato que tu mirada me anda diciendo que (Oh oh oh oh oh!)",
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "La Mente Maestra",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "te encantaria pasar una noche llena de (Oh oh oh oh oh!",
+          "text": "Hace rato que tu mirada me anda diciendo que (¡Oh oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ella sabe (Oh oh oh oh oh!)",
+          "text": "Te encantaría pasar una noche llena de sexo (¡Oh oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "El capitan doble U en sociedad",
+          "text": "Ella sabe (¡Oh oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "con Yandel, ustedes saben quienes somos nosotros (Oh oh oh oh oh!)",
+          "text": "El capitán doble U en sociedad",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Me estas tentando",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "hace rato que te ando velando",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Oh oh¦",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tu cuerpo rozándome eh eh",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "estas excitandome eh eh",
+          "text": "Con Yandel, ustedes saben quiénes somos nosotros (¡Oh oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68180,25 +69260,55 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Me estas tentando",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Me estás tentando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace rato que te ando velando oh oh¦",
+          "text": "Hace rato que te ando velando, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu cuerpo rozandome eh eh¦",
+          "text": "Tu cuerpo rozándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "estas excitandome eh ehâ¦",
+          "text": "Estás excitándome, eh, eh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me estás tentando",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hace rato que te ando velando, oh, oh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tu cuerpo rozándome, eh, eh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Estás excitándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68216,25 +69326,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "dale ron con hielo",
+          "text": "Dale ron con hielo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dale rompe el suelo",
+          "text": "Dale, rompe el suelo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Estamos ready pal duelo",
+          "text": "Estamos ready pa'l duelo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "El cuello le huelo, ella esta en celo",
+          "text": "El cuello le huelo, ella está en celo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68258,31 +69368,31 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Al novio tuyo dejalo jugando Atari",
+          "text": "Al novio tuyo déjalo jugando Atari",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dale pal party",
+          "text": "Dale pa'l party",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Modela no me des gabela",
+          "text": "Modela, no me des gabela",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y dejame hecharle por encima nutella",
+          "text": "Y déjame echarle por encima nutella",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Llego el tiburon a comerse la sirena (Pum pum!)",
+          "text": "Llegó el tiburón a comerse la sirena (¡Pum pum!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68300,61 +69410,55 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Me estas tentando",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Me estás tentando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace rato que te ando velando",
+          "text": "Hace rato que te ando velando, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh oh¦",
+          "text": "Tu cuerpo rozándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu cuerpo rozándome eh eh",
+          "text": "Estás excitándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "estas excitandome eh eh",
+          "text": "Me estás tentando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Me estas tentando",
+          "text": "Hace rato que te ando velando, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace rato que te ando velando oh oh",
+          "text": "Tu cuerpo rozándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu cuerpo rozándome eh eh",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "estas excitandome eh eh",
+          "text": "Estás excitándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68366,37 +69470,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que violento (Oh oh oh oh!)",
+          "text": "Qué violento (¡Oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando te pegas a mi cuerpo lento (Oh oh oh oh!)",
+          "text": "Cuando te pegas a mi cuerpo lento (¡Oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando suspiras y me das de tu aliento oh oh¦",
+          "text": "Cuando suspiras y me das de tu aliento, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No te miento oh oh¦ (Tu sabe')",
+          "text": "No te miento, oh, oh (Tú sabe')",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que sediento oh oh¦",
+          "text": "Qué sediento, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me siento oh oh¦",
+          "text": "Me siento, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68414,13 +69518,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mas rápido que una bala",
+          "text": "Más rápido que una bala",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Relájate ponte cómoda inhala y exhala",
+          "text": "Relájate, ponte cómoda, inhala y exhala",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68432,7 +69536,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Dale mete presión, coraje sube la escala",
+          "text": "Dale mete presión, coraje, sube la escala",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68450,7 +69554,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mami llego tu doctor a darte la receta, aprieta!",
+          "text": "Mami llegó tu doctor a darte la receta, ¡aprieta!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68462,67 +69566,55 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Me estas tentando",
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Me estás tentando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace rato que te ando velando",
+          "text": "Hace rato que te ando velando, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh oh¦",
+          "text": "Tu cuerpo rozándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu cuerpo rozandome eh eh¦",
+          "text": "Estás excitándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "estas excitandome eh eh¦",
+          "text": "Me estás tentando",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Me estas tentando",
+          "text": "Hace rato que te ando velando, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "hace rato que te ando velando",
+          "text": "Tu cuerpo rozándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Oh oh¦",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tu cuerpo rozandome eh eh¦",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "estas excitandome eh eh¦",
+          "text": "Estás excitándome, eh, eh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68534,37 +69626,85 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que violento (Oh oh oh oh!)",
+          "text": "Qué violento (¡Oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando te pegas a mi cuerpo lento (Oh oh oh oh!)",
+          "text": "Cuando te pegas a mi cuerpo lento (¡Oh oh oh oh!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cuando suspiras y me das de tu aliento oh oh¦",
+          "text": "Cuando suspiras y me das de tu aliento, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "No te miento oh oh¦ (Aja!)",
+          "text": "No te miento, oh, oh (Tú sabe')",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que sediento oh oh¦",
+          "text": "Qué sediento, oh, oh",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Me siento oh oh¦",
+          "text": "Me siento, oh, oh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Como las palabras se las lleva el viento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tanto W como Yandel, Nesty, Víctor \"El Nazi\", Marioso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Nos hemos dado a la tarea de sobrepasar los niveles musicales",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ustedes saben ya",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "El capítulo de hoy se llama \"La Mente Maestra\"",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sube, sube, los líderes, ¡ja!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68641,25 +69781,43 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Los Extraterrestres",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Tienes un cuerpo brutal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que todo hombre, desharía tocar",
+          "text": "Que todo hombre desearía tocar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68671,19 +69829,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Oh, Oh, Oh...!)",
+          "text": "(¡Oh, oh, oh...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y tú perfume combinado con el viento...",
+          "text": "Y tu perfume combinado con el viento...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Que rico, huele...!)",
+          "text": "(¡Qué rico huele...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68695,13 +69853,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que todo hombre, desharía tocar... (woooooo...!)",
+          "text": "Que todo hombre desearía tocar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68713,19 +69877,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Oh, Oh, Oh...!)",
+          "text": "(¡Oh, oh, oh...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y tu perfume combinao con el viento...",
+          "text": "Y tu perfume combinado con el viento...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Que rico, huele...!)",
+          "text": "(¡Qué rico huele...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68743,13 +69907,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y tu eres, otra cosa...",
+          "text": "Y tú eres otra cosa...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Prendete, y ponte rabiosa",
+          "text": "Préndete y ponte rabiosa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68761,7 +69925,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "El momento, se goza",
+          "text": "El momento se goza",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68773,7 +69937,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Que poderosa",
+          "text": "Qué poderosa",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68797,7 +69961,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y se mi sirvienta",
+          "text": "Y sé mi sirvienta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68821,7 +69985,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Con un beso, de menta",
+          "text": "Con un beso de menta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68833,25 +69997,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tienes un cuerpo brutal..",
+          "text": "Tienes un cuerpo brutal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(Woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que todo hombre, desharía tocar",
+          "text": "Que todo hombre desearía tocar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68863,7 +70027,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Oh, Oh, Oh...!)",
+          "text": "(¡Oh, oh, oh...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68875,7 +70039,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Que rico, huele...!)",
+          "text": "(¡Qué rico huele...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68893,7 +70057,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Quisiera, sentir tu cuerpo",
+          "text": "Quisiera sentir tu cuerpo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68917,7 +70081,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "En la mano, un vaso",
+          "text": "En la mano un vaso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68929,13 +70093,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Maquilla, con su cartera, nunca pierde el paso",
+          "text": "Maquilla'a, con su cartera, nunca pierde el paso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Jamás, ha perdido un caso",
+          "text": "Jamás ha perdido un caso",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68947,7 +70111,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Aruñame, el antebrazo",
+          "text": "Arúñame el antebrazo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68965,13 +70129,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Y sin pensarlo, se mi esclava",
+          "text": "Y sin pensarlo, sé mi esclava",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dame un besito, con baba",
+          "text": "Dame un besito con baba",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -68983,7 +70147,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ella no frega, ni lava",
+          "text": "Ella no frega ni lava",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -69007,19 +70171,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que todo hombre, desharía tocar",
+          "text": "Que todo hombre desearía tocar",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(woooooo...!)",
+          "text": "(¡Woooooo...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -69031,7 +70195,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Oh, Oh, Oh...!)",
+          "text": "(¡Oh, oh, oh...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -69043,7 +70207,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Que rico, huele...!)",
+          "text": "(¡Qué rico huele...!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -69061,7 +70225,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Quisiera, sentir tu cuerpo",
+          "text": "Quisiera sentir tu cuerpo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -69081,6 +70245,54 @@ window.STANDALONE_REGGAETON = [
         {
           "text": "",
           "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "No es necesario decir que nosotros nacimos con talento",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ellos nacieron con talento para imitar",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por eso se define quiénes son los líderes y quiénes son los seguidores",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegaron los líderes",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Víctor \"El Nazi\", Nesty, Marioso, W el sobreviviente, Yandel",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sin duda alguna, los extraterrestres musicales",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Oye baby, bella como siempre",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
@@ -70503,13 +71715,43 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mi amor me encantaría enredarme en tus sabanas",
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Y abróchate el cinturón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Otra dimensión",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Mi amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me encantaría enredarme en tus sábanas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70521,7 +71763,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70533,52 +71775,52 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -70587,25 +71829,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Oye bebe , escucha",
+          "text": "Estoy enfermo y tú tienes la cura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Estoy enfermo y tu tienes la cura",
+          "text": "Sal conmigo dura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "sal conmigo dura",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Solo déjame ver como mueves la cintura",
+          "text": "Solo déjame ver cómo mueves la cintura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70617,7 +71853,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Coge forma la aventura",
+          "text": "Coge en forma la aventura",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70629,25 +71865,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Una pregunta, Andan todas junta?",
+          "text": "Una pregunta, ¿andan todas juntas?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Por que en el party no se apuntan",
+          "text": "¿Por qué en el party no se apuntan?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Los cristales ahumados, por ahí va de presunta",
+          "text": "Los cristales ahumados, por ahí va la presunta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "A mi me enloquece si el maquillaje se unta",
+          "text": "A mí me enloquece si el maquillaje se unta",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70659,13 +71895,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mi amor me encantaría enredarme en tus sabanas",
+          "text": "Mi amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Me encantaría enredarme en tus sábanas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70677,7 +71919,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70689,52 +71931,52 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -70743,37 +71985,37 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Si tu anda con tus amigas",
+          "text": "Si tú andas con tus amigas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yo con mi panas también",
+          "text": "Yo con mis panas también",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Y bien bien, dime pa acá donde estén",
+          "text": "Y bien, bien, dime pa' caer donde estén",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Quiero subirte al edén",
+          "text": "Quiere subir, que le den",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Yo quiero ser tu rehén,",
+          "text": "Yo quiero ser tu rehén",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ella esta buscando que le den, den den",
+          "text": "Ella está buscando que le den, den, den, den",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70785,7 +72027,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "120 grados cuidado que te quema",
+          "text": "120 grados, cuidado que te quemas",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70797,13 +72039,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Ya que tú eres extrema,",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dame un masaje con crema",
+          "text": "Que tú eres extrema, dame un masaje con crema",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70815,13 +72051,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Mi amor me encantaría enredarme en tus sabanas",
+          "text": "Mi amor",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Me encantaría enredarme en tus sábanas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70833,7 +72075,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "y que me pidas mas, mas, mas, mas, mas",
+          "text": "Y que me pidas más, más, más, más, más",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -70845,52 +72087,106 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "Lo quieres lo se",
+          "text": "Lo quieres, lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu quieres yo lo se",
+          "text": "Tú quieres, yo lo sé",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "tu cuerpo me pertenece",
+          "text": "Tu cuerpo me pertenece",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
-          "text": "que el fuego no cese",
+          "text": "Que el fuego no cese",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Compañeros, no traten de llegar a nuestros niveles",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Eso sería para ustedes un acto suicida, jajaja",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Atentamente Los Extraterrestres musicales",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Los Líderes del movimiento, ¿sabes qué?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Acicálate, maquíllate señora, hoy hay party",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Doble U, Yandel, Los Extraterrestres musicales",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tainy, Víctor \"El Nazi\", Marioso, ¡hey!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
@@ -70940,10 +72236,40 @@ window.STANDALONE_REGGAETON = [
     "pages": [
       [
         {
-          "text": " RE – LA – FA – DO",
+          "text": "RE – LA – FA – DO",
           "lineType": "chords",
           "red": true,
           "bold": true
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Intro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Eh... Quiero decirte...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que no tiene límites el amor que siento por ti",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "W, Yandel, La Revolución",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -71032,50 +72358,50 @@ window.STANDALONE_REGGAETON = [
         {
           "text": "Mi corazón es tuyo, tu corazón es mío",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Recuerdo aquel día haciendo el amor en el río",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Cinco de la mañana, nos mojaba el rocío",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Antes vivía aborrecí'o, tú has calmado mi brío",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "(Y cuando se pone changa me convierto en un niño)",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Me dio su magia cuando necesitaba cariño",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Me da ánimo, y yo nunca me rindo",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "Copas arriba, por el amor de mi vida yo brindo",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
         },
         {
           "text": "",
@@ -71234,7 +72560,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(La que me enseñó a buscar el camino de feroz)",
+          "text": "(La que me enseñó a buscar el camino de Dios)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -71331,6 +72657,42 @@ window.STANDALONE_REGGAETON = [
         },
         {
           "text": "Para todo tu cuerpo, nena, devorarte hoy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Lo que siento es un deseo por ti incontrolable",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y tú lo sabes",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tainy, Víctor \"El Nazi\", Marioso",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "W, Yandel, La Revolución",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -73000,322 +74362,10 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tony dize:",
-          "lineType": "lyrics",
+          "text": "Tony Dize:",
+          "lineType": "header",
           "red": false,
-          "bold": false
-        },
-        {
-          "text": "Inmaginate",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Yo besandote toa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Por primera vez",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ey, haciendote el amor",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Arropados y en mi cama",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Sudando viendo el sol salir",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Yandel:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime como te sientes",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ma, como te encuentras",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime que la que hay",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime como te sientes",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ma, como te encuentras",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime que la que hay",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Wisin",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Como ella hay dos ella cuando",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Le encanta el yacusi que lindo la espuma",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Salvaje y aruña como puma",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Sola champan y la fuma",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Que a cualquiera",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "En los accesorios los pone encima del escritorio",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Siéntase libre y corra pa el dormitorio",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Llego matatan, w dueño del territorio",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Estar contigo (chu plaa) es obligatorio",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Y dale salga, baile sobresalga",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "secuéstreme y dame una descarga",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "que no hay nada que valga",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "mujer rica y changa",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "déjame sentir el tembleque de tus nalgas",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "yandel:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime como te sientes",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ma, como te encuentras",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime que la que hay",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime como te sientes",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Ma, como te encuentras",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime que la que hay",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Tony dize:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Olvidas tus problemas",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "baila tu vida y sedúceme con ganas de amarme",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "pero no te enamores que yo soy libre",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "y no quiero compromisos con nadie",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "solo deseo que te entregues por completo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "hacia mi y te quedes conmigo",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "por la noche para darte y a la vez decirte",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
+          "bold": true
         },
         {
           "text": "Imagínate",
@@ -73324,7 +74374,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Yo besándote toa",
+          "text": "Yo besándote toda",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -73361,54 +74411,54 @@ window.STANDALONE_REGGAETON = [
         },
         {
           "text": "Yandel:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "¿Dime cómo te sientes, ma'?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dime como te sientes",
+          "text": "¿Cómo te encuentras hoy?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ma, como te encuentras",
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
+          "text": "Dime qué es la que hay hoy (ah, ah, ah)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dime que la que hay",
+          "text": "¿Dime cómo te sientes, ma'?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Dime como te sientes",
+          "text": "¿Cómo te encuentras hoy?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ma, como te encuentras",
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Hoy me encantaría darte una vuelta en el mar",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Dime que la que hay",
+          "text": "Dime qué es la que hay hoy",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -73420,13 +74470,319 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(Inmaginate)",
+          "text": "Wisin:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Interesante e inigualable",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Solo quiero que uses la inmaginacion",
+          "text": "Como ella hay dos, ella y Wonder Woman",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Le encanta el jacuzzi llenito de espuma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Salvaje y aruña como puma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sabe a champán y la fuma, y a cualquiera despluma",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ok, los accesorios los pone encima del escritorio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Siéntase libre y corra pa'l dormitorio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Llegó el matatán W, dueño del territorio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Estar contigo, ¡chula!, es obligatorio",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y dale, salta, baile, sobresalga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Secuéstrame y dame una descarga",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Que ya no hay nada que valga, mujer rica y chaira",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Déjame sentir el tembleque de tus nalgas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yandel:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "¿Dime cómo te sientes, ma'?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Cómo te encuentras hoy?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dime qué es la que hay hoy (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Dime cómo te sientes, ma'?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Cómo te encuentras hoy?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dime qué es la que hay hoy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tony Dize:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Olvida tus problemas",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Baila a tu beat y sedúceme con ganas de amarme",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pero no te enamores que yo soy libre",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y no quiero compromisos con nadie",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo deseo que te entregues por completo hacia mí",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Y te quedes conmigo por la noche",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Para darte y a la vez decirte",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Imagínate",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yo besándote toda",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Por primera vez",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Ey, haciéndote el amor",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Arropados y en mi cama",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Sudando viendo el sol salir",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Yandel:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "¿Dime cómo te sientes, ma'?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Cómo te encuentras hoy?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dime qué es la que hay hoy (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Dime cómo te sientes, ma'?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "¿Cómo te encuentras hoy?",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Me encantaría darte una vuelta en el Rolls Royce (ah, ah, ah)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Dime qué es la que hay hoy",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "(¡Suelta! Imagínate)",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Solo quiero que uses la imaginación",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -73444,37 +74800,61 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(por primera vez",
+          "text": "(Por primera vez, ey, haciéndote el amor)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Ey, haciendote el amor)",
+          "text": "Estoy loco por estar contigo, tú lo sabes",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Toy loco por estar contigo",
+          "text": "(Y en mi cama, viendo el sol salir)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tu sabes",
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Outro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Nosotros somos los extraterrestres (¡Nesty! ¡Víctor El Nazi!)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(y en mi cama)",
+          "text": "Definitivamente las superestrellas del movimiento del reggaetón",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "(viendo el sol salir)",
+          "text": "¡Hey! Permiso señora, por casualidad",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Usted no tendrá un celular, un teléfono",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Tú sabes, pa' comunicarnos y hacer maldades (ah, ah)",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -78945,25 +80325,25 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Night falls and I’m running in circles",
+          "text": "Night falls and I'm running in circles",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I’m being chased by my imagination",
+          "text": "I'm being chased by my imagination",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Tell me I’m forgiven say you’ll always be mine",
+          "text": "Tell me I'm forgiven, say you'll always be mine",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Say that everything is over, tell me I’m fine…",
+          "text": "Say that everything is over, tell me I'm fine...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -78975,10 +80355,22 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(2x)",
-          "lineType": "header",
+          "text": "Tell me I'm forgiven, say you'll always be mine",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
+        },
+        {
+          "text": "Say that everything is over, tell me I'm fine...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No one deserves to live like this",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "I touch your lips and stare in your eyes",
@@ -78999,7 +80391,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tonight it’s just you and me…",
+          "text": "Tonight it's just you and me...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79029,13 +80421,13 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tell me I’m forgiven say you’ll always be mine",
+          "text": "Tell me I'm forgiven, say you'll always be mine",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Say that everything is over, tell me I’m fine…",
+          "text": "Say that everything is over, tell me I'm fine...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79047,10 +80439,22 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "(2x)",
-          "lineType": "header",
+          "text": "Tell me I'm forgiven, say you'll always be mine",
+          "lineType": "lyrics",
           "red": false,
-          "bold": true
+          "bold": false
+        },
+        {
+          "text": "Say that everything is over, tell me I'm fine...",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "No one deserves to live like this",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         },
         {
           "text": "I touch your lips and stare in your eyes",
@@ -79071,7 +80475,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Tonight it’s just you and me…",
+          "text": "Tonight it's just you and me...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79089,7 +80493,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Dear God, it’s her",
+          "text": "Dear God, it's her",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79107,19 +80511,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "Gods turned his back on you, heavens gates are shut",
+          "text": "God's turned his back on you, heaven's gates are shut",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "And now you’re knocking on the devil’s door",
+          "text": "And now you're knocking on the devil's door",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I’ve been expecting you for some time, sir",
+          "text": "I've been expecting you for some time, sir",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79131,19 +80535,19 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "I’m the one who pulls on all the strings, son",
+          "text": "I'm the one who pulls all the strings, son",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "You’re lucky I don’t kill you where you stand",
+          "text": "You're lucky I don't kill you where you stand",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "This can’t be real",
+          "text": "This can't be real",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79153,17 +80557,15 @@ window.STANDALONE_REGGAETON = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
-        }
-      ],
-      [
+        },
         {
-          "text": "There’s nothing left",
+          "text": "There's nothing left",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "For I know it’s time to move on",
+          "text": "For I know it's time to move on",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -79181,7 +80583,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "I’ve lost my soul",
+          "text": "I've lost my soul",
           "lineType": "lyrics",
           "red": false,
           "bold": false
