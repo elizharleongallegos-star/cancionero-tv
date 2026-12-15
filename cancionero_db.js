@@ -9554,7 +9554,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Vamos entrando...",
+          "text": "Le vamos entrando...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9620,7 +9620,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "y no me he reconocido en el extrano",
+          "text": "y no me he reconocido en el extraño",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9692,7 +9692,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "Mi paciencia tiene un limite,",
+          "text": "Mi paciencia tiene un límite,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9794,7 +9794,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Entraro en otra persona",
+          "text": "Entraré en otra persona",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9866,7 +9866,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Cuando tuvo que contarle lo del niño a San Jose.",
+          "text": "Cuando tuvo que contarle lo del niño a San José.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9896,13 +9896,13 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Voy a pirarme lejos, y nunca volvere,",
+          "text": "Voy a pirarme lejos, y nunca volveré,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Que manaña es tarde y todo sera igual!!",
+          "text": "Que mañana es tarde y todo será igual!!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10712,7 +10712,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "No me interesa saber para que nací",
+          "text": "No me interesa saber para qué nací",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10742,7 +10742,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "El misterio del tiempo a mi no me atrae",
+          "text": "El misterio del tiempo a mí no me atrae",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10772,13 +10772,19 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Que potencia… que sensaciones… Pasar delante de los mirones…",
+          "text": "Qué potencia… qué sensaciones…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "A toda ostia… con dos cojones… pa’ que se mueran de envidia…",
+          "text": "Pasar delante de los mirones…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A toda hostia… con dos cojones… pa’ que se mueran de envidia…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10796,7 +10802,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "¿Se debe hacer el amor o fol***?",
+          "text": "¿Se debe hacer el amor o follar?",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10808,7 +10814,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Lo que me dais… lo que me dais… es lastima…",
+          "text": "Lo que me dais… lo que me dais… es lástima…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10838,7 +10844,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Este mi coche ideal",
+          "text": "Este es mi coche ideal",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -10856,13 +10862,25 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Que potencia… que sensaciones… A toda ostia con los mirones…",
+          "text": "Qué potencia… qué sensaciones…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Pasar delante… de tus cojones… pa’ que te mueras de envidia…",
+          "text": "A toda hostia con los mirones…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Pasar delante… de tus cojones…",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "pa’ que te mueras de envidia…",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11406,7 +11424,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "tus pomulos hinchados de maniquí,",
+          "text": "tus pómulos hinchados de maniquí,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11430,7 +11448,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "contmplan tus narices de producción",
+          "text": "contemplan tus narices de producción",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11455,9 +11473,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "A",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "..........bisturí",
@@ -11484,7 +11502,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "..........y dios se cago en mí.",
+          "text": "..........y dios se cagó en mí.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11508,7 +11526,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "Soy adicto a la grasa es mas fuerte que yo",
+          "text": "Soy adicto a la grasa es más fuerte que yo",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11526,7 +11544,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "nuestro catálogo es  la hostia cabal.",
+          "text": "nuestro catálogo es  la hostia chaval.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11551,9 +11569,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "A",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "..........bisturí",
@@ -11580,7 +11598,7 @@ window.STANDALONE_SONGS = [
           "bold": true
         },
         {
-          "text": "..........y dios se cago en mí.",
+          "text": "..........y dios se cagó en mí.",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11604,7 +11622,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "en la tirania del cuerpo ideal,",
+          "text": "en la tiranía del cuerpo ideal,",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11653,9 +11671,9 @@ window.STANDALONE_SONGS = [
         },
         {
           "text": "A",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "lineType": "chords",
+          "bold": true,
+          "red": true
         },
         {
           "text": "casi como pensar",
@@ -11718,7 +11736,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         },
         {
-          "text": "en la tirania del cuerpo ideal,",
+          "text": "en la tiranía del cuerpo ideal,",
           "lineType": "lyrics",
           "red": false,
           "bold": false

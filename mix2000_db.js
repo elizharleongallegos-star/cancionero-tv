@@ -4054,7 +4054,7 @@ window.STANDALONE_MIX2000 = [
       "pages": [
         [
           {
-            "text": "Ven a atraparme nene",
+            "text": "Ven a atraparme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4066,7 +4066,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Ven y sálvame nene",
+            "text": "Ven y sálvame nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4078,13 +4078,13 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Ven y está conmigo nene",
+            "text": "Ven y quédate conmigo nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ven y está conmigo nene",
+            "text": "Ven y quédate conmigo nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4096,7 +4096,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Ven a atrapar una nube nene",
+            "text": "Ven a atrapar una nube nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4120,7 +4120,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Dejó un fuego en mí",
+            "text": "Es electrizante",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4138,97 +4138,91 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Cayendo libremente nene",
+            "text": "Cayendo libremente nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "No dejes que caiga del todo",
+            "text": "No dejes que caiga al vacío",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cayendo libremente nene",
+            "text": "Cayendo libremente nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ven a tocarme nene",
+            "text": "Ven a tocarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y ven a abrazarme nene",
+            "text": "Y ven a abrazarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ven a tocarme nene",
+            "text": "Ven a tocarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y ven a abrazarme nene",
+            "text": "Y ven a abrazarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada... 3x",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Come catch a fire",
+            "text": "Ven a atrapar un fuego",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4240,7 +4234,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Come catch a fire babe",
+            "text": "Ven a atrapar un fuego nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -4252,97 +4246,110 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Come catch a feeling",
+            "text": "Ven a atrapar un sentimiento",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Left a fire in me",
+            "text": "Es electrizante",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Eyes wide open",
+            "text": "Ojos bien abiertos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "I'm dreaming",
+            "text": "Estoy soñando",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cayendo libremente nene",
+            "text": "Cayendo libremente nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Don't let me fall on down",
+            "text": "No dejes que caiga al vacío",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cayendo libremente nene",
+            "text": "Cayendo libremente nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cayendo libremente nene",
+            "text": "Cayendo libremente nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Ven a tocarme nene",
+            "text": "Ven a tocarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y ven a abrazarme nene",
+            "text": "Y ven a abrazarme nena",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada",
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Necesito ser amada... 3x",
+            "text": "Necesito sentirme amada",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Necesito sentirme amada",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Necesito sentirme amada",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -4350,24 +4357,6 @@ window.STANDALONE_MIX2000 = [
           "text": "[Esquema de Acordes]",
           "lineType": "header",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "Intro: Gm - Bb - Dm - C (x2)",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Verso: Gm - Bb - Dm - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro: Gm - Bb - Dm - C",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
@@ -4443,7 +4432,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "It left a fire in me",
+          "text": "It's electrifying",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4485,7 +4474,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4497,13 +4486,13 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4515,7 +4504,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4527,25 +4516,19 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I need to be loved... 3x",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4581,7 +4564,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "Left a fire in me",
+          "text": "It's electrifying",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4629,7 +4612,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -4641,25 +4624,37 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved",
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "I need to be loved... 3x",
+          "text": "I need to feel loved",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I need to feel loved",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "I need to feel loved",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -6484,7 +6479,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "Y no puedes devolver lo que te has llevado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6502,7 +6497,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "Y no puedes devolver lo que te has llevado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6538,7 +6533,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Tengo miedo y estoy sola'",
+            "text": "Tengo miedo y estoy sola",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6556,13 +6551,13 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "Y no puedes devolver lo que te has llevado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cause I feel you, I feel your near me",
+            "text": "Porque te siento, te siento cerca de mí",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6574,49 +6569,13 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "Y no puedes devolver lo que te has llevado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
             "text": "Porque te siento, te siento cerca de mí",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Solo queda para mi alma",
-            "lineType": "header",
-            "red": false,
-            "bold": true
-          },
-          {
-            "text": "Y deshacer este miedo",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Perdón para un hombre",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Que fue más fuerte",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Yo era solo una niña",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Pero no puedo mirar atrás",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6628,7 +6587,7 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "Y no puedes devolver lo que te has llevado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -6640,43 +6599,26 @@ window.STANDALONE_MIX2000 = [
             "bold": false
           },
           {
-            "text": "I did't say all the things taht I wanted to say",
+            "text": "No puedo volver atrás...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y no puedes retirar lo que te has llevado",
+            "text": "No puedo volver atrás...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Porque te siento, te siento cerca de mí",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Can't go back...(x4)",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "I can't go back...(x3)",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "I must go on...(x7)",
+            "text": "Debo seguir adelante...",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -6684,24 +6626,6 @@ window.STANDALONE_MIX2000 = [
           "text": "[Esquema de Acordes]",
           "lineType": "header",
           "red": false,
-          "bold": true
-        },
-        {
-          "text": "Intro: Cm - Ab - Eb - Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Verso: Cm - Ab - Eb - Bb",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Coro: Ab - Bb - Cm",
-          "lineType": "chords",
-          "red": true,
           "bold": true
         },
         {
@@ -6717,7 +6641,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "Cause it's all that i've know",
+          "text": "Cause it's all that I've known",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -6807,7 +6731,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I'm scared and I'm alone'",
+          "text": "I'm scared and I'm alone",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -6831,7 +6755,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "Cause I feel you, I feel your near me",
+          "text": "Cause I feel you, I feel you near me",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -6855,42 +6779,6 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "There's only for my soul",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "And undo this fear",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Forgiveness for a man",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Who was stronger",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I was just a little girl",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "But i can't look back",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "I didn't say all the things that I wanted to say",
           "lineType": "lyrics",
           "red": false,
@@ -6909,37 +6797,19 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "I did't say all the things taht I wanted to say",
+          "text": "Can't go back...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "And you can't take back what you've taken away",
+          "text": "I can't go back...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Cause I feel you, I feel you near me",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Can't go back...(x4)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I can't go back...(x3)",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "I must go on...(x7)",
+          "text": "I must go on...",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -9316,37 +9186,49 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Bajo las estrellas miro el horizonte",
+            "text": "Ha pasado tanto tiempo desde que te toqué",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Cruzando los ríos y cruzando el monte",
+            "text": "Ya no recuerdo cómo se siente",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Quiero encontrarte en este vasto universo",
+            "text": "Tener tus brazos amorosos a mi alrededor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Donde cada latido se vuelve un verso",
+            "text": "Este es el dolor que nunca he sanado",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "La noche es eterna cuando no estás",
+            "text": "Toda mi vida he estado buscando",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y yo solo quiero paz y nada más",
+            "text": "A alguien honesto igual que tú",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Me dejaste aquí sin una razón",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Cada lágrima te pertenece a ti",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -9358,25 +9240,55 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Bailaremos hasta que el cielo se caiga",
+            "text": "Estaré esperando",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Hasta que la última estrella se apague y se vaya",
+            "text": "Hasta que el cielo se caiga",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "No importa la distancia ni el tiempo que pase",
+            "text": "Hasta que regreses, amor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Nuestro amor es fuego que nunca se abrase",
+            "text": "Estaré esperando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta que el cielo se caiga",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Deja que vengan las nubes de lluvia",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Estaré esperando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta que el cielo se caiga",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta que regreses",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -9388,25 +9300,25 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "El ritmo del bajo nos lleva hacia el frente",
+            "text": "Todo lo que necesito es una buena respuesta",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sintiendo la música dentro de la gente",
+            "text": "Para entender por qué te fuiste",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Levanta las manos y déjate llevar",
+            "text": "Todo me recuerda a ti",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Que esta melodía nos hará volar",
+            "text": "Sin ti no puedo seguir adelante",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -9418,39 +9330,52 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Bailaremos hasta que el cielo se caiga",
+            "text": "Estaré esperando",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Hasta que la última estrella se apague y se vaya",
+            "text": "Hasta que el cielo se caiga",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "No importa la distancia ni el tiempo que pase",
+            "text": "Hasta que regreses, amor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Nuestro amor es fuego que nunca se abrase",
+            "text": "Estaré esperando",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Hasta que el cielo se caiga",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Deja que vengan las nubes de lluvia",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
         {
           "text": "Em                              G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "It's been so long since I have touched you",
@@ -9460,9 +9385,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I can't remember how it feels",
@@ -9472,9 +9397,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em                       G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "To have your loving arms around me",
@@ -9484,9 +9409,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "This is the pain I've never healed",
@@ -9496,9 +9421,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em                              G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "All my life I have been searching",
@@ -9508,9 +9433,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "For someone honest just like you",
@@ -9520,9 +9445,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em                              G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "You left me here without a reason",
@@ -9532,9 +9457,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Every tear belongs to you",
@@ -9544,9 +9469,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I'll be waiting",
@@ -9556,9 +9481,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "D                    C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "'till the sky falls down",
@@ -9580,9 +9505,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I'll be waiting",
@@ -9592,9 +9517,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "D                    C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "'till the sky falls down",
@@ -9616,9 +9541,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I'll be waiting",
@@ -9628,9 +9553,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "D                    C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "'till the sky falls down",
@@ -9652,9 +9577,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em                       G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "All I need is one good answer",
@@ -9664,9 +9589,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "To understand why you are gone",
@@ -9676,9 +9601,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Em                       G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Everything reminds me of you",
@@ -9688,9 +9613,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "Esus4                   C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Without you I can't go on",
@@ -9700,21 +9625,21 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
-          "text": "'ll be waiting",
+          "text": "I'll be waiting",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
           "text": "D                    C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "'till the sky falls down",
@@ -9736,9 +9661,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "G",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I'll be waiting",
@@ -9748,9 +9673,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "D                    C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "'till the sky falls down",
@@ -11657,43 +11582,133 @@ window.STANDALONE_MIX2000 = [
       "pages": [
         [
           {
+            "text": "[Intro]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un beso, un llanto",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nuestros aciertos, nuestros errores",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
             "text": "[Verso 1]",
             "lineType": "header",
             "red": false,
             "bold": true
           },
           {
-            "text": "Un momento de amor, un momento de paz",
+            "text": "Dulce disposición",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Desearía que este instante durara mucho más",
+            "text": "Nunca demasiado pronto",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Con tu dulce disposición y tu mirada tierna",
+            "text": "Oh, abandono imprudente",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Siento que nuestra historia será eterna",
+            "text": "Como si nadie",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Corremos por las calles sin mirar atrás",
+            "text": "Estuviera mirándote",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sintiendo la libertad que nos da la paz",
+            "text": "[Pre-Coro]",
+            "lineType": "header",
+            "red": false,
+            "bold": true
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un beso, un llanto",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nuestros aciertos, nuestros errores",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -11705,25 +11720,37 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Y quédate conmigo, no te vayas jamás",
+            "text": "Solo quédate ahí",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mantén esa dulce disposición que me das",
+            "text": "Porque iré hacia ti",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "El mundo puede derrumbarse a nuestro alrededor",
+            "text": "Y mientras nuestra sangre aún sea joven",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Pero nosotros tenemos nuestro propio amor",
+            "text": "Es tan joven, corre",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y no pararemos hasta que termine",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No pararemos hasta rendirnos",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -11735,25 +11762,13 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Las estrellas nos cuidan desde el cielo alto",
+            "text": "Canciones de desesperación",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y nosotros saltamos sin ningún asalto",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "La juventud brilla en nuestra piel",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Y nuestro destino es dulce como la miel",
+            "text": "Las toqué para ti",
             "lineType": "lyrics",
             "red": false,
             "bold": false
@@ -11765,31 +11780,116 @@ window.STANDALONE_MIX2000 = [
             "bold": true
           },
           {
-            "text": "Y quédate conmigo, no te vayas jamás",
+            "text": "Un momento, un amor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Mantén esa dulce disposición que me das",
+            "text": "Un sueño, una risa",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "El mundo puede derrumbarse a nuestro alrededor",
+            "text": "Un beso, un llanto",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Pero nosotros tenemos nuestro propio amor",
+            "text": "Nuestros aciertos, nuestros errores",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Solo quédate ahí",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Porque iré hacia ti",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y mientras nuestra sangre aún sea joven",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Es tan joven, corre",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Y no pararemos hasta que termine",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "No pararemos hasta rendirnos",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un beso, un llanto",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Nuestros aciertos, nuestros errores (no pararemos hasta que termine)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un sueño, una risa",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor (no pararemos hasta rendirnos)",
+            "lineType": "lyrics",
+            "red": false,
+            "bold": false
+          },
+          {
+            "text": "Un momento, un amor",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
@@ -11800,46 +11900,64 @@ window.STANDALONE_MIX2000 = [
           "bold": true
         },
         {
+          "text": "C         Am       C",
+          "lineType": "chords",
+          "red": true,
+          "bold": true
+        },
+        {
+          "text": "A moment, a love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A dream, a laugh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A kiss, a cry",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Our rights, our wrongs",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A moment, a love",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "A dream, a laugh",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "Verso 1:",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "[Pre-Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "[Interludio]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "Verso 2:",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "[Coro]",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
           "text": "C         Am       C",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Sweet disposition",
@@ -11848,19 +11966,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "Am  Fm",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "Never too soon",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "C            Am       C",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11878,16 +11984,22 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "Am  Fm   C",
+          "text": "Watching you",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "Watching you",
-          "lineType": "lyrics",
+          "text": "",
+          "lineType": "empty",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "[Pre-Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         },
         {
           "text": "A moment, a love",
@@ -11938,6 +12050,18 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
           "text": "Just stay there",
           "lineType": "lyrics",
           "red": false,
@@ -11956,7 +12080,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "It's so young, It runs",
+          "text": "It's so young, it runs",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -11972,6 +12096,18 @@ window.STANDALONE_MIX2000 = [
           "lineType": "lyrics",
           "red": false,
           "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Verso 2:",
+          "lineType": "header",
+          "red": false,
+          "bold": true
         },
         {
           "text": "Songs",
@@ -11992,6 +12128,18 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
           "text": "A moment, a love",
           "lineType": "lyrics",
           "red": false,
@@ -12058,7 +12206,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "It's so young, It runs",
+          "text": "It's so young, it runs",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -12227,213 +12375,100 @@ window.STANDALONE_MIX2000 = [
       "pages": [
         [
           {
-            "text": "[Verso 1]",
+            "text": "[Coro — Thin White Duke Mix]",
             "lineType": "header",
             "red": false,
             "bold": true
           },
           {
-            "text": "El ritmo constante suena cuatro al piso",
+            "text": "Cuatro al compás en el suelo, estaba seguro sin ver con claridad",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Haciendo realidad lo que Dios quiso",
+            "text": "Podría tenerlo todo cada vez que estás cerca",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Caminando por la ciudad a medianoche",
+            "text": "Cuatro al compás en el suelo, estaba seguro sin ver con claridad",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Sin pedir permiso ni ningún derroche",
+            "text": "Podría tenerlo todo cada vez que estás cerca",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Las luces de neón parpadean al pasar",
+            "text": "Cuatro al compás en el suelo, estaba seguro de que serías mi chica,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y nosotros seguimos sin descansar",
+            "text": "Alquilaríamos un pequeño mundo, tendríamos una pequeña niña.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Coro]",
-            "lineType": "header",
-            "red": false,
-            "bold": true
-          },
-          {
-            "text": "Y suena cuatro al piso en mi cabeza",
+            "text": "Cuatro al compás en el suelo, estaba seguro sin ver con claridad,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Venciendo la duda y la tristeza",
+            "text": "Podría tenerlo todo si tan solo estuvieras aquí.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Baila conmigo hasta el amanecer",
+            "text": "Cuatro al compás en el suelo, estaba seguro de que serías mi chica,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Que la noche apenas va a empezar",
+            "text": "Alquilaríamos un pequeño mundo, tendríamos una pequeña niña.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "[Verso 2]",
-            "lineType": "header",
-            "red": false,
-            "bold": true
-          },
-          {
-            "text": "El sonido electrónico invade el lugar",
+            "text": "Cuatro al compás en el suelo, estaba seguro sin ver con claridad,",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           },
           {
-            "text": "Y todos comenzamos a saltar",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "No hay preocupaciones ni dolor",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Solo música, ritmo y mucho amor",
-            "lineType": "header",
-            "red": false,
-            "bold": true
-          },
-          {
-            "text": "[Coro]",
-            "lineType": "header",
-            "red": false,
-            "bold": true
-          },
-          {
-            "text": "Y suena cuatro al piso en mi cabeza",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Venciendo la duda y la tristeza",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Baila conmigo hasta el amanecer",
-            "lineType": "lyrics",
-            "red": false,
-            "bold": false
-          },
-          {
-            "text": "Que la noche apenas va a empezar",
+            "text": "Podría tenerlo todo cada vez que estás cerca.",
             "lineType": "lyrics",
             "red": false,
             "bold": false
           }
         ]
-      ]
+      ],
+      "totalPages": 1
     },
     "pages": [
       [
         {
-          "text": "Intro: C#m   A   F#  C#m",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Verse:",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   C#m            C#m9                  A           E",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "With hand         on heart             you right from the start",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "   A          E        F#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "You taught    me to take      my part",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "  C#m             C#m9                     A      E",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "No cross         to bare                  no reason to care",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": " A             E          F#",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "my life       was all up       in air",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[Coro]",
+          "text": "[Coro — Thin White Duke Mix]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
           "text": "C#m                           A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Four to the floor I was sure never seeing clear",
@@ -12443,9 +12478,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#            C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I could have it all whenever you are near",
@@ -12454,22 +12489,10 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         },
         {
-          "text": "  C#m   C#m9                  A            E",
+          "text": "C#m                           A",
           "lineType": "chords",
           "red": true,
           "bold": true
-        },
-        {
-          "text": "The iron hand did not understand the plight of the common man.",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "C#m                           A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
         },
         {
           "text": "Four to the floor I was sure never seeing clear",
@@ -12479,9 +12502,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#            C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I could have it all whenever you are near",
@@ -12491,9 +12514,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C#m                                  A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Four to the floor I was sure, that you would be my girl,",
@@ -12503,9 +12526,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#                C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "we'd rent a little world, have a little girl.",
@@ -12515,9 +12538,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C#m                            A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Four to the floor I was sure, never seeing clear,",
@@ -12527,9 +12550,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#                 C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I could have it all if only you were here.",
@@ -12539,9 +12562,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C#m                                  A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Four to the floor I was sure that you would be my girl,",
@@ -12551,9 +12574,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#                C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "we'd rent a little world, have a little girl.",
@@ -12563,9 +12586,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "C#m                           A",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "Four to the floor I was sure never seeing clear,",
@@ -12575,9 +12598,9 @@ window.STANDALONE_MIX2000 = [
         },
         {
           "text": "F#              C#m",
-          "lineType": "lyrics",
-          "red": false,
-          "bold": false
+          "lineType": "chords",
+          "red": true,
+          "bold": true
         },
         {
           "text": "I could have it all whenever you are near.",

@@ -81543,7 +81543,7 @@ window.STANDALONE_REGGAETON = [
       185,
       186
     ],
-    "totalPages": 4,
+    "totalPages": 1,
     "matched": true,
     "youtube": "https://www.youtube.com/watch?v=DAFuMVkIiUk",
     "youtubeTitle": "sin-stained dilemma 一 meramipop (shinigiwa satellite) | sub español。",
@@ -81582,429 +81582,13 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         },
         {
-          "text": "Dm - Bb - G - Am - Bb - C",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "C - Am - Bb - Am",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Am - Bb - Am - Gm",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
-          "text": "Am - Dm - Gm - Am",
-          "lineType": "chords",
-          "red": true,
-          "bold": true
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
         },
         {
-          "text": "Círculo: Shinigiwa Satellite | Voz: EiSei-P",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[00:00] (Introducción instrumental: Guitarras distorsionadas y atmósfera de tensión) [00:15] Atrapado en el ciclo, donde el negro del universo lo envuelve todo,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "VERSO 1 (Voz Limpia / Melancólica)",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "[00:20] busco la perfección en este dilema manchado de pecado.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:26] Las manos carmesí intentan alcanzar un cielo que ya no existe,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:31] mientras el eco de la campana anuncia el fin de la inocencia.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Transición Pre-Coro (Aumento de Tensión):",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:37] Miro hacia atrás y solo veo el rastro de mis propios intentos,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:42] cenizas de una voluntad que se niega a ser doblegada.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:48] El rojo sangre de mi linaje se mezcla con el frío turquesa,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:53] en una danza macabra donde la piedad no tiene lugar.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro I  Clímax Vocal: Repetición Dinámica:",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[00:58] ¡Grita! Que el vacío escuche tu desesperación,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:04] en este mundo donde la luz es solo una traición.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:09] Busco la pureza en medio de la inmundicia total,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:14] una perfección esquiva en este plano existencial.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro II (Repetición)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:19] ¡Grita! Que el vacío escuche tu desesperación,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:25] en este mundo donde la luz es solo una traición.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:30] Busco la pureza en medio de la inmundicia total,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[01:35] una perfección esquiva en este plano existencial.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[01:41] Puente Instrumental y Quiebre (Breakdown):",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Verso III (Contraste de Intensidad):",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "[02:02] ¿Es este el precio de proteger lo que ya está muerto?",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:08] Cada paso es una herida, cada aliento es un desacierto.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:13] Admiro las ansias de aquellos que aún se atreven a soñar,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:19] en un abismo donde incluso las estrellas dejan de brillar.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Puente hacia el Caos:",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:24] Rompe las cadenas del destino que nos impuso el ayer,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:29] no hay redención para quienes solo saben perder.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:35] Pero en el intento, en esa lucha sin fin y violenta,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        }
-      ],
-      [
-        {
-          "text": "[02:40] encuentro la belleza que mi alma atormentada alimenta.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Coro III",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:46] ¡Grita! Que el vacío escuche tu desesperación,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:51] en este mundo donde la luz es solo una traición.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[02:56] Busco la pureza en medio de la inmundicia total,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:02] una perfección esquiva en este plano existencial.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "Coro IV (Repetición)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:07] ¡Grita! Que el vacío escuche tu desesperación,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:13] en este mundo donde la luz es solo una traición.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:18] Busco la pureza en medio de la inmundicia total,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:23] una perfección esquiva en este plano existencial.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "Clímax / Outro",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:29] Dilema de pecado, mancha que no se borrará,",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:34] en el negro absoluto, mi voz siempre resonará.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:40] Admiro el intento...",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:43] Admiro las ganas...",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:45] Hasta que el silencio me consuma por completo.",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[03:51] (Cierre instrumental: Desvanecimiento hacia el silencio absoluto)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "Enlace al video: https://youtu.be/obcMOBL48Rw",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "罪穢ジレンマ (Dilema Manchado de Pecado)",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "Círculo: Shinigiwa Satellite",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[00:00] (Introducción Instrumental - Tensión ascendente)",
+          "text": "[Transcripción Vocal Acústica — Letra oficial no publicada por 死際サテライト (Shinigiwa Satellite)]",
           "lineType": "header",
           "red": false,
           "bold": true
@@ -82016,100 +81600,220 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         },
         {
-          "text": "[00:15] Atrapado en el ciclo, donde el negro del universo lo envuelve todo [00:20] Busco la perfección en este dilema manchado de pecado [00:26] Las manos carmesí intentan alcanzar un cielo que ya no existe [00:31] Mientras el eco de la campana anuncia el fin de la inocencia",
+          "text": "私の心を惑わせるのは",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[00:37] Miro hacia atrás y solo veo el rastro de mis propios intentos [00:42] Cenizas de una voluntad que se niega a ser doblegada [00:48] El rojo sangre de mi linaje se mezcla con el frío turquesa [00:53] En una danza macabra donde la piedad no tiene lugar",
+          "text": "深紅に染まった唇",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[00:58] (Coro I) [00:58] ¡Grita! Que el vacío escuche tu desesperación [01:04] En este mundo donde la luz es solo una traición [01:09] Busco la pureza en medio de la inmundicia total [01:14] Una perfección esquiva en este plano existencial",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[01:19] (Coro II - Repetición) [01:19] ¡Grita! Que el vacío escuche tu desesperación [01:25] En este mundo donde la luz es solo una traición [01:30] Busco la pureza en medio de la inmundicia total [01:35] Una perfección esquiva en este plano existencial",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "",
-          "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "[01:41] (Puente Instrumental / Breakdown - Cambio de ritmo a pesadez extrema)",
+          "text": "胸の鎖で縛りつけて笑うの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:02] ¿Es este el precio de proteger lo que ya está muerto? [02:08] Cada paso es una herida, cada aliento es un desacierto [02:13] Admiro las ansias de aquellos que aún se atreven a soñar [02:19] En un abismo donde incluso las estrellas dejan de brillar",
+          "text": "そう何もあなたは満足できないの",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:24] Rompe las cadenas del destino que nos impuso el ayer [02:29] No hay redención para quienes solo saben perder [02:35] Pero en el intento, en esa lucha sin fin y violenta [02:40] Encuentro la belleza que mi alma atormentada alimenta",
+          "text": "まるで何もなかったように",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "[02:46] (Coro III) [02:46] ¡Grita! Que el vacío escuche tu desesperación [02:51] En este mundo donde la luz es solo una traición [02:56] Busco la pureza en medio de la inmundicia total [03:02] Una perfección esquiva en este plano existencial",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:07] (Coro IV - Repetición) [03:07] ¡Grita! Que el vacío escuche tu desesperación [03:13] En este mundo donde la luz es solo una traición [03:18] Busco la pureza en medio de la inmundicia total [03:23] Una perfección esquiva en este plano existencial",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:29] (Clímax / Outro) [03:29] Dilema de pecado, mancha que no se borrará [03:34] En el negro absoluto, mi voz siempre resonará [03:40] Admiro el intento... [03:43] Admiro las ganas... [03:45] Hasta que el silencio me consuma por completo",
-          "lineType": "lyrics",
-          "bold": false,
-          "red": false
-        },
-        {
-          "text": "[03:51] (Cierre Instrumental - Desvanecimiento hacia el vacío)",
+          "text": "言葉の刃をまた突き立てるのね",
           "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "",
-          "lineType": "empty",
+          "text": "離れゆく心地になりながら",
+          "lineType": "lyrics",
           "red": false,
           "bold": false
         },
         {
-          "text": "URL del video: https://www.youtube.com/watch?v=obcMOBL48Rw",
+          "text": "儚く舞い咲き乱れ",
           "lineType": "lyrics",
-          "bold": false,
-          "red": false
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "失うことを",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "愛憎の歌が響いていた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "誰もいない部屋が",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ただ虚ろなもののように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "ねえ私を玩具のように",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "またもっと遊ぶのね",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "氷のように冷たく",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私を傷つけても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "もう何も残らないから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "離れゆく心地になりながら",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "儚く舞い咲き乱れ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "失うことを背負って",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "曖昧の宇宙の霧で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "静かな誰もいない部屋で",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "絡まる赤い糸",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "不変的なこの傾き",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "私の心何を望んでいるの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "微睡む中で微かな痛み",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "繋がれた羽 白く照らし 自由へと誘うの",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "全ての答えを求めて 全て失くしても",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "千切られた羽根に目を背け",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "同じ夜に見えた",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "美しい花のような心のままでと",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "未来は届くくらい",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "恋は散ってしまうから",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "狭い結晶を抜けた時",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "光ったあの場所へ",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "羽ばたくはどこまでも",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
         }
       ]
     ]
