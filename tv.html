@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="tv.css?v=4.2.1">
+  <link rel="stylesheet" href="tv.css?v=4.4.0">
 </head>
 <body class="theme-oled-dark layout-split">
   <div id="tv-app" class="tv-app-container">
@@ -117,6 +117,10 @@
             <button id="tv-book-mix2000" class="tv-book-btn tv-book-m2k" data-book="mix2000" tabindex="0">
               <span class="book-name">🎧 Mix 2000</span>
               <span class="book-count" id="tv-count-m2k">37</span>
+            </button>
+            <button id="tv-book-favoritos" class="tv-book-btn tv-book-fav" data-book="favoritos" tabindex="0">
+              <span class="book-name">💜 Favoritos</span>
+              <span class="book-count" id="tv-count-fav">258</span>
             </button>
           </div>
 
@@ -488,12 +492,13 @@
     </div>
   </div>
 
-  <script src="cancionero_db.js?v=4.3.23"></script>
-  <script src="playlist_db.js?v=4.3.0"></script>
-  <script src="reggaeton_db.js?v=4.3.24"></script>
-  <script src="faltantes_db.js?v=4.3.25"></script>
-  <script src="mix2000_db.js?v=4.3.19"></script>
-  <script src="karaoke_db.js?v=4.3.25"></script>
+  <script src="cancionero_db.js?v=4.4.0"></script>
+  <script src="playlist_db.js?v=4.4.0"></script>
+  <script src="reggaeton_db.js?v=4.4.0"></script>
+  <script src="faltantes_db.js?v=4.4.0"></script>
+  <script src="mix2000_db.js?v=4.4.0"></script>
+  <script src="favoritos_db.js?v=4.4.0"></script>
+  <script src="karaoke_db.js?v=4.4.0"></script>
   <script src="songsterr_db.js?v=4.3.0"></script>
   <script src="jszip.min.js?v=4.3.0"></script>
   <script src="pdf.min.js?v=4.3.0"></script>
@@ -508,7 +513,7 @@
   <!-- Motor de Tabs / Partitura Horizontal 6 Cuerdas (AlphaTab + Songsterr) -->
   <script src="scoreSplitEngine.js?v=4.3.0"></script>
   <!-- Lógica y Controlador TV Universal Smart TV (LG, Samsung, Android, Sony, Hisense) -->
-  <script src="tv.js?v=4.3.0"></script>
+  <script src="tv.js?v=4.4.0"></script>
   <!-- YouTube IFrame API -->
   <script src="https://www.youtube.com/iframe_api" async defer></script>
 </body>

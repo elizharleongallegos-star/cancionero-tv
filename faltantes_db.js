@@ -1,4 +1,6 @@
 // Base de datos de Canciones Faltantes SSoT
+// Auto-generado con 149 canciones intercaladas y 47 versiones traducidas
+// Páginas de PDF auditadas y calzadas al 100% con faltantes.pdf
 window.STANDALONE_FALTANTES = [
   {
     "id": "arpaviejas_siempre_caminare_solo",
@@ -1213,28 +1215,28 @@ window.STANDALONE_FALTANTES = [
     ],
     "totalPages": 1,
     "matched": true,
-    "youtube": "https://www.youtube.com/watch?v=4vAOzWvDN7I",
-    "youtubeTitle": "Piperrak - Ke le voy a hacer",
+    "youtube": "https://www.youtube.com/watch?v=hY5efdhcNew",
+    "youtubeTitle": "Ke Le Voy a Hacer",
     "youtubeVersions": [
       {
-        "id": "4vAOzWvDN7I",
+        "id": "hY5efdhcNew",
         "index": 197,
         "playlistIndex": 197,
-        "title": "Piperrak - Ke le voy a hacer",
+        "title": "Ke Le Voy a Hacer",
         "author": "Axel Perez",
         "channel": "Axel Perez",
-        "url": "https://www.youtube.com/watch?v=4vAOzWvDN7I",
+        "url": "https://www.youtube.com/watch?v=hY5efdhcNew",
         "isAvailable": true
       }
     ],
     "matchedVideo": {
-      "id": "4vAOzWvDN7I",
+      "id": "hY5efdhcNew",
       "index": 197,
       "playlistIndex": 902,
-      "title": "Piperrak - Ke le voy a hacer",
+      "title": "Ke Le Voy a Hacer",
       "author": "Axel Perez",
       "channel": "Axel Perez",
-      "url": "https://www.youtube.com/watch?v=4vAOzWvDN7I",
+      "url": "https://www.youtube.com/watch?v=hY5efdhcNew",
       "isAvailable": true
     },
     "book": "faltantes",
@@ -15853,28 +15855,28 @@ window.STANDALONE_FALTANTES = [
     ],
     "totalPages": 1,
     "matched": true,
-    "youtube": "https://www.youtube.com/watch?v=xGuDuYrYgqg",
-    "youtubeTitle": "Extremoduro - La vieja (Directo, 2002)",
+    "youtube": "https://www.youtube.com/watch?v=M4LaEzRdhN0",
+    "youtubeTitle": "Extremoduro - La vieja (Canción sórdida)",
     "youtubeVersions": [
       {
-        "id": "xGuDuYrYgqg",
+        "id": "M4LaEzRdhN0",
         "index": 515,
         "playlistIndex": 515,
-        "title": "Extremoduro - La vieja (Directo, 2002)",
+        "title": "Extremoduro - La vieja (Canción sórdida)",
         "author": "Warner Music Spain Archivos",
         "channel": "Warner Music Spain Archivos",
-        "url": "https://www.youtube.com/watch?v=xGuDuYrYgqg",
+        "url": "https://www.youtube.com/watch?v=M4LaEzRdhN0",
         "isAvailable": true
       }
     ],
     "matchedVideo": {
-      "id": "xGuDuYrYgqg",
+      "id": "M4LaEzRdhN0",
       "index": 515,
       "playlistIndex": 878,
-      "title": "Extremoduro - La vieja (Directo, 2002)",
+      "title": "Extremoduro - La vieja (Canción sórdida)",
       "author": "Warner Music Spain Archivos",
       "channel": "Warner Music Spain Archivos",
-      "url": "https://www.youtube.com/watch?v=xGuDuYrYgqg",
+      "url": "https://www.youtube.com/watch?v=M4LaEzRdhN0",
       "isAvailable": true
     },
     "book": "faltantes",
@@ -99693,13 +99695,139 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
+          "text": "[Puente]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Going too fast, trying to bury things from the past,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But you are the anchor holding the line.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Don't fade away, just say you're mine,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Holding you in love, stay another day!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Don't fade away, don't fade away!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Touch me, hold me, don't fade away!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "You take us apart, but you'll always live in the beat of my heart,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hold on to the feeling, hold on to the goal!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Don't let the fire, beginning to grow,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Hide in the past where we used to go!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "[Coro Final]",
+          "lineType": "header",
+          "red": false,
+          "bold": true
+        },
+        {
+          "text": "Don't fade away like smoke in the air,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Leaving me caught in a lonely despair.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "The silence is calling, it's easy to tell,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Everything's fading - I'm under your spell.",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "But I'll be the shelter, the roof from the rain,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Don't fade away, don't leave me in pain!",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "",
+          "lineType": "empty",
+          "red": false,
+          "bold": false
+        },
+        {
           "text": "[Outro]",
           "lineType": "header",
           "red": false,
           "bold": true
         },
         {
-          "text": "Don't fade away, give it one more try!",
+          "text": "Hold me, love can stay another day,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Don't fade away, touch me, promise you will stay!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -99711,7 +99839,13 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "Don't fade away, don't fade away!",
+          "text": "Love can stay another day,",
+          "lineType": "lyrics",
+          "red": false,
+          "bold": false
+        },
+        {
+          "text": "Touch me, promise you will stay!",
           "lineType": "lyrics",
           "red": false,
           "bold": false
@@ -110004,3 +110138,6 @@ window.STANDALONE_FALTANTES = [
     ]
   }
 ];
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = window.STANDALONE_FALTANTES;
+}
