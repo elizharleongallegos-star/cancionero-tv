@@ -27,6 +27,19 @@
     onStateChange: null
   };
 
+  const DEFAULT_FIREBASE_CONFIG = {
+    apiKey: "AIzaSyB6dBLSolqDmZvrrzv7lK55BOjhNg0moF0",
+    authDomain: "cancionero-movil.firebaseapp.com",
+    projectId: "cancionero-movil",
+    storageBucket: "cancionero-movil.firebasestorage.app",
+    messagingSenderId: "577842464807",
+    appId: "1:577842464807:web:9ba40f15ae9ceccd486602",
+    measurementId: "G-HTNY787LZB"
+  };
+  if (!window.CANCIONERO_FIREBASE_CONFIG || !window.CANCIONERO_FIREBASE_CONFIG.apiKey) {
+    window.CANCIONERO_FIREBASE_CONFIG = DEFAULT_FIREBASE_CONFIG;
+  }
+
   function getFirebaseConfig() {
     if (window.CANCIONERO_FIREBASE_CONFIG && window.CANCIONERO_FIREBASE_CONFIG.apiKey) {
       return window.CANCIONERO_FIREBASE_CONFIG;
@@ -38,7 +51,7 @@
         if (parsed && parsed.apiKey && parsed.projectId) return parsed;
       }
     } catch (_) {}
-    return null;
+    return DEFAULT_FIREBASE_CONFIG;
   }
 
   function saveFirebaseConfig(cfgObj) {

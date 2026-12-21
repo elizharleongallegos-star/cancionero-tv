@@ -107,6 +107,7 @@
     activeTrackIdx: 0,
     currentSong: null,
     currentScoreMode: null, // 'customGp' | 'realGp' | 'asciiRiff' | 'empty'
+    allowAiDraftForSongId: null, // solo muestra meta.at si el usuario pulsa "Ver borrador IA"
     currentBaseOnsetSec: 0,
     currentTempoScale: 1.0,
     currentLoopRiff: false,
@@ -257,8 +258,9 @@
     if (!atObj || !Array.isArray(atObj.u) || !Array.isArray(atObj.seq) || atObj.seq.length === 0) return null;
     const tnArr = Array.isArray(atObj.tn) && atObj.tn.length === 6 ? atObj.tn : [64, 59, 55, 50, 45, 40];
     const tuningStr = tnArr.map(midiNumToAlphaPitch).join(' ');
+    const bpm = Math.max(40, Math.min(260, Math.round(Number(atObj.b) || 120)));
     const bars = atObj.seq.map(idx => atObj.u[idx] || 'r.1');
-    return `\\tempo 120\n\\tuning ${tuningStr}\n.\n${bars.join(' | ')}`;
+    return `\\tempo ${bpm}\n\\tuning ${tuningStr}\n.\n${bars.join(' | ')}`;
   }
 
   function getSongScoreInfo(song) {
@@ -278,8 +280,10 @@
     const searchPattern = encodeURIComponent(`${song.artist || ''} ${song.title || ''}`.trim());
     const songsterrSearchUrl = `https://www.songsterr.com/?pattern=${searchPattern}`;
 
-    const hasLocalRealTab = hasCustom || hasLiveEditorTab || hasRealGp || hasAsciiRiff || hasAudioTab;
-    const hasAnyRealTab = hasLocalRealTab || !!songsterrUrl;
+    const allowAiDraft = mgr.allowAiDraftForSongId === song.id;
+    const hasStrictRealLocalTab = hasCustom || hasLiveEditorTab || hasRealGp || hasAsciiRiff;
+    const hasLocalRealTab = hasStrictRealLocalTab || (allowAiDraft && hasAudioTab);
+    const hasAnyRealTab = hasStrictRealLocalTab || !!songsterrUrl;
 
     const gpOffsetSec = (meta && meta.gpOffsetSec != null)
       ? Number(meta.gpOffsetSec) || 0
@@ -291,6 +295,8 @@
     return {
       hasAnyRealTab,
       hasLocalRealTab,
+      hasStrictRealLocalTab,
+      allowAiDraft,
       hasCustom,
       customSongKey: mgr.customGpIndexSet.has(song.id) ? song.id : sidKey,
       hasLiveEditorTab,
@@ -475,13 +481,36 @@
 
     if (mode === 'empty') {
       if (badge) {
-        badge.innerHTML = '<span style="color:#ff4d6d; font-weight:900; letter-spacing:0.2px;">⚠️ Sin Tab</span>';
+        badge.innerHTML = info && info.songsterrUrl
+          ? '<span style="color:#38bdf8; font-weight:800;">🌐 Tab Oficial en Songsterr</span>'
+          : '<span style="color:#fbbf24; font-weight:800;">⚠️ Sin Tablatura Local Real</span>';
       }
       if (readout) readout.textContent = '';
       if (sel) sel.style.display = 'none';
       if (btnTrackCycle) btnTrackCycle.style.display = 'none';
       if (btnStave) btnStave.style.display = 'none';
-      if (banner) banner.style.display = 'none';
+      if (banner) {
+        const songsterrBtn = info && info.songsterrUrl
+          ? `<button type="button" class="score-empty-btn" id="btn-empty-open-songsterr">🌐 Abrir Songsterr Real</button>`
+          : `<button type="button" class="score-empty-btn" id="btn-empty-open-songsterr">🔎 Buscar en Songsterr</button>`;
+        const aiBtn = info && info.hasAudioTab
+          ? `<button type="button" class="score-empty-btn btn-ai-draft" id="btn-empty-show-ai-draft">🤖 Ver borrador IA</button>`
+          : '';
+        banner.innerHTML = `<div class="score-empty-real-card"><div>No hay archivo Guitar Pro / ASCII real integrado para esta canción.</div><div class="score-empty-actions">${songsterrBtn}<button type="button" class="score-empty-btn" id="btn-empty-import-gp">🎸 Cargar .gp</button>${aiBtn}</div></div>`;
+        banner.style.display = 'block';
+        const bSt = banner.querySelector('#btn-empty-open-songsterr');
+        if (bSt) bSt.onclick = () => openExternalSongsterr(mgr.currentSong, info);
+        const bGp = banner.querySelector('#btn-empty-import-gp');
+        if (bGp) bGp.onclick = () => promptGpImport(mgr.currentSong);
+        const bAi = banner.querySelector('#btn-empty-show-ai-draft');
+        if (bAi) bAi.onclick = () => {
+          if (!mgr.currentSong) return;
+          mgr.allowAiDraftForSongId = mgr.currentSong.id;
+          mgr.lastLoadedKey = '';
+          const refreshed = getSongScoreInfo(mgr.currentSong);
+          if (refreshed) openRealAlphaTab(mgr.currentSong, refreshed);
+        };
+      }
       if (scroller) scroller.style.display = 'none';
       if (panel) {
         panel.style.height = 'auto';
@@ -515,7 +544,6 @@
     panel.style.display = 'flex';
     configureToolbarForMode('empty', info);
     if (surface) surface.style.visibility = 'hidden';
-    if (banner) banner.style.display = 'none';
     if (scroller) scroller.style.display = 'none';
     updateToggleButtonForSong(song);
   }
@@ -1050,15 +1078,15 @@
       return;
     }
 
-    // 5. Tablatura 6 Cuerdas Completa transcrita desde Audio YT (922 canciones, compás exacto 2.0s)
-    if (info.hasAudioTab && info.audioTex) {
+    // 5. Borrador IA (solo si el usuario lo activó explícitamente con "Ver borrador IA")
+    if (info.allowAiDraft && info.hasAudioTab && info.audioTex) {
       mgr.currentScoreMode = 'audioTab';
       mgr.currentBaseOnsetSec = 0;
       mgr.currentTempoScale = 1.0;
       mgr.currentLoopRiff = false;
       mgr.activeTrackIdx = 0;
       const loadKey = `audiotab:${song.id}:${info.audioTex.length}`;
-      if (badge) badge.textContent = '🎸 Tab (Audio YT)';
+      if (badge) badge.textContent = '🤖 Borrador IA';
       if (mgr.lastLoadedKey !== loadKey) {
         mgr.lastLoadedKey = loadKey;
         mgr.renderedTimeline = null;
@@ -1119,6 +1147,7 @@
     mgr.currentSong = song;
     mgr.offsetSec = 0;
     mgr.lastLoadedKey = '';
+    mgr.allowAiDraftForSongId = null;
     mgr.forcedModeForCurrentSong = null;
     mgr.userTouchHoldUntil = 0;
     updateToggleButtonForSong(song);

@@ -752,7 +752,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_02",
@@ -1485,7 +1486,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_03",
@@ -2505,7 +2507,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_05",
@@ -3333,7 +3336,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_06",
@@ -3999,7 +4003,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_07",
@@ -4660,7 +4665,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_08",
@@ -5368,7 +5374,8 @@ window.STANDALONE_MIX2000 = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_09",
@@ -5884,7 +5891,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_10",
@@ -6382,7 +6390,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_11",
@@ -6815,7 +6824,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_12",
@@ -7379,7 +7389,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_15",
@@ -8045,7 +8056,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_16",
@@ -8579,7 +8591,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_19",
@@ -9125,7 +9138,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_24",
@@ -9696,7 +9710,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_27",
@@ -10128,7 +10143,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_31",
@@ -10578,7 +10594,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_37",
@@ -11106,7 +11123,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_41",
@@ -11526,7 +11544,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_47",
@@ -12320,7 +12339,8 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "m2k_49",
@@ -12609,6 +12629,7 @@ window.STANDALONE_MIX2000 = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   }
 ];

@@ -410,7 +410,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_002",
@@ -788,7 +789,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "fav_003",
@@ -925,7 +927,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "fav_004",
@@ -1512,7 +1515,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_005",
@@ -2099,7 +2103,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_006",
@@ -2478,7 +2483,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_007",
@@ -2969,7 +2975,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_008",
@@ -3444,7 +3451,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_009",
@@ -4479,7 +4487,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_010",
@@ -4938,7 +4947,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_011",
@@ -5437,7 +5447,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_012",
@@ -5968,7 +5979,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_013",
@@ -7590,7 +7602,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_014",
@@ -7929,7 +7942,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_015",
@@ -8420,7 +8434,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_016",
@@ -8679,7 +8694,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_017",
@@ -9130,7 +9146,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_018",
@@ -9637,7 +9654,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_019",
@@ -10009,7 +10027,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_020",
@@ -10204,7 +10223,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_021",
@@ -10447,7 +10467,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_022",
@@ -10730,7 +10751,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_023",
@@ -11125,7 +11147,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_024",
@@ -13712,7 +13735,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_025",
@@ -14427,7 +14451,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_026",
@@ -14950,7 +14975,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_027",
@@ -15409,7 +15435,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_028",
@@ -15710,7 +15737,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "fav_029",
@@ -16161,7 +16189,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_030",
@@ -16439,7 +16468,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_031",
@@ -16698,7 +16728,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_032",
@@ -17094,7 +17125,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_033",
@@ -17545,7 +17577,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_034",
@@ -18272,7 +18305,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_035",
@@ -18563,7 +18597,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_036",
@@ -18918,7 +18953,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_037",
@@ -19599,7 +19635,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_038",
@@ -20733,7 +20770,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_039",
@@ -21232,7 +21270,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_040",
@@ -21533,7 +21572,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_041",
@@ -22296,7 +22336,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_042",
@@ -22787,7 +22828,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_043",
@@ -23254,7 +23296,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_044",
@@ -23889,7 +23932,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_045",
@@ -24484,7 +24528,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_046",
@@ -24879,7 +24924,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_047",
@@ -25291,7 +25337,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_048",
@@ -25985,7 +26032,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_049",
@@ -26942,7 +26990,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_050",
@@ -27751,7 +27800,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_051",
@@ -28354,7 +28404,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_052",
@@ -28848,7 +28899,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_053",
@@ -29855,7 +29907,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_054",
@@ -30282,7 +30335,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_055",
@@ -30837,7 +30891,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_056",
@@ -31344,7 +31399,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_057",
@@ -31667,7 +31723,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_058",
@@ -32063,7 +32120,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_059",
@@ -32378,7 +32436,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_060",
@@ -32749,7 +32808,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_061",
@@ -33352,7 +33412,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_062",
@@ -33723,7 +33784,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_063",
@@ -34030,7 +34092,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_064",
@@ -34498,7 +34561,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_065",
@@ -34958,7 +35022,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_066",
@@ -35441,7 +35506,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_067",
@@ -36181,7 +36247,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_068",
@@ -36682,7 +36749,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_069",
@@ -37037,7 +37105,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_070",
@@ -37382,7 +37451,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_071",
@@ -38147,7 +38217,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_072",
@@ -38742,7 +38813,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_073",
@@ -39828,7 +39900,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_074",
@@ -40218,7 +40291,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_075",
@@ -40789,7 +40863,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_076",
@@ -41032,7 +41107,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_077",
@@ -41598,7 +41674,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_078",
@@ -42089,7 +42166,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_079",
@@ -43310,7 +43388,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_080",
@@ -43681,7 +43760,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_081",
@@ -44914,7 +44994,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_082",
@@ -45397,7 +45478,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_083",
@@ -45993,7 +46075,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_084",
@@ -46494,7 +46577,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_085",
@@ -46857,7 +46941,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_086",
@@ -47276,7 +47361,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_087",
@@ -47655,7 +47741,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_088",
@@ -48275,7 +48362,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_089",
@@ -48654,7 +48742,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_090",
@@ -49170,7 +49259,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_091",
@@ -49335,7 +49425,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_092",
@@ -50013,7 +50104,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_093",
@@ -50373,7 +50465,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_094",
@@ -50730,7 +50823,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_095",
@@ -51043,7 +51137,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "header"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_096",
@@ -51515,7 +51610,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_097",
@@ -52046,7 +52142,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_098",
@@ -52594,7 +52691,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_099",
@@ -53302,7 +53400,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_100",
@@ -53730,7 +53829,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_101",
@@ -54189,7 +54289,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_102",
@@ -54600,7 +54701,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_103",
@@ -55051,7 +55153,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_104",
@@ -55582,7 +55685,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_105",
@@ -55985,7 +56089,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_106",
@@ -56484,7 +56589,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_107",
@@ -56975,7 +57081,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_108",
@@ -57338,7 +57445,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_109",
@@ -57621,7 +57729,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_110",
@@ -57904,7 +58013,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_111",
@@ -58219,7 +58329,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_112",
@@ -58794,7 +58905,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_113",
@@ -59181,7 +59293,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_114",
@@ -59504,7 +59617,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_115",
@@ -59923,7 +60037,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_116",
@@ -60182,7 +60297,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_117",
@@ -60537,7 +60653,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_118",
@@ -61445,7 +61562,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_119",
@@ -61784,7 +61902,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_120",
@@ -62936,7 +63055,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_121",
@@ -63347,7 +63467,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_122",
@@ -63557,7 +63678,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_123",
@@ -63896,7 +64018,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_124",
@@ -64664,7 +64787,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_125",
@@ -65043,7 +65167,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_126",
@@ -65446,7 +65571,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_127",
@@ -65873,7 +65999,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_128",
@@ -66228,7 +66355,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_129",
@@ -66467,7 +66595,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_130",
@@ -66729,7 +66858,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_131",
@@ -66994,7 +67124,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_132",
@@ -67327,7 +67458,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_133",
@@ -67772,7 +67904,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_134",
@@ -68662,7 +68795,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_135",
@@ -69792,7 +69926,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_136",
@@ -70164,7 +70299,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_137",
@@ -70560,7 +70696,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_138",
@@ -70745,7 +70882,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_139",
@@ -71060,7 +71198,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_140",
@@ -71793,7 +71932,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_141",
@@ -72172,7 +72312,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_142",
@@ -74049,7 +74190,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_143",
@@ -74563,7 +74705,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_144",
@@ -74966,7 +75109,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_145",
@@ -75281,7 +75425,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_146",
@@ -75574,7 +75719,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_147",
@@ -76017,7 +76163,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_148",
@@ -76244,7 +76391,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_149",
@@ -76543,7 +76691,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_150",
@@ -76850,7 +76999,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_151",
@@ -77085,7 +77235,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_152",
@@ -77488,7 +77639,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_153",
@@ -77780,7 +77932,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_154",
@@ -78399,7 +78552,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_155",
@@ -78939,7 +79093,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_156",
@@ -79308,7 +79463,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_157",
@@ -79553,7 +79709,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_158",
@@ -81109,7 +81266,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_159",
@@ -81576,7 +81734,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_160",
@@ -82844,7 +83003,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_161",
@@ -83138,7 +83298,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_162",
@@ -84038,7 +84199,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_163",
@@ -84352,7 +84514,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_164",
@@ -84811,7 +84974,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_165",
@@ -85146,7 +85310,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_166",
@@ -85899,7 +86064,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_167",
@@ -86542,7 +86708,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_168",
@@ -86884,7 +87051,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "fav_169",
@@ -87552,7 +87720,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_170",
@@ -87899,7 +88068,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_171",
@@ -88358,7 +88528,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_172",
@@ -88809,7 +88980,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_173",
@@ -89236,7 +89408,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_174",
@@ -89663,7 +89836,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_175",
@@ -90074,7 +90248,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_176",
@@ -91288,7 +91463,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_177",
@@ -92188,7 +92364,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_178",
@@ -93164,7 +93341,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_179",
@@ -93616,7 +93794,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_180",
@@ -94099,7 +94278,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_181",
@@ -94462,7 +94642,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_182",
@@ -95273,7 +95454,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_183",
@@ -95586,7 +95768,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "fav_184",
@@ -95831,7 +96014,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "fav_185",
@@ -97114,7 +97298,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_186",
@@ -97421,7 +97606,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_187",
@@ -97915,7 +98101,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_188",
@@ -98378,7 +98565,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_189",
@@ -99158,7 +99346,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_190",
@@ -99601,7 +99790,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_191",
@@ -99866,7 +100056,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_192",
@@ -100245,7 +100436,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_193",
@@ -101503,7 +101695,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_194",
@@ -102011,7 +102204,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_195",
@@ -102390,7 +102584,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_196",
@@ -102953,7 +103148,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_197",
@@ -103771,7 +103967,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_198",
@@ -104175,7 +104372,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_199",
@@ -104944,7 +105142,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_200",
@@ -105520,7 +105719,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_201",
@@ -106394,7 +106594,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_202",
@@ -106725,7 +106926,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_203",
@@ -107513,7 +107715,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_204",
@@ -107996,7 +108199,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_205",
@@ -108366,7 +108570,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_206",
@@ -110138,7 +110343,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_207",
@@ -110667,7 +110873,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_208",
@@ -111998,7 +112205,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_209",
@@ -112457,7 +112665,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_210",
@@ -112714,7 +112923,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_211",
@@ -113221,7 +113431,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_212",
@@ -113648,7 +113859,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_213",
@@ -114052,7 +114264,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_214",
@@ -114487,7 +114700,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_215",
@@ -115178,7 +115392,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_216",
@@ -115701,7 +115916,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_217",
@@ -116730,7 +116946,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_218",
@@ -117093,7 +117310,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_219",
@@ -117440,7 +117658,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_220",
@@ -117883,7 +118102,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_221",
@@ -118294,7 +118514,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "fav_222",
@@ -118529,7 +118750,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_223",
@@ -118884,7 +119106,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_224",
@@ -119479,7 +119702,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_225",
@@ -119704,7 +119928,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "fav_226",
@@ -119885,7 +120110,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "fav_227",
@@ -121028,7 +121254,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_228",
@@ -121324,7 +121551,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_229",
@@ -121591,7 +121819,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_230",
@@ -122892,7 +123121,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_231",
@@ -123347,7 +123577,8 @@ window.STANDALONE_FAVORITOS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_232",
@@ -123750,7 +123981,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_233",
@@ -124298,7 +124530,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_234",
@@ -125024,7 +125257,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_235",
@@ -125388,7 +125622,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_236",
@@ -125818,7 +126053,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fav_237",
@@ -126240,7 +126476,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_238",
@@ -126561,7 +126798,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_239",
@@ -126828,7 +127066,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_240",
@@ -127031,7 +127270,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_241",
@@ -127306,7 +127546,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_242",
@@ -127629,7 +127870,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_243",
@@ -127854,7 +128096,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_244",
@@ -128354,7 +128597,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_245",
@@ -129117,7 +129361,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_246",
@@ -129808,7 +130053,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_247",
@@ -130275,7 +130521,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_248",
@@ -130614,7 +130861,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_249",
@@ -130881,7 +131129,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_250",
@@ -131276,7 +131525,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_251",
@@ -131791,7 +132041,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_252",
@@ -132290,7 +132541,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_253",
@@ -132885,7 +133137,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_254",
@@ -133384,7 +133637,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_255",
@@ -133659,7 +133913,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_256",
@@ -133990,7 +134245,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_257",
@@ -134337,7 +134593,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_258",
@@ -135077,7 +135334,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_259",
@@ -135752,7 +136010,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_260",
@@ -137021,7 +137280,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_261",
@@ -137246,7 +137506,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fav_262",
@@ -137593,7 +137854,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_263",
@@ -137916,7 +138178,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_264",
@@ -138159,7 +138422,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_265",
@@ -138658,7 +138922,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_266",
@@ -138997,7 +139262,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_267",
@@ -139368,7 +139634,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_268",
@@ -139699,7 +139966,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "fav_269",
@@ -140126,7 +140394,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_270",
@@ -140561,7 +140830,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_271",
@@ -141028,7 +141298,8 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "fav_272",
@@ -141567,7 +141838,9 @@ window.STANDALONE_FAVORITOS = [
           "lineType": "lyrics"
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = window.STANDALONE_FAVORITOS; }
+

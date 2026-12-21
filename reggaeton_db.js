@@ -464,7 +464,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "calle_13_muerte_en_hawaii",
@@ -979,7 +980,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "calle_13_no_hay_nadie_como_tu",
@@ -1602,7 +1604,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "calle_13_atrevete_te_te",
@@ -2219,7 +2222,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_cuando_volveras",
@@ -2602,7 +2606,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_dile_al_amor",
@@ -2967,7 +2972,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_el_perdedor",
@@ -3452,7 +3458,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_obsesion",
@@ -3961,7 +3968,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_la_boda",
@@ -4613,7 +4621,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_los_infieles",
@@ -5238,7 +5247,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_el_malo",
@@ -5663,7 +5673,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_todavia_me_amas",
@@ -5992,7 +6003,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_su_veneno",
@@ -6485,7 +6497,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_por_un_segundo",
@@ -6922,7 +6935,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_ensename_a_olvidar",
@@ -7499,7 +7513,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "aventura_amor_de_madre",
@@ -7882,7 +7897,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "don_omar_aventura_ella_y_yo",
@@ -8523,7 +8539,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tony_dize_ken_y_doctorado",
@@ -9020,7 +9037,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_cuando_te_enamores",
@@ -9517,7 +9535,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_cuerpo_sensual",
@@ -9978,7 +9997,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_dime",
@@ -10379,7 +10399,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_igual_que_ayer",
@@ -10672,7 +10693,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_mas",
@@ -11067,7 +11089,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_forever",
@@ -11390,7 +11413,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_me_matas",
@@ -11773,7 +11797,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_mis_dias_sin_ti",
@@ -12150,7 +12175,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_no_tengo_nada",
@@ -12602,7 +12628,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_noche_de_dos",
@@ -12955,7 +12982,8 @@ window.STANDALONE_REGGAETON = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_quizas",
@@ -13526,7 +13554,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_nuestro_amor_se_acaba",
@@ -13957,7 +13986,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_si_la_ves",
@@ -14268,7 +14298,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_si_tu_me_amaras",
@@ -14603,7 +14634,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_te_vas",
@@ -14974,7 +15006,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_ton_ton_ton",
@@ -15501,7 +15534,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_tuve_un_sueno",
@@ -15944,7 +15978,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_y_tu_no_estas",
@@ -16381,7 +16416,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_dame_lo_que_quiero",
@@ -16908,7 +16944,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_yo_te_ame_en_mis_suenos",
@@ -17597,7 +17634,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_quiero_conocerte",
@@ -18082,7 +18120,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_yo_te_motive",
@@ -18339,7 +18378,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_dime_que_sera",
@@ -18752,7 +18792,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_down",
@@ -19171,7 +19212,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "rakim_y_ken_y_un_sueno",
@@ -19446,7 +19488,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tito_el_bambino_fans",
@@ -20045,7 +20088,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tito_el_bambino_en_la_disco",
@@ -20610,7 +20654,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tito_el_bambino_mata",
@@ -21233,7 +21278,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tito_el_bambino_sol_playa_y_arena",
@@ -21592,7 +21638,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "tito_el_bambino_mi_cama_huele_a_ti",
@@ -22149,7 +22196,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_historia_de_amor",
@@ -22430,7 +22478,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_mi_fanatica",
@@ -22945,7 +22994,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_algo_musical",
@@ -23406,7 +23456,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_bonita",
@@ -23777,7 +23828,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_contigo_quiero_amores",
@@ -24268,7 +24320,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_guaya",
@@ -24759,7 +24812,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_hace_mucho_tiempo",
@@ -25172,7 +25226,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_me_prefiere_a_mi",
@@ -25555,7 +25610,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_nada_va_a_pasar",
@@ -26136,7 +26192,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_no_se_si_fue",
@@ -26627,7 +26684,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_pa_que_la_pases_bien",
@@ -27028,7 +27086,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_daddy_pasion",
@@ -27483,7 +27542,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_por_amar_a_ciegas",
@@ -28004,7 +28064,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_para_que_volver",
@@ -28455,7 +28516,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_ganas_de_ti",
@@ -28820,7 +28882,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_si",
@@ -29299,7 +29362,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_pienso_en_ti",
@@ -29748,7 +29812,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_manantial",
@@ -30083,7 +30148,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "arcangel_quimica_sustancia",
@@ -30646,7 +30712,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "arcangel_ella_me_enloquece_bailando",
@@ -31119,7 +31186,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "arcangel_aparentemente",
@@ -31676,7 +31744,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_regalame_una_noche",
@@ -32071,7 +32140,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_junto_al_amanecer",
@@ -32445,7 +32515,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_actua",
@@ -32918,7 +32989,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_sexo_sudor_y_calor",
@@ -33505,7 +33577,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_la_pregunta",
@@ -33912,7 +33985,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_tu_aroma",
@@ -34415,7 +34489,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "j_alvarez_el_amante",
@@ -34822,7 +34897,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_ulala",
@@ -35235,7 +35311,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_nena_fichu",
@@ -35612,7 +35689,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_web_cam",
@@ -36067,7 +36145,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_hola_beba",
@@ -36447,7 +36526,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_buena_vibra",
@@ -36884,7 +36964,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_es_hora",
@@ -37309,7 +37390,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_hoy",
@@ -37919,7 +38001,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_cositas_que_haciamos",
@@ -38422,7 +38505,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "farruko_fantasias",
@@ -38859,7 +38943,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jadiel_el_incomparable_me_lleva",
@@ -39278,7 +39363,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jadiel_el_incomparable_fashion_girl",
@@ -39817,7 +39903,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "zion_y_lennox_zun_dada",
@@ -40296,7 +40383,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "bad_bunny_ojitos_lindos",
@@ -40787,7 +40875,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "paloma_mami_not_steady",
@@ -41254,7 +41343,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "paloma_mami_no_te_enamores_de_mi",
@@ -41679,7 +41769,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "nova_jory_bien_loco",
@@ -42086,7 +42177,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "nova_jory_aprovecha",
@@ -42609,7 +42701,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "angel_y_khriz_seras_mia",
@@ -43046,7 +43139,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "plan_b_automovil",
@@ -43625,7 +43719,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_se_preparo",
@@ -44134,7 +44229,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_siguelo_bailando",
@@ -44637,7 +44733,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_el_farsante",
@@ -45128,7 +45225,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_criminal",
@@ -45565,7 +45663,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_hey_mor",
@@ -46044,7 +46143,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_despeinada",
@@ -46541,7 +46641,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_caramelo",
@@ -47038,7 +47139,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_vaina_loca",
@@ -47475,7 +47577,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_baila_baila",
@@ -47939,7 +48042,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "ozuna_del_mar",
@@ -48484,7 +48588,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "baby_rasta_y_gringo_la_la_la",
@@ -49029,7 +49134,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "baby_rasta_y_gringo_na_na_na_na_na",
@@ -49597,7 +49703,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "baby_rasta_y_gringo_ella_se_contradice",
@@ -50238,7 +50345,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "baby_rasta_y_gringo_amor_de_lejos",
@@ -50698,7 +50806,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_nadie_como_yo",
@@ -51183,7 +51292,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_loco",
@@ -51662,7 +51772,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_loquita",
@@ -52171,7 +52282,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "jowell_y_randy_no_te_veo",
@@ -52782,7 +52894,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_siguelo_bailando_solita",
@@ -53189,7 +53302,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_sin_compromiso",
@@ -53734,7 +53848,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_solo_por_ti",
@@ -54117,7 +54232,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_mi_dama_de_colombia",
@@ -54634,7 +54750,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_fuera_del_planeta",
@@ -55179,7 +55296,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "jowell_y_randy_daddy_yankee_bailando_fue",
@@ -55940,7 +56058,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_salgo_pa_la_calle",
@@ -56563,7 +56682,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_el_ritmo_no_perdona",
@@ -57078,7 +57198,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_ella_me_levanto",
@@ -57701,7 +57822,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_llamada_de_emergencia",
@@ -58138,7 +58260,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_que_tengo_que_hacer",
@@ -58677,7 +58800,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_infinito",
@@ -59294,7 +59418,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_dura",
@@ -59767,7 +59892,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_con_calma",
@@ -60343,7 +60469,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_lo_que_paso_paso",
@@ -60699,7 +60826,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_ozuna_la_rompe_corazones",
@@ -61137,7 +61265,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_limbo",
@@ -61666,7 +61795,8 @@ window.STANDALONE_REGGAETON = [
       ]
     ],
     "_editorReadyTabText": "******************************************************\n******************************************************\n******************************************************\n******************************************************",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_sigueme_y_te_sigo",
@@ -62283,7 +62413,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_lovumba",
@@ -62798,7 +62929,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_ven_conmigo",
@@ -63427,7 +63559,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_la_despedida",
@@ -63840,7 +63973,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_china",
@@ -64439,7 +64573,8 @@ window.STANDALONE_REGGAETON = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "daddy_yankee_wisin_y_yandel_si_supieras",
@@ -64918,7 +65053,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_sexo_seguro",
@@ -65517,7 +65653,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_abusadora",
@@ -66092,7 +66229,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_aprovechalo",
@@ -66397,7 +66535,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_descara",
@@ -67201,7 +67340,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_besos_mojados",
@@ -67746,7 +67886,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_te_deseo",
@@ -68201,7 +68342,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_tu_olor",
@@ -68686,7 +68828,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_estoy_enamorado",
@@ -69153,7 +69296,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_me_estas_tentando",
@@ -69710,7 +69854,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_sexy_movimiento",
@@ -70303,7 +70448,8 @@ window.STANDALONE_REGGAETON = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_noche_de_sexo",
@@ -70608,7 +70754,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_el_telefono",
@@ -71129,7 +71276,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_te_hice_mujer",
@@ -71656,7 +71804,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_tus_sabanas",
@@ -72189,7 +72338,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_tu_vives_en_mi",
@@ -72698,7 +72848,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_te_siento",
@@ -73291,7 +73442,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_imaginate",
@@ -73884,7 +74036,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_emociones",
@@ -74303,7 +74456,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_imaginate_154",
@@ -74860,7 +75014,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "wisin_y_yandel_nadie_como_tu",
@@ -75513,7 +75668,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "chayan_torero",
@@ -76044,7 +76200,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "la_mosca_para_no_verte_mas",
@@ -76473,7 +76630,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "31_minutos_arwrarwrirwrarwro",
@@ -76784,7 +76942,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_bailan_sin_cesar",
@@ -77090,7 +77249,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_me_cortaron_mal_el_pelo",
@@ -77335,7 +77495,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_lala",
@@ -77503,7 +77664,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_dinosaurio_anacleto",
@@ -77844,7 +78006,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_el_mamut_chiquitito",
@@ -78207,7 +78370,8 @@ window.STANDALONE_REGGAETON = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_mi_muneca_me_hablo",
@@ -78566,7 +78730,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_yo_opino",
@@ -78859,7 +79024,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_yo_nunca_vi_television",
@@ -79314,7 +79480,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "31_minutos_devuelvame_la_pelota",
@@ -79727,7 +79894,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "alex_ubago_sin_miedo_a_nada_feat_amaia_montero",
@@ -80218,7 +80386,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "alesana_the_thespian",
@@ -80595,7 +80764,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "sleeping_with_sirens_if_i_m_james_dean_you_re_audrey_hepburn",
@@ -80998,7 +81168,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "sleeping_with_sirens_with_ears_to_see_and_eyes_to_hear",
@@ -81303,7 +81474,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "sleeping_with_sirens_iris",
@@ -81584,7 +81756,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "sleeping_with_sirens_roger_rabbit",
@@ -81933,7 +82106,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pierde_the_veil_today_i_saw_the_whole_world",
@@ -82344,7 +82518,8 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "zytokine_stardust",
@@ -82943,7 +83118,8 @@ window.STANDALONE_REGGAETON = [
           }
         ]
       ]
-    }
+    },
+    "genreTag": "electro"
   },
   {
     "id": "zytokine_borderline_girls",
@@ -83438,7 +83614,8 @@ window.STANDALONE_REGGAETON = [
           }
         ]
       ]
-    }
+    },
+    "genreTag": "electro"
   },
   {
     "id": "shinigiwa_satellite_sin_stained_dilemma",
@@ -83728,6 +83905,7 @@ window.STANDALONE_REGGAETON = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   }
 ];

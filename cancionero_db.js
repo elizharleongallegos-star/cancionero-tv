@@ -482,7 +482,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_cuando_salga_el_sol",
@@ -1027,7 +1028,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_heridas_abiertas",
@@ -1434,7 +1436,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_heroes",
@@ -1777,7 +1780,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_la_ira_de_los_hambrientos",
@@ -2401,7 +2405,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_la_tormenta",
@@ -2935,7 +2940,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_nuestro_legado",
@@ -3402,7 +3408,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_contra_pared",
@@ -3773,7 +3780,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "desakato_kiero_ser",
@@ -4150,7 +4158,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_dicen",
@@ -4720,7 +4729,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_escapate",
@@ -5085,7 +5095,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_a_tu_vera",
@@ -5426,7 +5437,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marra_de_que_se_rie",
@@ -5917,7 +5929,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_ruido",
@@ -6362,7 +6375,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_revolviendo",
@@ -6697,7 +6711,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_futuro",
@@ -6990,7 +7005,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_compadre",
@@ -7391,7 +7407,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_de_marras_hoy",
@@ -7810,7 +7827,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "the_meas_ja_ja_ja",
@@ -8419,7 +8437,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "the_meas_dinero_y_miseria",
@@ -8756,7 +8775,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_ellos_dicen_mierda",
@@ -9097,7 +9117,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_no_somos_nada",
@@ -9489,7 +9510,8 @@ window.STANDALONE_SONGS = [
       []
     ],
     "_editorReadyTabText": "mi / -2---2-0-2-2-0-2--0-0-0-0-0--2-2-2-2-2--/\nSI / -3---3-3-3-3-3-3--1-1-1-1-1--3-3-3-3-3--/\nsol/ -2---2-2-2-2-2-2--0-0-0-0-0--4-4-4-4-4--/\nRE / -0---0-0-0-0-0-0--2-2-2-2-2--4-4-4-4-4--/\nla / ------------------3-3-3-3-3-------------/\nMI / ----------------------------------------/\nmi / ---2-----2-----2-----2-----/\nSI / -----3-----3-----3-----3---/\nsol/ -------4-----4-----4-------/\nRE / ---------------------------/\nla / -2-------------------------/\nMI / ---------------------------/\nMI / ------------------------------------------------------------------/\nsi / -6-6-6-6-5-5-5-5-3-3-3-3-5---3-5-6-6-6-6-5-5-5-5-3-3-3-3-5-3------/\nSOL/ ---------------------------5---------------------------------5----/\nRE / ------------------------------------------------------------------/\nLA / ------------------------------------------------------------------/\nMI / ------------------------------------------------------------------/\nla / -0-2-3---/\nMI / --------------------------------/\nsi / ----5--5-3---5-5-3-3-3-3-5-3----/\nSOL/ 5*---------5-----------------5--/",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_ya_no_quiero_ser_yo",
@@ -9934,7 +9956,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e|-------12---------------------------------------------------------------------------------------------|\nB|----14----14-------------------------------14---------------------------------------------------------|\nG|-14-------14----14-14-14-12-14-14----14-16-------13---------14-13-13-13-14-13-13-13-14-13-13-13-(X2)--|\nD|-------------14-------------------14----------14----14------------------------------------------------|\nA|-------------------------------------------------------14---------------------------------------------|\ne|-------------------------------------------|\nB|-------------------------------------------|\nG|-14-13-13-13-14-16-14-13-----------13------|\nD|-------------------------14-12>14----------|\nA|-------------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_chica_yeye",
@@ -10213,7 +10236,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "G----------------------------------------------------------------------------------------\nD----------------------------------------------------------------------------------------\nA-3-3-3------------3--3-3-3-3-3-3-2------------------------------------------------------\nE---------- 3-3-3--------------------------5-5-5-0-0-0-0—5-5-5-5-5-5-3---1-1----1-1------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_el_ojo_te_ve",
@@ -10440,7 +10464,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "la_polla_records_txus",
@@ -10659,7 +10684,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "-------------------------------------------------------\n-----7-9-7-5---10-9-7-5---9-5----7-9-7-5---10-9-7-5----\n-9--9-------6-----------6------9--------6----------6-9-\n-------------------------------------------------------\n-------------------------------------------------------\n-------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "gatillazo_pijos_power",
@@ -10892,7 +10918,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "gatillazo_vendido",
@@ -11359,7 +11386,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "gatillazo_bisturin",
@@ -11766,7 +11794,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "gatillazo_la_gran_enganada",
@@ -12083,7 +12112,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "gatillazo_aviso_de_despedida",
@@ -12412,7 +12442,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "the_kagas_vomitando",
@@ -12645,7 +12676,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "the_kagas_de_legal",
@@ -13082,7 +13114,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "the_kagas_dia_de_limpieza",
@@ -13387,7 +13420,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_otra_noche",
@@ -13724,7 +13758,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|---------------------|\n|---------------------|\n|--8---------5--------|\n|--8----8----5----6---|\n|--6----8----3----6---|\n|-------6---------4---|\n----------------------\n---------------------------\n----",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_contento_de_ser_como_asi",
@@ -14053,7 +14088,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_siempre_igual",
@@ -14370,7 +14406,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_amo_a_la_gente",
@@ -14675,7 +14712,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_yo_nunca_estuve_alli",
@@ -15118,7 +15156,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_sucio_criminal",
@@ -15425,7 +15464,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "B|------------------------------------------|\nG|------------------------------------------|\nD|------3-1—5-3--------1h3-1h3-----|\nA|------------------1-3--------------------|\nE|--1--------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_juerga",
@@ -15760,7 +15800,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_chihuahua",
@@ -15999,7 +16040,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_visto_lo_visto",
@@ -16474,7 +16516,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "-------------------------------------------------- x2\n----5---------5--------5--------------------------\n-3------3—2-----2—0-------------------3—3—0---\n---------------------------5---3---3h5------------\n------12-------12------12------------------------12------12----12----12—\n--10------10-9----9-7-----7-5--------10-10----10----10-9----9-----10---10-\n-------------------------------10h12-------12----------------------------\n--12-12-12-12-12---\n--10-10-10-10-10---",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_rico_deprimido",
@@ -16874,7 +16917,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E----------------------------------------------------------------\nB--11-14-11-11-11-14-14---------14--9-11-9-9-9-11-7---7-8-11-8-7-\nG--10-10-10-10-10-10---15-13-15-13--8-8--8-8-8-8--7-7-7-7--------\nD----------------------------------------------------------------\nA----------------------------------------------------------------\ne----------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_adrenalina",
@@ -17245,7 +17289,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaotiko_oh_caroline",
@@ -17724,7 +17769,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "boikot_tierra_quemada",
@@ -18097,7 +18143,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E-----------------------------------------------------\nB-----------------------------------------------------\nG-555-777-88-10-10-888-777-555-777-88-1010-888---------\nD----------------------------------------------8888888—\nA-333-555-66-8—8—666-555-333-555-66-8—8-666-8888888---\nE----------------------------------------------6666666---\nD-35----\nA---6----\nE----------8-10-11-10—78---------\nB-8-8-89-8-6-8-8-8---89—9898-----\nE-343-134-346 A#\nB-5-78-5-5-7-4-57-5-5-2 X2",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "boikot_bajo_el_suelo",
@@ -18462,7 +18509,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_hoy_es_mi_dia",
@@ -18863,7 +18911,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_mil_historias",
@@ -19168,7 +19217,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_quise_verte",
@@ -19521,7 +19571,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_necesidad",
@@ -19928,7 +19979,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_mi_mejor_colega",
@@ -20335,7 +20387,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etiliko_hipocrecia",
@@ -20574,7 +20627,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "eskorbuto_historia_triste",
@@ -20783,7 +20837,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "eskorbuto_cuidado",
@@ -21226,7 +21281,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "eskorbuto_anti_todo",
@@ -21447,7 +21503,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "eskorbuto_cerebros_destruidos",
@@ -21692,7 +21749,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "arpaviejas_me_despierto_psicotropico",
@@ -21919,7 +21977,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_crisis_de_angustia",
@@ -22338,7 +22397,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_tengo_los_huevos_cargados_de_amor",
@@ -22823,7 +22883,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_disolvente",
@@ -23262,7 +23323,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_chutas_de_acero",
@@ -23605,7 +23667,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_llaman",
@@ -23934,7 +23997,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_ahora_me_importa_una_mierda",
@@ -24275,7 +24339,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_la_jaula",
@@ -24748,7 +24813,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_vivo_el_momento",
@@ -25127,7 +25193,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_anda_y_que_te_den",
@@ -25516,7 +25583,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "arpaviejas_hoy_he_vuelto_a_beber",
@@ -25979,7 +26047,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "arpaviejas_ya_no_me_divierto",
@@ -26412,7 +26481,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_las_noches_siguen_sabiendo_a_sangre",
@@ -26753,7 +26823,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_frente_agnostico",
@@ -27298,7 +27369,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_las_drogas",
@@ -27693,7 +27765,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_gaupasa",
@@ -28208,7 +28281,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_entre_carrona",
@@ -28603,7 +28677,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "segismundo_toxicomano_en_este_infierno",
@@ -28920,7 +28995,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_el_rayo_que_no_cesa",
@@ -29369,7 +29445,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_las_mismas_palabras",
@@ -29770,7 +29847,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_recaida",
@@ -30185,7 +30263,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_me_desespero",
@@ -30552,7 +30631,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_me_pregunto_donde_estas",
@@ -30827,7 +30907,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_quien_soy_yo",
@@ -31102,7 +31183,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_igual_de_loco",
@@ -31527,7 +31609,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_heridas_de_guerra",
@@ -31904,7 +31987,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_hablo_yo",
@@ -32257,7 +32341,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_una_noche_mas",
@@ -32598,7 +32683,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_un_par_de_alas",
@@ -33041,7 +33127,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_mil_lagrimas",
@@ -33354,7 +33441,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|--5-----|    |--------|\n|--7-----|    |--------|\n|--------|    |--9-----|\n|--------|    |--7-----|\n|--------|    |--------|  Las notas entre parentesis suenan mientras suenan la",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_no_puedo_mas",
@@ -33719,7 +33807,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_no_cuesta_nada",
@@ -34018,7 +34107,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_pierdo_el_equilibrio",
@@ -34287,7 +34377,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_fantasmas",
@@ -34600,7 +34691,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "konsumo_respeto_dia_gris",
@@ -34931,7 +35023,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_vicio",
@@ -35164,7 +35257,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_cartas_desde_el_asilo",
@@ -35439,7 +35533,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_carmen",
@@ -35840,7 +35935,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_okupa",
@@ -36229,7 +36325,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_buscando_una_cancion",
@@ -36630,7 +36727,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_la_infancia_en_un_cargador",
@@ -37025,7 +37123,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_grana_y_oro",
@@ -37330,7 +37429,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_un_dia_mas",
@@ -37749,7 +37849,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_en_el_desguace",
@@ -38066,7 +38167,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_la_historia_se_repite",
@@ -38419,7 +38521,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_no_te_vayas_nunca",
@@ -38682,7 +38785,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_t_v",
@@ -38981,7 +39085,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_hablando_con_mi_cerebro",
@@ -39436,7 +39541,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_amarga_habitacion",
@@ -39837,7 +39943,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_himno_al_bar",
@@ -40442,7 +40549,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_latinoamerica",
@@ -40861,7 +40969,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "reincidentes_buenos_tiempos",
@@ -41112,7 +41221,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_danos_colaterales",
@@ -41575,7 +41685,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|--------------------------------------------------------------------|\n|--------------------------------------------------------------------|\n|-9-7-5-9-7-5-4-4/7--9-7-5-9-7-5-4-4/7---9-9-9-9-5-5/9-9-9-9-7-5-7-7-|\n|--------------------------------------------------------------------|\n|--------------------------------------------------------------------|\n|--------------------------------------------------------------------|\n|--------------------------------------------------------------------|\n|-7-7-5-4-5-4-0-0/2--9-9-9-9-5-5/9-9-9-9-7-5-7-7-7-7-5-4-5-4-0-0/2-5-|\n|--------------------------------------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_por_lo_visto",
@@ -41930,7 +42041,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_siempre_ha_sido_asi",
@@ -42297,7 +42409,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_condena",
@@ -42614,7 +42727,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_deskiziao",
@@ -43027,7 +43141,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_miseria_maldita",
@@ -43332,7 +43447,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_el_kuento_del_afilador",
@@ -43841,7 +43957,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_jodido_kuarenton",
@@ -44308,7 +44425,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_ke_nunka_enkuentren_paz",
@@ -44751,7 +44869,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_por_ke",
@@ -45170,7 +45289,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_karta_a_un_presidente",
@@ -45627,7 +45747,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "2:---7-7---7----7-777777-77777-777\n2:----10-8-----8-10-8---\n3:----------10--------10\n2:----8-6-----6-8-6---\n3:----------8--------8\n2:----13-11-----11-13-11----11-13/15\n3:----------13-----------13-------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "otros"
   },
   {
     "id": "envidia_kotxina_se_venden_guerras",
@@ -46072,7 +46193,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "G--------------------------------------------------------------\nD------------------5-----5-------------------------4---4-2-1---\nA---2---2---2----3-----3---- 3-2----5---5--3-2--2----2---------\nE-0---0---0-----------------------3----3-----------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_me_meo_en_el_mundo",
@@ -46281,7 +46403,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_un_madero_mil_lapizeros",
@@ -46678,7 +46801,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "B -1-1-1-1-1-0-3\nD -2-0-------------     recordar ke empieza dejando un tiempo\nA -----3-2-0-------\nE -----------3-0-1-\ne -12-10-8-10-8-7-8-7-5-7-8-7-10-8-12-10-12-10\ne -12-10-8-10-8-7-8-7-5-7-8-7-10-8-12-10-8",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_mi_kompanera_la_lokura",
@@ -47019,7 +47143,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_ay_untamineto",
@@ -47330,7 +47455,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_la_revuelta_de_los_miserables",
@@ -47848,7 +47974,8 @@ window.STANDALONE_SONGS = [
       []
     ],
     "_editorReadyTabText": "e|------------------------------------------------------------------\nB|-------------------------------------------------------4-6-8-8-9-8\nG|-----------------------------------------------5---5-7------------\nD|-5---3-5-6-5-3-5-3-5-6-5-3-1-3-1-3-1-3-5-3-1-3--------------------\nA|------------------------------------------------------------------\nE|------------------------------------------------------------------\n-----------------------------------------|\n-9-8-6--------4-6-8-8-8-6-4--------------|\n-------5--5-7---------------7-5-------9--|\n-----------------------------------------|\n-----------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_malos_pensamientos",
@@ -48201,7 +48328,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_mis_pesadillas",
@@ -48452,7 +48580,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_polka_miseria",
@@ -48921,7 +49050,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_el_pais_de_alicia",
@@ -49348,7 +49478,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|---------------------------------------------------------------|\n|---------------------------------------------------------------|\n|-------------7-7--9-7-6--7-6------------------7-7--9-7-6-6-6---|\n|-------2-4------------------------------2-4--------------------|\n|-2-4-5---------------------------2-4-5-------------------------|\n|---------------------------------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_alimanas",
@@ -49713,7 +49844,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "envidia_kotxina_fantasmas_del_pasado",
@@ -50168,7 +50300,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_donde_esta_esa_democracia",
@@ -50455,7 +50588,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_con_y_contra_quien",
@@ -50730,7 +50864,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_el_odio",
@@ -51024,7 +51159,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_la_vida_no_me_da_la_cara",
@@ -51677,7 +51813,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_desobediencia",
@@ -51999,7 +52136,8 @@ window.STANDALONE_SONGS = [
           "text": "desobediencia."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_maldita_mi_suerte",
@@ -53308,7 +53446,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_a_ras_del_suelo",
@@ -53733,7 +53872,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_animal",
@@ -54148,7 +54288,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_perro",
@@ -54549,7 +54690,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_dia_tras_dia",
@@ -54950,7 +55092,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_acaba_ya",
@@ -55195,7 +55338,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "envidia_kotxina_estado_policial",
@@ -55482,7 +55626,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "kaos_etilico_su_falso_mundo",
@@ -55934,7 +56079,8 @@ window.STANDALONE_SONGS = [
       []
     ],
     "_editorReadyTabText": "|---------------------------------|\n|---------------5-----------------|\n|-7-7-7-7-7-7-7---7-7-7-7-7-7-7-7-|\n|---------------------------------|\n|---------------------------------|\n|---------------------------------|\n|-7-7-7-7-7-7-7-7-5-5-5-5-7-7-7-7-|\n|---------------------------------|\n|----------------------------------------------------------------|\n|----------------------------------------------------------------|\n|-7-7-7-7-3-3-3-3-5-5-5-5-7-7-7-7-7-7-7-7-7-7-7-7-5-5-5-5-7-7-7-7|\n|----------------------------------------------------------------|\nE------7--7-----------------------------------7------7--7--7--\nB------------10--8--10--10--8--7--8--7-----------10-----------\nG---9-----------------------------------9--9------------------\nD-------------------------------------------------------------\nA-------------------------------------------------------------\nE-------------------------------------------------------------\n--------------------|----12--10--12--12-12--10--12--10--8---------\n-10-10/-10--8-------|--------------------------------------12-----\n---------------9--9-|-9----------------------------------------9--\n--------------------|---------------------------------------------\n-----7------7--7--7-------------------------||\n--------10-----------10--10/--10--8---------||\n--9----------------------------------9--9---||\n--------------------------------------------||",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_mis_calzones",
@@ -56389,7 +56535,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_ay_de_mi",
@@ -56640,7 +56787,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_cancion_del_gitano_apaleado",
@@ -56885,7 +57033,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_te_estas_durmiendo",
@@ -57046,7 +57195,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_tus_bragas",
@@ -57299,7 +57449,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E|--------------------------------------------------------------------------------------------------------------------------------------------------------------|\nB|-----------------------------------------------------------------------------------------------------------------------------------/10-9-------------------|\nG|-----6-6-6-4----------------4-6-7p6---11-11-11-12-11-9h11p9-------------------------------11-9-------11-9-------------11-9-7-6--------|\nD|--/7---------7-6-7-4--4-6-7---------7------------------------------12-11--------9-12-11-9-----------9h11-----9h11-------------------9-6-7|\nA|--------------------------------------------------------------------------------9-11-12------------12- --------------------------------------------------|\nE|--------------------------------------------------------------------------------------------------------------------------------------------------------------|\nE|------5-3-5-5--3--8--    --8-8-8-8-8-8-8-8------5-5----|\nB|--3/5-5-3-5-5--3--8--    --8-8-8---8-8-8-8--3/5-5-5----|\nG|--------------------- x3 ----------------------------| Todo esto x3\nE|----8-8---7-7---6-6---5-5--4-5~~-----|\nB|--8-8-8-7-7-7-6-6-6-5-5-5--4-5~~-----|\nG|-------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_vuelta_al_infierno",
@@ -57666,7 +57817,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e:--/10-9------------/10-9----------------------------------------------------------------------------------------10-9-------------------------------------\nB:--------12-10-9--10------12-10-9--5/7---10-9--------9--10-9-----------10-9--------9--10-9-------------12-10-12-10-9-10-12-10------\nG:-------------------------------------------------------11-9-11--------11-9-11------11-9-11-------11-9-11-----------------------------------9/11-\nD:--------------------------------------------------------------------------------------------------------------------------------------------------------------\nA:--------------------------------------------------------------------------------------------------------------------------------------------------------------\nE:--------------------------------------------------------------------------------------------------------------------------------------------------------------\ne:----------------------------------------------------------------------------------------------------------------------------------------------------------------\nB:---------------------------------------------------------------------------------------------------------------------------------------------------------------\nG:---------------------------------------------------------------------------------------------------------------------------------/11----/11----/14------\nD:------------------------------11/12-11-9----9-----------------------------------9-11-12--12/11-12----------------------------------------\nA:--------9-11-12-11-9----9--------------12----11/12-11-9----9----9-11-12-------------------11/12-11-9----9------------------------\nE:--10-12----------------12---------------------------------------12---------------------------------------------------12--------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimoke_zierre_no_es_verdad",
@@ -58135,7 +58287,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "G|----4/555-555-4/555 555-777-5-4----   x2\nE---------------------------------------------------------------------------------555-555-555-555-333-333--------------------------------------------\nB-3/555-555-555-555-333-333------3/555-555-555-555-333---------------------------------4/5-555-555--555-555-333-333--------\nG-------------------------------------4/5-555-------------------------4/5-555----------------------------------------------------------------4/5-555--\nG--555-4/5-555-555-4/5-555-555--------------------\nE----------------------------------------------------------------------------------------------------------------------------------------------------------------\nB-555-555-3-----------3-6-6/5-3-----3-----------------3----6666-5-3---------3-5-6-5-3/5----6/8-888-6-5-3-6-6/5-------6-6/5----3/5*\nG----------5-4/5--2-4-5----------5-4-5--5-4-2---2-4-5--5-4---------5-4--2-4-5----------------------------------------------2-4-5-----5-4-7-\nD------------------5--------------------------------5-5--------------------------5----------------------------------------------------5---------------------\nA---------------------------------------------------------------------------------------------------------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_a_donde_vas",
@@ -58458,7 +58611,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_quemaste_tus_alas_de_angel",
@@ -58795,7 +58949,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|---------------|\n|---------------|\n|---------------|\n|--6---4----2---|\n|--6---4----2---|\n|--4---2----0---|\ne|----------------------|\nB|----------------------|\nG|----------6-4-3-------|\nD|----4/6---------4-----|\nA|----------------------|\nE|----------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_canto",
@@ -59136,7 +59291,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_eres_debil",
@@ -59387,7 +59543,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_sometido",
@@ -59722,7 +59879,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_a_cara_de_perro",
@@ -59955,7 +60113,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_escupire_jodido",
@@ -60230,7 +60389,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_tu_me_vicias",
@@ -60505,7 +60665,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_hasta_que_pierda_la_voz",
@@ -60960,7 +61121,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_amor_de_cuarto_oscuro",
@@ -61427,7 +61589,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_hijos_de_la_grandisima_perra",
@@ -61738,7 +61901,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_mi_revolucion",
@@ -62049,7 +62213,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_la_de_los_managers",
@@ -62380,7 +62545,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "------\n--------\n----\n-----------\n-------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_insurgente",
@@ -62687,7 +62853,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_llueva",
@@ -63040,7 +63207,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_por_domesticar",
@@ -63231,7 +63399,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_skizofrenico_bajon_al_sol",
@@ -63500,7 +63669,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_veneno",
@@ -63769,7 +63939,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_ultimo_ke_zierre_ola_de_frio",
@@ -64074,7 +64245,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "los_muertos_de_cristo_corazon_indomable",
@@ -64668,7 +64840,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_los_gritos_del_silencio_pt_2",
@@ -65171,7 +65344,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_la_tela_de_arana",
@@ -65550,7 +65724,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_la_danza_de_los_malditos",
@@ -65909,7 +66084,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_pan_y_circo",
@@ -66414,7 +66590,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_un_mundo_feliz",
@@ -66875,7 +67052,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_dios_salve_al_rey",
@@ -67306,7 +67484,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_los_gritos_del_silencio_pt_1",
@@ -67727,7 +67906,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_abre_los_ojos",
@@ -68101,7 +68281,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_latinoamerica",
@@ -68430,7 +68611,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_resistire",
@@ -68863,7 +69045,8 @@ window.STANDALONE_SONGS = [
           "text": "Resistiré, resistiré"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_los_pobres_de_no_tienen_pratia",
@@ -69276,7 +69459,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_en_un_castillo_de_papel",
@@ -69575,7 +69759,8 @@ window.STANDALONE_SONGS = [
           "text": "Si comprendes lo que es la libertad"
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_gastale_una_broma",
@@ -70006,7 +70191,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_cualquier_noche_puede_salir_el_sol",
@@ -70479,7 +70665,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e|-666-444-333-4-3------|\nB|-----------------6-4--|\ne|-------------------------------------------------\nB|-------------------------------------------------\nG|-----8--8-7-5-----5---5-3-1-0h1p0----------------\nD|--/8------------5-----------------1--6--6--5--3--\nA|-------------------------------------------------\nE|-------------------------------------------------\n---------------------------------------------------|\n----------------------3-4-6-4-3-4-3h4p3------------|\n------------------3-5-------------------5-3~~------|\n------------3-5-6----------------------------------|\n------3-5-6----------------------------------------|\n--4-6----------------------------------------------|\ne|-------------------------------------------------------------------------------------------|\nB|--------------------------------------------------------6---6-------------------------6----|\nG|--------------------------------------------------5-7-8---8---8-6h8p6-8-7-5-7-5---5-7---8--|\nD|-----8--8-6-5-----5-6-5h6p5-----------------5-6-8-------------------------------8----------|\nA|-/6------------3------------8-6-------5-6-8------------------------------------------------|\nE|----------------------------------6-8------------------------------------------------------|\ne|----------------------------------------------------------------------------------------------|\nB|------------------------------6---------------------------------------------------------------|\nG|------------------------5-7-8---8-7br-5-----888-5-------5-8-----------------------------------|\nD|-----8--888-6-5-6-8---8-----------------8---------8-6-8-----8-6-5---556-8-6-5b-------5--------|\nA|-/6----------------------------------------------------------------------------8-6-8----6~~---|\nE|----------------------------------------------------------------------------------------------|\ne|----------6-------8-6---8-6\\\\\\\\-----888-6---8-6---------6~~--8~~--10~~--11--13-----|\nB|----6-8-9---9-8-------8-------------------9-----9-8--------------------------------|\nG|-/8-------------8-----------------------------------8------------------------------|\nD|-----------------------------------------------------------------------------------| x2 veces\nA|-----------------------------------------------------------------------------------|\nE|-----------------------------------------------------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_y_como_quieres_un_canto_de_amor",
@@ -70874,7 +71061,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_obrero_somos",
@@ -71281,7 +71469,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e|----2323---5-55-----------------\nb|---3----------------32----------\ng|--2--------------2--------------\nd|--------------------------------\na|--------------------------------\ne|--------------------------------\ne|----2323---5-55-----------------\nb|---3----------------32----------\ng|--2--------------2--------------\nd|--------------------------------\na|--------------------------------\ne|-------------------------------- x3\ne|----2323---5-55-5--3232---------\nb|---3----------------------323---\ng|--2-----------------------------\nd|--------------------------------\na|--------------------------------\ne|--------------------------------\ne|--------------------------------------\nb|--------------------------------------\ng|-----7-7----11-11----12-1212--77------\nd|---00505--009-09---001001010--55------\na|--------------------------------------\ne|--------------------------------------\na|--55555--99999--1010101010-----55555--\ne|--------------------------------------x4\nd|-----7----1112------------------------\na|-----5----9-10------------------------\ne|--------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_el_angel_de_la_muerte",
@@ -71790,7 +71979,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_muertos_de_cristo_por_quien_doblan_las_campanas",
@@ -72164,7 +72354,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "el_noi_del_sucre_ni_dios_ni_amo",
@@ -72629,7 +72820,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "----------------\n----------------\n----------------\n-4---4----------\n-2---5---2---0--\n------3--2--",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "hardcore"
   },
   {
     "id": "el_noi_del_sucre_ave_fenix",
@@ -73217,7 +73409,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "el_noi_del_sucre_el_dia_que_el_pueblo_tomo_la_palabra",
@@ -73648,7 +73841,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "piperrak_a_la_mierda",
@@ -74127,7 +74321,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_demokratzia",
@@ -74378,7 +74573,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_gora_sartaguda",
@@ -74689,7 +74885,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_bitxo_raro",
@@ -75190,7 +75387,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "--------\n--------\n-------\n-----------\n------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_ke_le_voy_a_hacer",
@@ -75525,7 +75723,8 @@ window.STANDALONE_SONGS = [
           "text": "Pero al revés"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_kualkier_dia",
@@ -76084,7 +76283,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_mi_primer_amor",
@@ -76515,7 +76715,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "piperrak_basta_ya",
@@ -77024,7 +77225,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "2_minutos_aeropuerto",
@@ -77407,7 +77609,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "2_minutos_amor_suicida",
@@ -77636,7 +77839,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "------- Introduccion Guitarra ( Punteado ) ---------\n----------------------------------------------------\n----------------------------------------------------\n----------------------------------------------------\n---------------7-7-7-7-7-7--------------------------\n-5-9-5-7-9-7-5-5-5-5-5-5-5-5-9-5-7-7-9-5-5-5-5-5-5--\n-----------------------------------------3-3-3-3-3--\n-----------------------------------------------------\n-----------------------------------------------------\n-----------------------------------------------------\n-----------------7-7-------7-7-----------------------\n-7---------------5-5-7-9-7-5-5-9-5-7-7-9-7-5-5-5-5-5-\n-5-5-9-5-7-9-7-5---------------------------3-3-3-3-3-",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "flema_vahos_de_ayer",
@@ -77851,7 +78055,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "flema_recordandote",
@@ -78084,7 +78289,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "flema_nunca_sere_policia",
@@ -78353,7 +78559,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "pulmon_verde_odio_trabajar",
@@ -78739,7 +78946,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "electroduende_salgo_a_ver_la_calle",
@@ -79404,7 +79612,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e----------------------------------------------------------\nB-------7-------7-------7-----------------7-------7--------\nG---9-9---9-9-9---9-9-9---9---6-4-6---9-9---9-9-9---9------\nD----------------------------------------------------------\nA----------------------------------------------------------\nE----------------------------------------------------------\ne----------------------------------------------------------\nB-------7---7-10-9-7-----7-9-10--10-9-7-10-9-7--10-9-------\nG---9-9---9------------9-----------------------------------\nD----------------------------------------------------------\nA----------------------------------------------------------\nE----------------------------------------------------------\ne----------------------------------------------------------\nB-------7-------7-------7-----------------7-------7--------\nG---9-9---9-9-9---9-9-9---9---6-4-6---9-9---9-9-9---9------\nD----------------------------------------------------------\nA----------------------------------------------------------\nE----------------------------------------------------------\ne----------------------------------------------------------\nB-------7---7-10-9-7---10-9-7---7-10-9-10-9-7--------------\nG---9-9---9-------------------9---------------9------------\nD----------------------------------------------------------\nA----------------------------------------------------------\nE----------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "non_servium_warriors",
@@ -79994,7 +80203,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_todos_al_suelo",
@@ -80293,7 +80503,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_torpedo",
@@ -80514,7 +80725,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_cambio_de_orden",
@@ -81164,7 +81376,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_el_imperio_del_mal",
@@ -81568,7 +81781,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_nuestra_lucha",
@@ -81905,7 +82119,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_dinero",
@@ -82306,7 +82521,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_animal",
@@ -82755,7 +82971,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_a_c_a_b",
@@ -83160,7 +83377,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_generacion_dormida",
@@ -83527,7 +83745,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_mi_barrio_or_die",
@@ -84898,7 +85117,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_sangre_por_sangre",
@@ -85542,7 +85762,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_nuestra_cruz",
@@ -85895,7 +86116,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_3_letras",
@@ -86340,7 +86562,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_bendita_locura",
@@ -86846,7 +87069,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_civilizacion",
@@ -87165,7 +87389,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_la_maldicion",
@@ -87652,7 +87877,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_el_rodillo_del_caos",
@@ -88115,7 +88341,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_mi_pacto",
@@ -88462,7 +88689,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_mi_prision",
@@ -89277,7 +89505,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_buitres",
@@ -89899,7 +90128,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_la_era_del_terror",
@@ -90260,7 +90490,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_resurguir",
@@ -90735,7 +90966,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_apestan",
@@ -91332,7 +91564,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E||----------------------------------------------------|\nB||----------------------------------------------------|\nG||--7---------10-7--------10-7-10------------------|x2\nE||----------------------------------------------------|\nB||--10-----8---------8--------------------------------|\nG||-----------10-9-10---10-9-10-------------------\nE||----------------------------------------------------|x2",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_en_mi_corazon",
@@ -91595,7 +91828,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_criatura",
@@ -91846,7 +92080,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_quemalas",
@@ -92159,7 +92394,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_heroes",
@@ -92458,7 +92694,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_tu_ira",
@@ -92757,7 +92994,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_el_espiruto_del_oi",
@@ -93140,7 +93378,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_ratas",
@@ -93685,7 +93924,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_en_tus_carnes",
@@ -94044,7 +94284,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_mi_clase",
@@ -94393,7 +94634,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_violencia",
@@ -94680,7 +94922,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_escucha_el_oi",
@@ -95009,7 +95252,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_criatura_244",
@@ -95260,7 +95504,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_nosotros_somos_la_venganza",
@@ -95499,7 +95744,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_lucha_armada",
@@ -95846,7 +96092,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_bronca",
@@ -96371,7 +96618,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_orgullo_obrero",
@@ -96820,7 +97068,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_cabezas_rapadas",
@@ -97005,7 +97254,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "non_servium_punks_y_skins",
@@ -97274,7 +97524,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_la_ley_del_dinero",
@@ -97593,7 +97844,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_sagrada_mentira",
@@ -97972,7 +98224,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_en_guerra",
@@ -98363,7 +98616,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_canciu_de_lucha",
@@ -98692,7 +98946,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_hablan_las_calles",
@@ -99173,7 +99428,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_asturies_arde",
@@ -99688,7 +99944,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_los_de_siempre",
@@ -99969,7 +100226,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_del_perro_al_amo",
@@ -100304,7 +100562,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_y_si_no_hay_viento_habra_que_remar",
@@ -100621,7 +100880,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_heroes_de_la_clase_obrera",
@@ -100860,7 +101120,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_este_es_el_momento",
@@ -101177,7 +101438,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_patada_en_los_cojones",
@@ -101610,7 +101872,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_flores_en_la_basura",
@@ -101965,7 +102228,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "escuela_de_odio_gritos",
@@ -102726,7 +102990,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_la_riqueza_es_un_crimen",
@@ -103273,7 +103538,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_ni_una_mas",
@@ -103638,7 +103904,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_la_razon_del_poder",
@@ -104077,7 +104344,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_brutalidad_policial",
@@ -104504,7 +104772,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_hiprogresia",
@@ -104953,7 +105222,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_la_religion_es_muerte",
@@ -105350,7 +105620,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_una_cuenta_pendiente",
@@ -105783,7 +106054,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_no_en_mi_nombre",
@@ -106252,7 +106524,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_sin_voz_ni_voto",
@@ -106637,7 +106910,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_basado_en_una_historia_real",
@@ -107034,7 +107308,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_sea_como_sea",
@@ -107557,7 +107832,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "habeas_corpus_no_te_rindas",
@@ -107978,7 +108254,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "skalariak_despideme",
@@ -108331,7 +108608,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "skalariak_jose_republica",
@@ -108696,7 +108974,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "skalariak_ningun_valor",
@@ -109151,7 +109430,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "skalariak_pide_perdon",
@@ -109714,7 +109994,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_ciudadano_payaso",
@@ -110309,7 +110590,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_abolicion",
@@ -110596,7 +110878,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_el_hombre_resaca_baila_ska",
@@ -111059,7 +111342,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E--7--5--5--7--\nB--9--7--5--7--\nG--9--7--6--8--\nD--9--7--7--9--\nA--7--5--7--9--\nE--------5--7--",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_planeta_eskoria",
@@ -111592,7 +111876,8 @@ window.STANDALONE_SONGS = [
           "red": true
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_a_la_mierda",
@@ -112138,7 +112423,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_mestizaje",
@@ -112775,7 +113061,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_crimen_sollicitationis",
@@ -113624,7 +113911,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_intifada",
@@ -114075,7 +114363,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_welcome_to_hell",
@@ -114869,7 +115158,8 @@ window.STANDALONE_SONGS = [
       []
     ],
     "_editorReadyTabText": "e---------------------------------------\nb---------------------------------------\ng---------------------------------------\nd---------------------------------------\na------3-5-----3-5-----3-5--6-5-3-5-----\nE--5-5-----5-5-----5-5------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_mis_colegas",
@@ -115433,7 +115723,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_consumo_gusto",
@@ -116105,7 +116396,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_insensibilidad",
@@ -116494,7 +116786,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_nino_soldado",
@@ -117021,7 +117314,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_paramilitar",
@@ -117496,7 +117790,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_villancico",
@@ -118059,7 +118354,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_cannabis",
@@ -118754,7 +119050,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_sexo_y_religion",
@@ -119383,7 +119680,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_la_colmena",
@@ -120360,7 +120658,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "ska_p_ni_fu_ni_fa",
@@ -120863,7 +121162,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "ska"
   },
   {
     "id": "estopa_cacho_a_cacho",
@@ -121186,7 +121486,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_como_camaron",
@@ -121801,7 +122102,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_tu_calorro",
@@ -122352,7 +122654,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_me_falta_el_aliento",
@@ -122927,7 +123230,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_poquito_a_poco",
@@ -123250,7 +123554,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_me_quedare",
@@ -123579,7 +123884,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_cuando_cae_la_luna",
@@ -124030,7 +124336,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "-6-6-6-6-5-3-1-1*3--5-5-5-5-3-1-------3-3-3-3-1-------------0-1-3-5-6-8-6*8*5------------------\n--------------------------------5-5*6-----------4-3-1---0-1-3------------\n------------------------------------------------------2------------------\n-------------------------------------------------------------------------\n-------------------------------------------------------------------------\n-10-10-10-10-8-6-5-5*6--8-8-8-8-6-5--3-3*5---6-6-6-6-5-3-1-1-----------0-1-3-5-6-8-10-11-8*10--\n-------------------------------------------------------------4---0-1-3---\n---------------------------------------------------------------2---------\n-------------------------------------------------------------------------\n-------------------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_penas_con_rumba",
@@ -124725,7 +125032,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_vino_tinto",
@@ -125316,7 +125624,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_nasio_pa_la_alegria",
@@ -125777,7 +126086,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_ojitos_rojos",
@@ -126268,7 +126578,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_paseo",
@@ -126766,7 +127077,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_que_suerte_la_mia",
@@ -127570,7 +127882,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_feliz_feliz",
@@ -127919,7 +128232,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "--0-------0--------0-------0------1-------1--------3-----0-------0-----0------------1------1---------3-----3-\n----1---1---0--------1---1----------1---1--------3---------1---1---0-----1---------------1---1------------3--\n------2----------------0--------------2--------4-------------2-------------0------2----2-----------4----4----\n-------------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_feliz_feliz_maqueta",
@@ -128194,7 +128508,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "estopa_fuego",
@@ -128774,7 +129089,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_el_aire_de_la_calle",
@@ -129223,7 +129539,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_fumata_de_ladrillo",
@@ -129630,7 +129947,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_la_primavera_trompetera",
@@ -130121,7 +130439,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_cicatrizado",
@@ -130804,7 +131123,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "los_delincuentes_el_loro",
@@ -131553,7 +131873,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_somos",
@@ -132026,7 +132347,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_a_la_luz_de_lorenzo",
@@ -132495,7 +132817,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "---2-----------0----2------1--------2---------2---------1-----------2\n---0-----------0----2------1--------1---------2---------0-----------3\n---2-----------3----3------2--------2---------2---------1-----------2\n---1-----------0----2------1--------1---------2---------0-----------4\n---0-----------2----4------3--------x---------4---------x------------2\n---2-----------0----2------1--------x---------2---------x------------2",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_esos_bichos_que_nacen_de_los_claveles",
@@ -133065,7 +133388,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_nube_de_pegatina",
@@ -133690,7 +134014,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delinquentes_no_llevamos_na",
@@ -134061,7 +134386,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "los_delincuentes_el_abuelo_frederick",
@@ -134572,7 +134898,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "el_desvan_del_duende_a_volar",
@@ -135015,7 +135342,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_desvan_del_duende_la_nina_buena",
@@ -135524,7 +135852,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_desvan_del_duende_macetas_de_colores",
@@ -136057,7 +136386,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_desvan_del_duende_delincientes_y_poetas",
@@ -136566,7 +136896,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "el_desvan_del_duende_di_que_si",
@@ -137096,7 +137427,8 @@ window.STANDALONE_SONGS = [
       []
     ],
     "_editorReadyTabText": "2B--4-5-9-9-7-7-5-5-4-4-2-4---------\n2B--9-11-11-11-11-9-9-7-7-7---------------------\n2B------------\n2B-----------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "el_desvan_del_duende_tu_eres",
@@ -137581,7 +137913,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "muchachito_te_perdi",
@@ -138109,7 +138442,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "el_canijo_de_jerez_volar_sin_alas",
@@ -138504,7 +138838,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_quien_consume_a_quien",
@@ -138851,7 +139186,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_ni_obrerx_ni_patrxn",
@@ -139236,7 +139572,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_mi_hermana",
@@ -139811,7 +140148,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_os_eh_visto",
@@ -140104,7 +140442,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_ahora_y_siempre_anti_pgb",
@@ -140421,7 +140760,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_estas_ahi",
@@ -140672,7 +141012,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_la_rueda",
@@ -141121,7 +141462,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_excusas",
@@ -141420,7 +141762,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_muerte_al_estado",
@@ -141749,7 +142092,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_para_que_tu_estes_guapx",
@@ -141958,7 +142302,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_puterx",
@@ -142257,7 +142602,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_victimas",
@@ -142640,7 +142986,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_ponte_como_quieras",
@@ -143083,7 +143430,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_que_mas_te_da",
@@ -143568,7 +143916,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_te_conoci_peleano",
@@ -143777,7 +144126,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_te_dire_para_que_nacimos",
@@ -144088,7 +144438,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "p_i_b_honestidad",
@@ -144321,7 +144672,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "pandemia_tantas_cosas",
@@ -144712,7 +145064,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "liberando_el_corazon_perdimos_el_miedo",
@@ -145101,7 +145454,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_democracia_real",
@@ -145954,7 +146308,8 @@ window.STANDALONE_SONGS = [
           "text": "¡Qué risa me da."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_desahogo_del_ego",
@@ -146824,7 +147179,8 @@ window.STANDALONE_SONGS = [
           "text": "Sin poder ser gobernado."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_gente",
@@ -147309,7 +147665,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_cuando_la_ingenuidad_es_la_esperanza",
@@ -147866,7 +148223,8 @@ window.STANDALONE_SONGS = [
           "text": "Ingenuo soy como el anarquista que parió mi ingenuidad"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_libre",
@@ -148323,7 +148681,8 @@ window.STANDALONE_SONGS = [
           "text": "la más difícil de entre las metas es ser feliz)"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_voz_canela",
@@ -148670,7 +149029,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_cercanos_cuando_estoy_lejos_lejanos_cuando_estoy_cerca",
@@ -149264,7 +149624,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_alla_donde_estuve",
@@ -150202,7 +150563,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_el_cementerio_esta_lleno_de_cobardes",
@@ -152022,7 +152384,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_desde_mi_tumba",
@@ -153062,7 +153425,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_confesiones_a_cuatro_acordes",
@@ -153427,7 +153791,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_no_me_eduqueiz",
@@ -153920,7 +154285,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paradoxus_conflicto_interno",
@@ -154505,7 +154871,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_arder",
@@ -154806,7 +155173,8 @@ window.STANDALONE_SONGS = [
           "text": "pero el cielo esta lleno de estrellas..."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_tropezando",
@@ -155119,7 +155487,8 @@ window.STANDALONE_SONGS = [
           "text": "y es que solo aprendo a base de tropezar."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_regalame_una_sonrisa",
@@ -155376,7 +155745,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_notas_para_el_recuerdo",
@@ -155633,7 +156003,8 @@ window.STANDALONE_SONGS = [
           "text": "y otras cosas que me animan, sin ellas me muero"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_no_es_tiempo_de_lamentarse",
@@ -155992,7 +156363,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_biomaquina",
@@ -156159,7 +156531,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "llorando_en_el_desierto_companera",
@@ -156446,7 +156819,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "regocijo_en_el_fango_carta_de_una_mujer_irakunda",
@@ -156727,7 +157101,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "regocijo_en_el_fango_una_buena_noticia",
@@ -156954,7 +157329,8 @@ window.STANDALONE_SONGS = [
           "text": "Que la muerte nunca es una buena noticia"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "hector_nenofilus_anormal",
@@ -157228,7 +157604,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "hector_nenofilus_1_1",
@@ -157487,7 +157864,8 @@ window.STANDALONE_SONGS = [
           "text": "Cuando uno + una resultan ser 2"
         }
       ]
-    ]
+    ],
+    "genreTag": "otros"
   },
   {
     "id": "todo_o_nada_desesperacion",
@@ -159146,7 +159524,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_locura",
@@ -159471,7 +159850,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_hambre_de_vida",
@@ -159712,7 +160092,8 @@ window.STANDALONE_SONGS = [
           "text": "tengo hambre de Vida."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_gran_dia",
@@ -160363,7 +160744,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_deformatorios",
@@ -160946,7 +161328,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_laberintos_negros",
@@ -161257,7 +161640,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_voces",
@@ -161482,7 +161866,8 @@ window.STANDALONE_SONGS = [
           "text": "Y es que odian estar solas sin sentir ningún aprecio"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_que_no_que_no",
@@ -161787,7 +162172,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_la_vi",
@@ -162084,7 +162470,8 @@ window.STANDALONE_SONGS = [
           "text": "Sentí ansiarlo todo, pues todo era mi vida."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_lloro_por_dentro",
@@ -162279,7 +162666,8 @@ window.STANDALONE_SONGS = [
           "text": "quiero tenerte dentro, quiero la libertad de un cuento."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_carceles",
@@ -162778,7 +163166,8 @@ window.STANDALONE_SONGS = [
           "text": "y que la vida puede ser un sueño."
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_volando_voy",
@@ -163041,7 +163430,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_a_punto",
@@ -163220,7 +163610,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_gaiofonia",
@@ -163483,7 +163874,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_prefiero_dormir_contigo",
@@ -163962,7 +164354,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_mamut_txikito",
@@ -164159,7 +164552,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_esquimales",
@@ -164326,7 +164720,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_eres_libre",
@@ -164623,7 +165018,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_luces_azules",
@@ -164816,7 +165212,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_lelrele",
@@ -165189,7 +165586,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_contra_toda_autoridad",
@@ -165412,7 +165810,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_otra_a_mas",
@@ -165621,7 +166020,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "paso_a_paso_carteo",
@@ -165894,7 +166294,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "blanki_cia_hoy_paso_de_ti",
@@ -166229,7 +166630,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "blanki_cia_sin_tiempo",
@@ -166632,7 +167034,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "loquero_rusita",
@@ -166903,7 +167306,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "| -5-5- -7-8- -5-5- -7-8- -5-5- -7-8- - - - - - - - - 10-8-7-8-7-8-10-8-7-8-7-8-10-8-7-5- -|\n| - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -|\n| - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -|\n| - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -|\n| - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -| x2",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "punk rock"
   },
   {
     "id": "loquero_papi",
@@ -167214,7 +167618,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "loquero_lo_unico_feo_es_no_tener_que_vivir",
@@ -167549,7 +167954,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "loquero_atlantida",
@@ -168052,7 +168458,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "loquero_peinala",
@@ -168291,7 +168698,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "pxndx_la_noche_de_la_mesa_triste",
@@ -168818,7 +169226,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_narcisista_por_excelencia",
@@ -169291,7 +169700,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_pathetica",
@@ -169946,7 +170356,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_procedimientos_para_llegar_a_un_comun_acuerdo",
@@ -170413,7 +170824,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_tripulacion_armar_toboganes",
@@ -170712,7 +171124,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_estoy_mas_solo_que_ayer_pero_menos_que_manana",
@@ -171071,7 +171484,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_cita_en_el_quirofano",
@@ -171556,7 +171970,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_cuando_no_es_como_deberia_ser",
@@ -171910,7 +172325,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_disculpa_los_malos_pensamientos",
@@ -172335,7 +172751,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_y_de_la_gasolina_renacio_el_amor",
@@ -172694,7 +173111,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_3_1",
@@ -173185,7 +173603,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_promesas_decepciones",
@@ -173658,7 +174077,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_miedo_a_las_alturas",
@@ -174005,7 +174425,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_hata_el_final",
@@ -174412,7 +174833,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_porque_todavia_podemos_decir_una_vez_mas",
@@ -174783,7 +175205,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_fascinate",
@@ -175371,7 +175794,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_el_cuello_perfecto",
@@ -175719,7 +176143,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_solo_a_terceros",
@@ -176144,7 +176569,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_abigail",
@@ -176443,7 +176869,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_nuestra_afliccion",
@@ -176874,7 +177301,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_que_tu_cama_sea_mi_hogar",
@@ -177191,7 +177619,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_adheridos_separados",
@@ -177706,7 +178135,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_martirio_de_otro",
@@ -177993,7 +178423,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_lascivamente",
@@ -178394,7 +178825,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_amnistia",
@@ -178777,7 +179209,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_quinta_real",
@@ -179166,7 +179599,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "pxndx_libre_pastoreo",
@@ -179585,7 +180019,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "post hardcore"
   },
   {
     "id": "guffi_condon",
@@ -180046,7 +180481,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_quedate_conmigo",
@@ -180573,7 +181009,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_apariencia",
@@ -181052,7 +181489,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_cociname",
@@ -181375,7 +181813,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_mejor_muertos",
@@ -181842,7 +182281,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_eso_es_todo_lo_que_soy",
@@ -182351,7 +182791,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_por_ella",
@@ -182824,7 +183265,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_punk_superstar",
@@ -183436,7 +183878,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "guffi_poul",
@@ -183867,7 +184310,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_mateo",
@@ -184298,7 +184742,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_missis_guini",
@@ -184777,7 +185222,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_malos_amigos",
@@ -185150,7 +185596,8 @@ window.STANDALONE_SONGS = [
           "text": "Malos amigos tienen muy merecido el infierno, es su final"
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_fenix",
@@ -185521,7 +185968,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_tele_culia",
@@ -186042,7 +186490,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_hoy",
@@ -186341,7 +186790,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "tronic_zem_zem",
@@ -186712,7 +187162,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "glup_mi_destino",
@@ -187049,7 +187500,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "glup_grado_3",
@@ -187685,7 +188137,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "glup_freebola",
@@ -188038,7 +188491,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "glup_enamorado_de_ti",
@@ -188367,7 +188821,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "glup_puta_jefe",
@@ -188690,7 +189145,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "miranda_don",
@@ -189127,7 +189583,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "miranda_traicion",
@@ -189800,7 +190257,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "miranda_mentia",
@@ -190455,7 +190913,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "electro"
   },
   {
     "id": "gritando_en_silencio_a_la_luz_de_una_sonrisa",
@@ -191000,7 +191459,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_alma_de_blues",
@@ -191528,7 +191988,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_dos_copas_de_mas",
@@ -191953,7 +192414,8 @@ window.STANDALONE_SONGS = [
           "text": "Que saben a veneno"
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_vertigo",
@@ -192420,7 +192882,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_detras_de_tu_cigarro",
@@ -192707,7 +193170,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_mi_ultimo_cartucho",
@@ -193192,7 +193656,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "gritando_en_silencio_cuentos_de_desgarro",
@@ -193527,7 +193992,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "carrona_el_arte_de_pedir_perdon",
@@ -194020,7 +194486,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "carlos_chaouen_corazon",
@@ -194711,7 +195178,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fran_mariscal_por_vivir",
@@ -195356,7 +195824,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "fran_mariscal_vivo",
@@ -195637,7 +196106,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "la_fuga_no_solo_respirar",
@@ -196185,7 +196655,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "la_fuga_p_aqui_p_alla",
@@ -196556,7 +197027,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "la_fuga_hasta_nunca",
@@ -197041,7 +197513,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "la_fuga_jaleo",
@@ -197665,7 +198138,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fito_fitipaldis_las_nubes_de_tu_pelo",
@@ -197952,7 +198426,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "fito_fitipaldis_cielo_hermetico",
@@ -198515,7 +198990,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "jarabe_de_palo_bonito",
@@ -199130,7 +199606,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "--x---!--x--!--2--!--0--!\n--5---!--7--!--5--!--2--!\n--5---!--7--!--2--!--2--!\n--4---!--6--!--2--!--2--!\n--5---!--7--!--4--!--0--!\n--0---!--0--!--2--!--0--!",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rumba"
   },
   {
     "id": "jarabe_de_palo_la_flaca",
@@ -199693,7 +200170,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rumba"
   },
   {
     "id": "rulo_y_la_contrabanda_la_cabecita_loca",
@@ -200268,7 +200746,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "sinkope_a_un_beso_mio_le_llaman_ruina",
@@ -200814,7 +201293,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "sinkope_el_carro_de_la_vida",
@@ -201239,7 +201719,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "sinkope_le_voy_a_cobrar_a_tus_labios_tus_miradas",
@@ -201604,7 +202085,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "sinkope_en_tarros_de_miel",
@@ -202162,7 +202644,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "hardcore"
   },
   {
     "id": "poncho_k_verborrea",
@@ -202761,7 +203244,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "poncho_k_una_historia_con_las_manos",
@@ -203078,7 +203562,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "poncho_k_quemar_los_poemas",
@@ -203389,7 +203874,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "poncho_k_al_trote",
@@ -203748,7 +204234,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "albertucho_mentira",
@@ -204121,7 +204608,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "-14-12----12----------12----12-------------------------|     ---2---2---2---2---2---2---2---2---3---3---3---3---5---5---5---5--|\n-------15----15-14-15----15----15-14-15-14-12---|     ---3---3---3---3---2---2---2---2---3---3---3---3---5---5---5---5--|\n----------------------------------------------14------------|     ---4---4---4---4---2---2---2---2---4---4---4---4---6---6---6---6--|\n-------------------------------------------------------------|     ------4-------4-------------------------------------------------------------|\n-------------------------------------------------------------|      -2-------2-----------4-------4-------5-------5-------7------------7----|\n-------------------------------------------------------------|      -----------------2-------2-------3-------3-------5-------------5--------|x2\n-14-12----12----------12----12--------------------------|\n-------15----15-14-15----15----15-14-15-14-12----|\n----------------------------------------------14-------------|\n--------------------------------------------------------------|\n--------------------------------------------------------------|\n--------------------------------------------------------------| x2\n-14-12----12----------12----12--------------------------\n-------15----15-14-15----15----15-14-15-14-12----\n----------------------------------------------14-------------\n--------------------------------------------------------------------------------------------------------------------------------\n---------------------------------------------------2h3-0h2------------------3h5-2h3-0h2-------------------------------\n-------------------------2--------------------2-4-------------2h4-0h2---------------------2h4-0h2---2-4-------------\n-------2-4-5-4-2---2-4-5---5-4-2--------2-4-5------------------4h5-2h4---------------------4---------------------\n-2-4-5-----------5----------------2-4-5------------------------------------------------------------------------------------\n------------------------------------------------------------------------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rock"
   },
   {
     "id": "albertucho_descuida",
@@ -204510,7 +204998,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "albertucho_el_angel_de_la_guarda",
@@ -204911,7 +205400,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "albertucho_cristal_ahumado",
@@ -205442,7 +205932,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "albertucho_basura_en_las_que_nacen_flores",
@@ -205743,7 +206234,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E|---------------------------------------------------------|\nB|---------------------------------------------------------|\nG|---5-------5--------5------------------------------------|\nD|---5-------5--------5------------------------------------|\nA|---3-----------------------------------------------------|\nE|-----------4--------3------------------------------------|\nE|---------------------------------------------------------|\nB|---------------------------------------------------------|\nG|---5-----------------------------------------------------|\nD|---5--------6--------5-----------------------------------|\nA|---3--------6--------5-----------------------------------|\nE|------------4--------3-----------------------------------|\nE|---------------------------------------------------------|\nB|---------------------------------------------------------|\nG|----5------5-----5--------5------------------------------|\nD|---------5---5-----5----5---5----------------------------|\nA|--3----3-------------------------------------------------|\nE|---------------4------3----------------------------------|\nD|---------------------------------------------------------|\nA|-------------3-------------------------------------------|\nE|----4/3-4/3----------------------------------------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rock"
   },
   {
     "id": "rojas_llorandole_bajo_del_agua",
@@ -206108,7 +206600,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   },
   {
     "id": "nina_pastori_valgame_dios",
@@ -206821,7 +207314,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "flamenco"
   },
   {
     "id": "marea_amor_temporero",
@@ -207273,7 +207767,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_mojama",
@@ -207861,7 +208356,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_la_hora_de_las_moscas",
@@ -208371,7 +208867,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_el_trapecio",
@@ -208935,7 +209432,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_como_el_viento_del_poniente",
@@ -209438,7 +209936,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_despellejo",
@@ -209791,7 +210290,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_la_rueca",
@@ -210240,7 +210740,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_por_cuatro_perras",
@@ -210683,7 +211184,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_duerme_conmigo",
@@ -211150,7 +211652,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_barniz",
@@ -211558,7 +212061,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_a_la_mierda_la_primavera",
@@ -212121,7 +212625,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_corazon_de_mimbre",
@@ -212639,7 +213144,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_entre_hormigones",
@@ -213468,7 +213974,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_mierda_y_cuchar",
@@ -213833,7 +214340,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_cada_noche",
@@ -214132,7 +214640,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_romance_de_jose_etxailarena",
@@ -214497,7 +215006,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_en_tu_agujero",
@@ -214988,7 +215498,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_a_caballo",
@@ -215653,7 +216164,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_trasegando",
@@ -216033,7 +216545,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_ojala_me_quieras_libre",
@@ -216494,7 +217007,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_incandescente",
@@ -216955,7 +217469,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "marea_venas_con_humo_y_palabras",
@@ -217482,7 +217997,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_la_vereda_de_la_puerta_de_atras",
@@ -217859,7 +218375,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_segundo_movimiento",
@@ -218561,7 +219078,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_tercer_movimiento",
@@ -219245,7 +219763,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_amor_castuo",
@@ -219730,7 +220249,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_so_payaso",
@@ -220379,7 +220899,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_jesucristo_garcia",
@@ -220831,7 +221352,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_salir",
@@ -221486,7 +222008,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_puta",
@@ -222275,7 +222798,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_locuras_transitoria",
@@ -223202,7 +223726,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_cerca_del_suelo",
@@ -223953,7 +224478,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_decidi",
@@ -224210,7 +224736,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_mi_corazaon",
@@ -224644,7 +225171,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e---------------------------------------------------------------------\nb---------------------------------------------------------------------\ng--------------------------------------------------------12-11h12p11--\nd----12---10---9-------12---10---9--------15-14h15p14-----------------\na--------------------------------------0---------------0--------------\ne--0----0----0-------0----0----0--------------------------------------\ne-----------------------------------------------------------------------\nb-----------------------------------------------------13-12-------------\ng--------------------------------------------12-11----------12-11-------\nd-----14-13-10-9-10p9p7-------15-14h15p14-------------------------14-13-\na--0-----------------------0---------------0--------0-------------------\ne-----------------------------------------------------------------------\ne--------------------------------------------------------------------\nb--------------------------------------------------------------------\ng-------------------------5-7-7b------------Riff-1-(guitarra-2)------\nd---9--9h10p9p7-------5h7-----------[-7-7--7-7--5-5--7-7]------------\na-----------------------------------[-0-0--0-0--0-0--0-0]------------\ne--------------------------------------------------------------------\ne--------------------------------------------------------------------\nb--------------------------------------------------------------------\ng--7b-----7-------5--------------5-7-5-4-(guitarra 1)----------------\nd--------------------------------------------------------------------\na--------------------------------------------------------------------\ne--------------------------------------------------------------------\ne-------------------------------------------------------------------\ng-----5--------------------------5----------------------------------\nd--7--5--7-5-7---(guitar-2)---7--5--7-5-7----------------------(X2)-\na--7-----7-5-7--------re5-----7-----7-5-7------(guitarra 2)---------\ne----------------Sol5----------------------Fa5 Fa#5 sol5 sol#5------\ne--------------------------------------------------------------------\nb--------------------------------------------------------------------\ng-----7---------------------------7----------------------------------\nd--9--7--9-7-9-----------------9--7--9-7-9----------------------(X2)-\na--9-----9-7-9--------mi5------9-----9-7-9---------------------------\ne----------------la5------------------------sol5-sol#5-la5-la#5------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_el_duende_del_parque",
@@ -225209,7 +225737,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_hoy_te_la_meto_hasta_las_orejas",
@@ -225799,7 +226328,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_sucede",
@@ -226263,7 +226793,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "extremoduro_rojitas_las_orejas",
@@ -226690,7 +227221,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e -------0----------0----------2---------------------|\nB -------0----------1----------3---------------------|\nG -------0----------0--------2-----------------------|BIS\nD ---------------2--------0--------------------------|\nA ----2--------3--------------------3-3-3-2-0--------|\nE --0------------------------------------------3-----|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "rock"
   },
   {
     "id": "robe_ininteligible",
@@ -227283,7 +227815,8 @@ window.STANDALONE_SONGS = [
           "red": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "robe_contra_todos",
@@ -227938,7 +228471,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "robe_y_rozar_contigo",
@@ -228273,7 +228807,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "rock"
   },
   {
     "id": "mago_de_oz_pensado_en_ti",
@@ -228482,7 +229017,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_fin_del_camino",
@@ -229212,7 +229748,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "2)-----2_3_2------1--------3----\n3)-----2_3_2----0---0----0---0--\n4)-----2_3_2--------------------\n5)-0-0--------3-----------------\n6)---------------------3--------(4x)\n2)--5-5-------5-------------------------|-------5-------7-6-5---5---7-6-5---7-6-5----------\n3)------5-6-7---7-6-5--6-7-6-5-6-5------|-5-6-7---5-6-7-------7-----------7-------7-6-5----\n4)---------------------------------7-7--|-----------------------------------------------7--\n1)------------------------|--------------------|------------------------|------------------5--|\n2)-----5-5---5------------|-----5-5---5--------|-----5-5---5------------|------5-7-5-6-5-7----|\n3)-5-7-----7---7-6-5-6-5--|-5-7-----7---7-6-5--|-5-7-----7---7-6-5-6-5--|--5-7----------------|\n2)-5-5-6-5-7-5-------------5-5-7-5-6-5---------5---------------|\n3)-------------7-6-5-------------------7-5-5-7---------------------|\n4)-------------------7-------------------------------------------(4x)-|-SUBE UN TONO-| (2x)\n5)-----------------5-----\n6)-5-5-5-5-5-5-6-8---8-5-",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_santo_grial",
@@ -229645,7 +230182,8 @@ window.STANDALONE_SONGS = [
           "hasChords": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_maritormes",
@@ -230048,7 +230586,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "|------------------------------------------------------------------------|\n|-----------------5--------------5---------------4--------------4-----|\n|*-------------5---5----------5---5----------4---4----------4---4-*|\n|*-7--7-7-7-------7--7-7-7-------5--5-5-5-------5--5-5-5-----*|\n|------------------------------------------------------------------------|\n|----------------------------------------------------------------------|\n|---------------------------------------------------------------------------\n|---------------------------------------------------------------------------\n|*-------------------------------------------------------------------------\n|*---------------2-----------------2--------------------------------------\n|--0--0-0-0-3---3-0--0-0-0-3---3----------2-5-2----------2-5-2--\n|---------------------------------------3--3-3-3-------3--3-3-3------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_pacto",
@@ -230391,7 +230930,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "D -----5-------5-------5--------5---\nA ---5---5---5---5---5---5----5---5-\nE -3-------3-------3-------3--------\nD -----8-------8-------8-------8----\nA ---8---8---8---8---8---8---8---8--\nE -6-------6-------6-------6--------\nD -----3-------3--------3-------3---\nA ---3---3---3---3----3---3---3---3-\nE -1-------1-------1--------1-------\nD -----5-------5-------5--------5---\nA ---5---5---5---5---5---5----5---5-\nE -3-------3-------3--------3-------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_insula_de_barataria",
@@ -230608,7 +231148,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "instrumental"
   },
   {
     "id": "mago_de_oz_requiem",
@@ -231662,7 +232203,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E|----------------------------|\nB|-3-1-3-5-3-1----3-1-3-5-3-1-|\nG|----------------------------|\nD|----------------------------|\nA|----------------------------|\nE|----------------------------|\nE|--------------------------------------------|\nB|--------------------------------------------|\nG|--------------------------------------------|\nD|------------------------------------2---0---|\nA|--------------------------------------3---3-|\nE|-0-2-3-2----0-2-0-2h3----0-2-3-2------------|\nE|----------------------------------------------------------------------------|\nB|----------------------------------------------------------------------------|\nG|----------------------------------------------------------------------------|\nD|----------------------------------------------------------------------------|\nA|----------------------------------------------------------------------------|\nE|-0-0-0-0-0-0-0-0-2-2-2-3-3-3-2-2----0-0-0-0-0-0-0-0-2-2-2-0-0-0-2h3---------|\nE|----------------------------------------------------------------------------|\nB|----------------------------------------------------------------------------|\nG|----------------------------------------------------------------------------|\nD|------------------------------------2-2-2-2-2-2-2-2-------0-0-0-------------|\nA|----------------------------------------------------3-3-3-------3-3---------|\nE|-0-0-0-0-0-0-0-0-2-2-2-3-3-3-2-2--------------------------------------------|\nE|----------------------------------------------------------------------------|\nB|----------------------------------------------------------------------------|\nG|----------------------------------------------------------------------------|\nD|----------------------------------------------------------------------------|\nA|-----------------------0--------------------------2-0-----------------------|\nE|-0-0-0-0-0-0-0-0-3-2-3---3-2-3----0-0-0-0-0-0-0-0-----3-2-0-2-3-------------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_ancha_es_castilla",
@@ -232137,7 +232679,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "1|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------8\n2|----8-----8-------------------------------------------------------------------8--8------8--9--8---------------------------------------------------------------------------8\n3|-------10----10----8--8----7-8-7-----------------7----8--8--7--8--10---------10----------10--8--7--8--10--8--7--------------------7----7--------7---------9-\n4|--------------------------------------10-10-8-10---------------------------------------------------------------------------10--8--10--8--10--8---9---10---9---10---\n5|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n6|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_satania",
@@ -232616,7 +233159,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e|-------------------------------------------------------------|\nB|-------------------------------------------------------------|\nG|-------------------------------------------------------------|\nD|--9-9-9-9-9-9-9----9-9-9-9-9-9-9----9-9-9-9-9-9------------9-|\nA|--7-7-7-7-7-7-7----7-7-7-7-7-7-7----7-7-7-7-7-7--7--5--10--7-|\nE|----------------------------------------------------7--------|\ne|----------------------------------------\nB|--------7--8--10--12--10--7------\nG|--7--9-----------------------7--9---\nD|---------------------------------------\nA|--------------------------------------\nE|--------------------------------------\ne|-----------------------------------------------------------|\nB|--------7--8--10--12--10--15--12------------------\nG|--7--9-----------------------------------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|--------------15--17--19--17------------------15----------------------12-------------------------10--|\nB|--15--17--19------------------19--15--17--19------19--15--12--13--15------15--12--8--10--10--10------|\nG|-----------------------------------------------------------------------------------------------------|\nD|-----------------------------------------------------------------------------------------------------|\nA|-----------------------------------------------------------------------------------------------------|\nE|-----------------------------------------------------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|--------7--8--10--12--10--7--------------------------------|\nG|--7--9-----------------------7--9--------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|--------7--8--10--12--10--15--12---------------------------|\nG|--7--9-----------------------------------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|--------7--8--10--12--10--7--------------------------------|\nG|--7--9-----------------------7--9--------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|--19--19--17--15---12--15--12--15~-------------------------|\nG|-----------------------------------------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\nB|------7-8-7---------------7-8-7------------------------------7-8--10--12---10---8--7~---------------------------|\nG|--9~--------9--7--9~-------------9--7--5~----------7--9------------------------------------------------------------|\nD|----------------------------------------------------------------------------------------------------------------------------|\nA|-------------------------------------------------------------------------------------------------mi----------re - mi-----|\nE|----------------------------------------------------------------------------------------------------------------------------| *(2 veces)\nA|--5--7-7-7-7-7-7-7-------| A|--5--7-7-7-7-7-7-7--|\nA|--5--7-7-7-7-7-7-7-------|\n(4:39 min)\nB|-----------------------------------------------------------|\nG|----9~-------------7~-------9---------7~-------------------|\nD|-----------9~----------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------| *(varias veces)[despues es igual hasta que acaba\n(5:39 min)\ne|-----------------------------------------------------------|\nB|-----------------------------------------------------------|\nG|--------------------------5--------------------------------|\nD|--9--5-----5--9--5-----9-----9~----------------------------|\nA|--------7-----------7--------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|-----------------------------------------------------------|\nG|----------------------------4------------------------------|\nD|--7--4----4--7--4-----4--7-----7~--------------------------|\nA|--------5----------5---------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|-----------------------------------------------------------|\nG|--------------------------5--------------------------------|\nD|--9--5-----5--9--5-----9-----9~----------------------------|\nA|--------7-----------7----------------do--------re - mi-----|\nE|------------------------------------------La---------------|\n(5:52 min)\ne|-----------------------------------------------------------|\nB|------------7-8-7----------7-------------------------------|\nG|--9~--9-9-9-------9-7----7---9~----------------------------|\nD|-----------------------9-----------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|------------7-8-10-10-10-10-8-7----------------------------|\nG|--9~--9-9-9---------------------9~-------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|------------7-8-7----------7-------------------------------|\nG|--9~--9-9-9-------9-7----7---9~----------------------------|\nD|-----------------------9-----------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\ne|-----------------------------------------------------------|\nB|------------7-8-10-10-10-10-8-7----------------------------|\nG|--9~--9-9-9------------------------------------------------|\nD|-----------------------------------------------------------|\nA|-----------------------------------------------------------|\nE|-----------------------------------------------------------|\n(8:08 min)",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_cruz_de_santiago",
@@ -233052,7 +233596,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "----------------------------------------------------------\n----------------------------------------------------------\n--7--9x-x-x-x----9x-x-x-x----9x-x-x--7-9x-x-x-x--9x-x-x---\n--7--9x-x-x-x----9x-x-x-x----9x-x-x--7-9x-x-x-x--9x-x-x---\n--5--7x-x-x-x----7x-x-x-x----7x-x-x--5-7x-x-x-x--7x-x-x---\n----------------------------------------------------------\n-----------------------------------------------------------\n----12-12-10-8-10-8-7-8-7------12-12-10-8-10-12-13-12------\n--9--------------------------9-----------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n----12-12-10-8-10-8-7-8-7-----7-8-10-8-7--12-10-8-7--------\n--9-------------------------9-----------------------9------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n----------------------8-7----------------------------------\n-----------------9---------9-7-9---------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n--------------------------------------------------\n------------------------------------------------------------\n------------------------------------------------------------\n--9x-x--------------------------5--7--9x-x------------------\n--9x-x--9x-x-x-x--7x-x-x-x-x----5--7--9x-x------------------\n--7x-x--9x-x-x-x--7x-x-x-x-x----3--5--9x-x------------------\n---------7x-x-x-x--5x-x-x-x-x-------------------------------\n------------------------------------------------------------\n------------------------------------------------------------\n------------------------------------------------------------\n---------7--------------------------7----10-9---------------\n--7-9-10---9----7------------7-9-10---9---------------------\n-------------10---7-----------------------------------------\n------------------------------------------------------------\n------------------------------------------------------------\n------------------------------------------------------------\n---------7----------------------------7---------------------\n--7-9-10---9----7--------------7-9-10----9-10-7-------------\n-------------10---7-----------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n--9x-x-x-x-x--------------7x-x-x---------------------------\n--9x-x-x-x-x--9x-x-x-x-x--7x-x-x--7x-x-x--9x-x-------------\n--7x-x-x-x-x--9x-x-x-x-x--5x-x-x--7x-x-x--9x-x-------------\n--------------7x-x-x-x-x----------5x-x-x--7x-x-------------\n------------------------------------------------------------\n----------------------------------------------------------\n----------------------------------10----------------------\n----------------------9--12-11-12----12-11----------------\n-------------------------------------------12-------------\n----------------------------------------------------------\n----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n------9--pm9--pm9----9--9--9---12--------------------------\n------9--pm9--pm9----9--9--9---12--------------------------\n------7--pm7--pm7----7--7--7---10--------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n--9-9-9--9-9-9-12------------------------------------------\n--9-9-9--9-9-9-12--------------9-9-9--9-9-9-12-------------\n--7-7-7--7-7-7-10--------------9-9-9--9-9-9-12-------------\n-------------------------------7-7-7--7-7-7-10-------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n-----------------------------------------9-pm9-pm9-9-9-9-12\n--7-7-7--7-7-7--10x-x-x--10x-x--12x-x-x--9-pm9-pm9-9-9-9-12\n--7-7-7--7-7-7--10x-x-x--10x-x--12x-x-x--7-pm7-pm7-7-7-7-10\n--5-5-5--5-5-5--8-x-x-x--8-x-x--10x-x-x--------------------\n-----------------------------------------------------------\n-----------------------------------------------------------\n--9x-x-x-x-x-----------------------------------------9x-x-x\n--9x-x-x-x-x--9x-x-x-x-x--7x-x-x-x-10x-x-x--12x-x-x--9x-x-x\n--7x-x-x-x-x--9x-x-x-x-x--7x-x-x-x-10x-x-x--12x-x-x--7x-x-x\n--------------7x-x-x-x-x--5x-x-x-x--8x-x-x--10x-x-x--------",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_hasta_que_el_cuerpo_aguante",
@@ -233531,7 +234076,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_maite_zaitut",
@@ -233700,7 +234246,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_duerme",
@@ -234115,7 +234662,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "E|--------|\nB|-3/5/3--|\nG|-2/4/2--|\nD|--------|\nA|--------|\nE|--------|",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_fiesta_pagana",
@@ -234594,7 +235142,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_que_quiera_entender_que_entienda",
@@ -235215,7 +235764,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e//--0--8--7--(5555555555)----/---0--8--7--5------------//\nB//------------------------------------/---------------8--6--5---//\nG//-------------------------------------/-------------------------//\ne//--0--8--7--(5555555555)----/---0--8--7--5------------//\nB//------------------------------------/---------------8--6--5---//\nG//-------------------------------------/-------------------------//\ne//--0--8--7--(5555555555)----/---0--8--10--12--10--8--10-//\nB//------------------------------------/---------------------------//\nG//-------------------------------------/---------------------------//",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_los_renglones_torcidos_de_dios",
@@ -235675,7 +236225,8 @@ window.STANDALONE_SONGS = [
       ]
     ],
     "_editorReadyTabText": "e---3---5----6---\nB---3---5----6---\nG---4---6----7---\nD---5---7----8---\nA---5---7----8---\nE---3---5----6---",
-    "hasTab": true
+    "hasTab": true,
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_dama_del_amanecer_kelpie",
@@ -236281,7 +236832,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_santa_compana",
@@ -236784,7 +237336,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_finisterra",
@@ -237512,7 +238065,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_gaia",
@@ -238244,7 +238798,8 @@ window.STANDALONE_SONGS = [
         }
       ],
       []
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_conquista",
@@ -238729,7 +239284,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_alma",
@@ -239453,7 +240009,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_la_costa_del_silencio",
@@ -239862,7 +240419,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_templo_del_adios",
@@ -240488,7 +241046,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_el_lago",
@@ -240957,7 +241516,8 @@ window.STANDALONE_SONGS = [
           "bold": true
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "mago_de_oz_dime_con_quien_andas",
@@ -241460,7 +242020,8 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "metal"
   },
   {
     "id": "celtian_tu_hechizo",
@@ -241944,6 +242505,7 @@ window.STANDALONE_SONGS = [
           "bold": false
         }
       ]
-    ]
+    ],
+    "genreTag": "punk rock"
   }
 ];
