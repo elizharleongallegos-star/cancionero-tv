@@ -169,10 +169,19 @@ function extractVideoId(url) {
   return str;
 }
 
+var MASTER_GENRE_ORDER_TV = [
+  'punk rock', 'hardcore', 'ska', 'rumba', 'flamenco',
+  'rock', 'metal', 'post hardcore', 'electro', 'instrumental', 'otros'
+];
+
+function getGenreRankTv(tag) {
+  var idx = MASTER_GENRE_ORDER_TV.indexOf(String(tag || '').toLowerCase());
+  return idx >= 0 ? idx : MASTER_GENRE_ORDER_TV.length;
+}
+
 function sortSongsByMasterPlaylistOrder(songsList) {
   if (!Array.isArray(songsList)) return [];
 
-  // Mapear videoId -> posición oficial en la Playlist en vivo
   var playlistVidPos = new Map();
   if (window.STANDALONE_PLAYLIST && Array.isArray(window.STANDALONE_PLAYLIST)) {
     window.STANDALONE_PLAYLIST.forEach(function(item, idx) {
@@ -184,28 +193,74 @@ function sortSongsByMasterPlaylistOrder(songsList) {
     });
   }
 
+  var artistLastPlaylistPos = new Map();
   songsList.forEach(function(s, idx) {
     s.artist = normalizeArtist(s.artist);
     var activeVid = extractVideoId(s.youtube || (s.matchedVideo && s.matchedVideo.id));
+    var isNativeBook = !s.book || s.book === 'principal' || s.book === 'reggaeton' || s.book === 'faltantes';
+    s._inMasterPlaylist = false;
+    s._masterTier = 3;
     if (activeVid && playlistVidPos.has(activeVid)) {
       var livePos = playlistVidPos.get(activeVid);
       s.playlistIndex = livePos;
       s.playlistOrder = livePos;
-    } else if (s.matchedVideo && Number(s.matchedVideo.playlistIndex || s.matchedVideo.index) > 0) {
+      s._inMasterPlaylist = true;
+      s._masterTier = 1;
+    } else if (isNativeBook && s.matchedVideo && Number(s.matchedVideo.playlistIndex || s.matchedVideo.index) > 0) {
       var mvPos = Number(s.matchedVideo.playlistIndex || s.matchedVideo.index);
       s.playlistIndex = mvPos;
       s.playlistOrder = mvPos;
-    } else if (typeof s.playlistIndex === 'number' && s.playlistIndex > 0) {
+      s._inMasterPlaylist = true;
+      s._masterTier = 1;
+    } else if (isNativeBook && typeof s.playlistIndex === 'number' && s.playlistIndex > 0 && s.playlistIndex < 2000) {
       s.playlistOrder = s.playlistIndex;
-    } else if (typeof s.playlistOrder !== 'number') {
-      s.playlistOrder = 9000 + (Number(s.order) || idx);
+      s._inMasterPlaylist = true;
+      s._masterTier = 1;
+    } else {
+      if (!isNativeBook) s.playlistIndex = null;
+      s._fallbackOrder = Number(s.order) || (idx + 1);
+    }
+
+    if (s._inMasterPlaylist) {
+      var aKey = normalizeArtist(s.artist).toLowerCase();
+      var prev = artistLastPlaylistPos.get(aKey) || 0;
+      if (s.playlistOrder > prev) artistLastPlaylistPos.set(aKey, s.playlistOrder);
+    }
+  });
+
+  songsList.forEach(function(s, idx) {
+    if (s._inMasterPlaylist) return;
+    var aKey = normalizeArtist(s.artist).toLowerCase();
+    if (artistLastPlaylistPos.has(aKey)) {
+      s._masterTier = 2;
+      s.playlistOrder = artistLastPlaylistPos.get(aKey) + 0.0001 * (idx + 1);
+    } else {
+      s._masterTier = 3;
+      var gRank = getGenreRankTv(s.genreTag);
+      s.playlistOrder = 50000 + gRank * 5000 + (s._fallbackOrder || idx + 1);
     }
   });
 
   songsList.sort(function(a, b) {
-    var pa = typeof a.playlistOrder === 'number' ? a.playlistOrder : 9999;
-    var pb = typeof b.playlistOrder === 'number' ? b.playlistOrder : 9999;
-    if (pa !== pb) return pa - pb;
+    var bucketA = a._masterTier === 3 ? 3 : 1;
+    var bucketB = b._masterTier === 3 ? 3 : 1;
+    if (bucketA !== bucketB) return bucketA - bucketB;
+    if (bucketA === 1) {
+      var pa = Number(a.playlistOrder) || 99999;
+      var pb = Number(b.playlistOrder) || 99999;
+      if (pa !== pb) return pa - pb;
+      if (a._masterTier !== b._masterTier) return a._masterTier - b._masterTier;
+      var albCmp = String(a.album || '').localeCompare(String(b.album || ''), 'es', { sensitivity: 'base' });
+      if (albCmp !== 0) return albCmp;
+      return (Number(a.order) || 0) - (Number(b.order) || 0);
+    }
+    var ga = getGenreRankTv(a.genreTag);
+    var gb = getGenreRankTv(b.genreTag);
+    if (ga !== gb) return ga - gb;
+    var artCmp = String(a.artist || '').localeCompare(String(b.artist || ''), 'es', { sensitivity: 'base' });
+    if (artCmp !== 0) return artCmp;
+    var albCmp2 = String(a.album || '').localeCompare(String(b.album || ''), 'es', { sensitivity: 'base' });
+    if (albCmp2 !== 0) return albCmp2;
     return (Number(a.order) || 0) - (Number(b.order) || 0);
   });
 
