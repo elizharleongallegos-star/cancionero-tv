@@ -423,6 +423,7 @@ var TV_V4_INITIAL_SEED_MARKS = {
 };
 tvState.songMarks = {};
 tvState.markFilter = 'all'; // 'all', 'fav', 'badChord', 'badLyric', 'badSync', 'badTab', 'errors'
+tvState.genreFilter = 'all'; // 'all' o uno de los 11 géneros SSoT
 
 function tvEmptyMark() {
   return { fav: false, badChord: false, badLyric: false, badSync: false, badTab: false };
@@ -587,16 +588,40 @@ function updateTvMarkCounts() {
   if (e5) e5.textContent = tabC;
   syncTvMarkFilterButtonsUI();
 }
+function syncTvGenreFilterButtonsUI() {
+  var row = document.getElementById('tv-genres-filter-row');
+  if (!row) return;
+  var gf = tvState.genreFilter || 'all';
+  var counts = {};
+  var list = tvState.songs || [];
+  for (var i = 0; i < list.length; i++) {
+    var g = String((list[i] && list[i].genreTag) || 'otros').toLowerCase();
+    counts[g] = (counts[g] || 0) + 1;
+  }
+  row.querySelectorAll('.tv-genre-filter-btn').forEach(function (btn) {
+    var key = String(btn.getAttribute('data-genre-filter') || '').toLowerCase();
+    btn.classList.toggle('active', gf === key);
+    var sp = btn.querySelector('[data-tv-genre-count]');
+    if (sp) sp.textContent = counts[key] || 0;
+  });
+}
+
 function filterTvSongs() {
   const q = normalizeSearch(tvState.searchQuery);
   const artist = tvState.selectedArtist;
   const filter = tvState.currentFilter;
   const markFilter = tvState.markFilter || 'all';
+  const genreFilter = tvState.genreFilter || 'all';
 
   tvState.filteredSongs = tvState.songs.filter(song => {
     // 1. Filtro por conexión
     if (filter === 'matched' && !song.matchedVideo) return false;
     if (filter === 'unmatched' && song.matchedVideo) return false;
+
+    // 1.a Filtro por Género SSoT
+    if (genreFilter !== 'all') {
+      if (String(song.genreTag || 'otros').toLowerCase() !== String(genreFilter).toLowerCase()) return false;
+    }
 
     // 1.b Filtro por Favoritas / Reportes de error
     if (markFilter !== 'all') {
@@ -633,6 +658,7 @@ function filterTvSongs() {
   if (tabMat) tabMat.textContent = tvState.songs.filter(s => s.matchedVideo).length;
   if (tabUnm) tabUnm.textContent = tvState.songs.filter(s => !s.matchedVideo).length;
   updateTvMarkCounts();
+  syncTvGenreFilterButtonsUI();
 
   renderTvSongList();
 }
@@ -863,6 +889,7 @@ function fisherYatesShuffle(arr) {
 
 function tvHasActiveSongFilter() {
   return (tvState.currentFilter && tvState.currentFilter !== 'all') ||
+         (tvState.genreFilter && tvState.genreFilter !== 'all') ||
          (tvState.markFilter && tvState.markFilter !== 'all') ||
          !!tvState.selectedArtist ||
          !!(tvState.searchQuery && String(tvState.searchQuery).trim());
@@ -2480,14 +2507,29 @@ function initTvApp() {
   // Botón e interfaz de Compartir Informe (sin edición, solo registro de marcas/fallas)
   initTvShareMarksModal();
 
-  // Filtros de Favoritas y Reportes de error
+  // Filtros por Géneros SSoT (toggle on/off en el mismo botón)
+  syncTvGenreFilterButtonsUI();
+  document.querySelectorAll('.tv-genre-filter-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var key = String(btn.getAttribute('data-genre-filter') || 'all').toLowerCase();
+      tvState.genreFilter = (tvState.genreFilter === key) ? 'all' : key;
+      syncTvGenreFilterButtonsUI();
+      tvState.shuffleQueue = [];
+      filterTvSongs();
+      if (window.ActionTracker) window.ActionTracker.log('tv_filter_genre', key, tvState.genreFilter);
+    });
+  });
+
+  // Filtros de Favoritas y Reportes de error (toggle on/off en el mismo botón)
   syncTvMarkFilterButtonsUI();
   document.querySelectorAll('.tv-mark-filter-btn').forEach(function(btn) {
     btn.addEventListener('click', function() {
-      tvState.markFilter = btn.getAttribute('data-mark-filter') || 'all';
+      var key = btn.getAttribute('data-mark-filter') || 'all';
+      tvState.markFilter = (tvState.markFilter === key) ? 'all' : key;
       syncTvMarkFilterButtonsUI();
       tvState.shuffleQueue = [];
       filterTvSongs();
+      if (window.ActionTracker) window.ActionTracker.log('tv_filter_mark', key, tvState.markFilter);
     });
   });
 
@@ -3802,4 +3844,50 @@ function setTvSongLanguage(useSpanish) {
       showTvToast('JSON inválido: ' + (e.message || e), 2600);
     }
   });
+})();
+
+// Action & Click Tracker SSoT para Cancionero TV
+(function initTvActionTracker() {
+  if (window.ActionTracker) return;
+  var STORE_KEY = 'cancionero_ssot_action_log_v1';
+  var MAX_ENTRIES = 400;
+  function readEntries() {
+    try { return JSON.parse(localStorage.getItem(STORE_KEY) || '[]') || []; } catch (_) { return []; }
+  }
+  function recordAction(actionType, targetLabel, details) {
+    try {
+      var song = (typeof tvState !== 'undefined' && tvState.currentSong) ? tvState.currentSong : null;
+      var entry = {
+        timestamp: new Date().toISOString(),
+        phase: 'TV_' + ((typeof tvState !== 'undefined' && tvState.viewMode) ? String(tvState.viewMode).toUpperCase() : 'APP'),
+        action: actionType,
+        element: String(targetLabel || '').slice(0, 80),
+        songId: song ? song.id : '',
+        playlistIndex: song && song.playlistIndex ? song.playlistIndex : null,
+        filter: typeof tvState !== 'undefined' ? {
+          book: tvState.activeBook,
+          genre: tvState.genreFilter,
+          mark: tvState.markFilter,
+          artist: tvState.selectedArtist,
+          search: tvState.searchQuery
+        } : null,
+        details: String(details || '').slice(0, 140)
+      };
+      var list = readEntries();
+      list.push(entry);
+      if (list.length > MAX_ENTRIES) list.splice(0, list.length - MAX_ENTRIES);
+      localStorage.setItem(STORE_KEY, JSON.stringify(list));
+    } catch (_) {}
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest('button, .tv-song-item, .score-tb-btn') : null;
+    if (!btn) return;
+    var label = btn.id || btn.getAttribute('data-genre-filter') || btn.getAttribute('data-mark-filter') || (btn.textContent || '').trim().slice(0, 40);
+    recordAction('click', label, '');
+  }, true);
+  window.ActionTracker = {
+    log: recordAction,
+    getEntries: readEntries,
+    clear: function () { try { localStorage.removeItem(STORE_KEY); } catch (_) {} }
+  };
 })();

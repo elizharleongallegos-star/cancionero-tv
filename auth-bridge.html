@@ -18,7 +18,7 @@
     <h2>🎸 Cancionero Móvil</h2>
     <p id="msg">Preparando acceso seguro...</p>
     <button id="btn-start" class="btn" style="display:none;">Continuar</button>
-    <button id="btn-retry" class="btn btn-ok" style="display:none;">Volver a la App</button>
+    <a id="btn-retry" class="btn btn-ok" href="#" style="display:none;text-decoration:none;box-sizing:border-box;">Volver a la App</a>
     <p class="muted" id="sub"></p>
   </div>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -34,13 +34,22 @@
       function sendBack(redirectScheme, providerName, cred, user) {
         const idTok = (cred && cred.idToken) ? cred.idToken : '';
         const accTok = (cred && cred.accessToken) ? cred.accessToken : '';
-        const target = `${redirectScheme}?provider=${encodeURIComponent(providerName)}&idToken=${encodeURIComponent(idTok)}&accessToken=${encodeURIComponent(accTok)}`;
+        const query = `provider=${encodeURIComponent(providerName)}&idToken=${encodeURIComponent(idTok)}&accessToken=${encodeURIComponent(accTok)}`;
+        const customTarget = `${redirectScheme}?${query}`;
+        const isAndroid = /Android/i.test(navigator.userAgent || '');
+        const intentTarget = (isAndroid && redirectScheme === 'cancionero://auth')
+          ? `intent://auth?${query}#Intent;scheme=cancionero;package=com.elizhar.cancioneromovil;end`
+          : customTarget;
         msgEl.textContent = `¡Sesión iniciada (${(user && (user.email || user.displayName)) || providerName})! Volviendo a Cancionero Móvil...`;
         subEl.textContent = 'Si la app no se abre automáticamente, toca el botón verde.';
         btnStart.style.display = 'none';
-        btnRetry.style.display = 'inline-block';
-        btnRetry.onclick = () => { location.href = target; };
-        location.href = target;
+        btnRetry.href = intentTarget;
+        btnRetry.style.display = 'block';
+        try {
+          location.replace(intentTarget);
+        } catch (_) {
+          location.href = customTarget;
+        }
       }
 
       try {

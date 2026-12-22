@@ -2660,3 +2660,39 @@ body.tv-header-hidden .score-panel-toolbar {
   z-index: 15;
   will-change: transform;
 }
+
+.tv-genres-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  background: #080d18;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+}
+
+.tv-genre-filter-btn {
+  height: 26px;
+  padding: 0 7px;
+  background: #0b1324;
+  border: 1px solid #1e293b;
+  border-radius: 6px;
+  color: #94a3b8;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tv-genre-filter-btn:hover,
+.tv-genre-filter-btn:focus {
+  color: #f8fafc;
+  border-color: #38bdf8;
+  outline: none;
+}
+
+.tv-genre-filter-btn.active {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: #38bdf8;
+  color: #7dd3fc;
+}
