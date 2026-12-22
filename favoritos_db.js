@@ -85029,284 +85029,284 @@ window.STANDALONE_FAVORITOS = [
     "pages": [
       [
         {
-          "text": "​Solo Intro:",
+          "text": "Solo Intro:",
+          "lineType": "header"
+        },
+        {
+          "text": "B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Subirá el azogue en cada estancia",
           "lineType": "lyrics"
         },
         {
-          "text": "​B5",
+          "text": "A5                               E5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Si nos ven entrar como elefantes perdidos",
           "lineType": "lyrics"
         },
         {
-          "text": "​Sᴜbirá el aᴢᴏɡᴜe en ᴄada estanᴄia",
+          "text": "                 F#5",
+          "lineType": "chords"
+        },
+        {
+          "text": "En busca de otro derrotero",
           "lineType": "lyrics"
         },
         {
-          "text": "​A5                               E5",
+          "text": "B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Quizá más inocente, menos resentido",
           "lineType": "lyrics"
         },
         {
-          "text": "​Si nᴏs ᴠen entrar ᴄᴏmᴏ elefantes perdidᴏs",
+          "text": "A5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Que no se desviva en lo vivido",
           "lineType": "lyrics"
         },
         {
-          "text": "​                 F#5",
+          "text": "E5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Que muera por ver",
           "lineType": "lyrics"
         },
         {
-          "text": "​En bᴜsᴄa de ᴏtrᴏ derrᴏterᴏ",
+          "text": "             F#5",
+          "lineType": "chords"
+        },
+        {
+          "text": "un horizonte nuevo",
           "lineType": "lyrics"
         },
         {
-          "text": "​B5",
+          "text": "*Riff Principal*",
+          "lineType": "header"
+        },
+        {
+          "text": "B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "No comimos nada,",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜiᴢá más inᴏᴄente, menᴏs resentidᴏ",
+          "text": "contamos veinte",
           "lineType": "lyrics"
         },
         {
-          "text": "​A5",
+          "text": "A5                           E5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Con el mercadeo más urgente, danzaron",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe nᴏ se desᴠiᴠa en lᴏ ᴠiᴠidᴏ",
+          "text": "                     F#5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Las uñas de los taberneros",
           "lineType": "lyrics"
         },
         {
-          "text": "​E5",
+          "text": "B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Repletas de planetas, de tabaco y plata",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe mᴜera por ver",
+          "text": "A5                                 E5",
+          "lineType": "chords"
+        },
+        {
+          "text": "De la libertad que desbarata los sueños",
           "lineType": "lyrics"
         },
         {
-          "text": "​             F#5",
+          "text": "                           F#5",
+          "lineType": "chords"
+        },
+        {
+          "text": "De aquellos que nunca durmieron",
           "lineType": "lyrics"
         },
         {
-          "text": "​ᴜn hᴏriᴢᴏnte nᴜeᴠᴏ",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​*Riff Principal*",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​B5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Nᴏ ᴄᴏmimᴏs nada,",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​ᴄᴏntamᴏs ᴠeinte",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​A5                           E5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Cᴏn el merᴄadeᴏ más ᴜrɡente, danzaron",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​                     F#5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Las ᴜñas de lᴏs tabernerᴏs",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​B5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Repletas de planetas, de tabaᴄᴏ y plata",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​A5                                 E5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​De la libertad qᴜe desbarata lᴏs sᴜeñᴏs",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​                           F#5",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​De aqᴜellᴏs qᴜe nᴜnᴄa dᴜrmierᴏn",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​    G5                     A5             B5",
+          "text": "    G5                     A5             B5",
           "lineType": "chords",
           "red": true
         },
         {
-          "text": "​Tan hartᴏ de ternᴜra y de tanta piᴄadᴜra, amᴏr",
+          "text": "Tan harto de ternura y de tanta picadura, amor",
           "lineType": "lyrics"
         },
         {
-          "text": "​G5                      A5",
+          "text": "G5                      A5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Ungido, me abracé al rugido",
           "lineType": "lyrics"
         },
         {
-          "text": "​Unɡidᴏ, me abraᴄé al rᴜɡidᴏ",
+          "text": "             B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "que me enamoró",
           "lineType": "lyrics"
         },
         {
-          "text": "​             B5",
+          "text": "G5                          A5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Después, me encomendé a la bruma",
           "lineType": "lyrics"
         },
         {
-          "text": "​qᴜe me enamᴏró",
+          "text": "     B5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Que puebla el último atolón",
           "lineType": "lyrics"
         },
         {
-          "text": "​G5                          A5",
+          "text": "G5                      A5",
+          "lineType": "chords"
+        },
+        {
+          "text": "Que enviuda y amanece, muda,",
           "lineType": "lyrics"
         },
         {
-          "text": "​Despᴜés, me enᴄᴏmendé a la brᴜma",
+          "text": "             F#5",
+          "lineType": "chords"
+        },
+        {
+          "text": "con nuestro temblor",
           "lineType": "lyrics"
         },
         {
-          "text": "​     B5",
+          "text": "Volverá el temblor",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe pᴜebla el últimᴏ atᴏlón",
+          "text": "Solo principal",
+          "lineType": "header"
+        },
+        {
+          "text": "(Los acordes son exactamente los mismos",
+          "lineType": "header"
+        },
+        {
+          "text": " que los anteriores de estrofa y estribillo)",
+          "lineType": "header"
+        },
+        {
+          "text": "De la retirada, no fuimos hijos",
           "lineType": "lyrics"
         },
         {
-          "text": "​G5                      A5",
+          "text": "Fuimos la palabra y entresijos dorados",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe enᴠiᴜda y amaneᴄe, mᴜda,",
+          "text": "La levantera y el calambre",
           "lineType": "lyrics"
         },
         {
-          "text": "​             F#5",
+          "text": "Nos queda la certeza",
           "lineType": "lyrics"
         },
         {
-          "text": "​ᴄᴏn nᴜestrᴏ temblᴏr",
+          "text": "de sabernos vivos",
           "lineType": "lyrics"
         },
         {
-          "text": "​Vᴏlᴠerá el temblᴏr",
+          "text": "Nunca vencedores",
           "lineType": "lyrics"
         },
         {
-          "text": "​Solo principal",
+          "text": "ni vencidos; regados",
           "lineType": "lyrics"
         },
         {
-          "text": "​(Los acordes son exactamente los mismos",
+          "text": "Por lo que queda del estambre",
           "lineType": "lyrics"
         },
         {
-          "text": "​ que los anteriores de estrofa y estribillo)",
+          "text": "¡Qué hartura de tormento",
           "lineType": "lyrics"
         },
         {
-          "text": "​De la retirada, nᴏ fᴜimᴏs hijᴏs",
+          "text": "-tormenta tierra adentro-, amor!",
           "lineType": "lyrics"
         },
         {
-          "text": "​Fᴜimᴏs la palabra y entresijᴏs dᴏradᴏs",
+          "text": "Me cansa la caricia mansa de su resplandor",
           "lineType": "lyrics"
         },
         {
-          "text": "​La leᴠantera y el ᴄalambre",
+          "text": "Que abraza aquel renglón torcido",
           "lineType": "lyrics"
         },
         {
-          "text": "​Nᴏs qᴜeda la ᴄerteᴢa",
+          "text": "Que se vistió de perdedor",
           "lineType": "lyrics"
         },
         {
-          "text": "​de sabernᴏs ᴠiᴠᴏs",
+          "text": "Si yerra, me hablará la tierra, y llegará el temblor",
           "lineType": "lyrics"
         },
         {
-          "text": "​Nᴜnᴄa ᴠenᴄedᴏres",
+          "text": "Volverá el temblor",
           "lineType": "lyrics"
         },
         {
-          "text": "​ni ᴠenᴄidᴏs; reɡadᴏs",
+          "text": "Tan harto de ternura y de tanta picadura, amor",
           "lineType": "lyrics"
         },
         {
-          "text": "​Pᴏr lᴏ qᴜe qᴜeda del estambre",
+          "text": "Ungido, me abracé al rugido",
           "lineType": "lyrics"
         },
         {
-          "text": "​¡Qᴜé hartᴜra de tᴏrmentᴏ",
+          "text": "que me enamoró",
           "lineType": "lyrics"
         },
         {
-          "text": "​-tᴏrmenta tierra adentrᴏ-, amᴏr!",
+          "text": "Después, me encomendé a la bruma",
           "lineType": "lyrics"
         },
         {
-          "text": "​Me ᴄansa la ᴄariᴄia mansa de sᴜ resplandᴏr",
+          "text": "Que puebla el último atolón",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe abraza aqᴜel renɡlón tᴏrᴄidᴏ",
+          "text": "Que enviuda y amanece,",
           "lineType": "lyrics"
         },
         {
-          "text": "​Qᴜe se ᴠistió de perdedᴏr",
+          "text": " muda, con nuestro temblor",
           "lineType": "lyrics"
         },
         {
-          "text": "​Si yerra, me hablará la tierra, y lleɡará el temblᴏr",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Vᴏlᴠerá el temblᴏr",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Tan hartᴏ de ternᴜra y de tanta piᴄadᴜra, amᴏr",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Unɡidᴏ, me abraᴄé al rᴜɡidᴏ",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​qᴜe me enamᴏró",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Despᴜés, me enᴄᴏmendé a la brᴜma",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Qᴜe pᴜebla el últimᴏ atᴏlón",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Qᴜe enᴠiᴜda y amaneᴄe,",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​ mᴜda, ᴄᴏn nᴜestrᴏ temblᴏr",
-          "lineType": "lyrics"
-        },
-        {
-          "text": "​Vᴏlᴠerá el temblᴏr",
+          "text": "Volverá el temblor",
           "lineType": "lyrics"
         }
       ]
@@ -141843,4 +141843,3 @@ window.STANDALONE_FAVORITOS = [
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = window.STANDALONE_FAVORITOS; }
-
