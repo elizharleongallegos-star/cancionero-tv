@@ -25,11 +25,35 @@
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script>
     (async function () {
+      const FB_CLIENT_ID = '1825332738529073';
+      const BRIDGE_CANONICAL_URL = 'https://elizharleongallegos-star.github.io/cancionero-tv/auth-bridge.html';
+      const DEFAULT_FIREBASE_CONFIG = {
+        apiKey: "AIzaSyB6dBLSolqDmZvrrzv7lK55BOjhNg0moF0",
+        authDomain: "cancionero-movil.firebaseapp.com",
+        projectId: "cancionero-movil",
+        storageBucket: "cancionero-movil.firebasestorage.app",
+        messagingSenderId: "577842464807",
+        appId: "1:577842464807",
+        measurementId: "G-HTNY787LZB"
+      };
+      DEFAULT_FIREBASE_CONFIG.appId = "1:577842464807:web:9ba40f15ae9ceccd486602";
+
       const qs = new URLSearchParams(location.search);
+      const hashStr = (location.hash || '').replace(/^#/, '');
+      const hs = new URLSearchParams(hashStr);
+
       const msgEl = document.getElementById('msg');
       const subEl = document.getElementById('sub');
       const btnStart = document.getElementById('btn-start');
       const btnRetry = document.getElementById('btn-retry');
+
+      function safeGetStore(k) {
+        try { return localStorage.getItem(k) || sessionStorage.getItem(k) || ''; } catch (_) { return ''; }
+      }
+      function safeSetStore(k, v) {
+        try { localStorage.setItem(k, v); } catch (_) {}
+        try { sessionStorage.setItem(k, v); } catch (_) {}
+      }
 
       function sendBack(redirectScheme, providerName, cred, user) {
         const idTok = (cred && cred.idToken) ? cred.idToken : '';
@@ -53,19 +77,43 @@
       }
 
       try {
-        const cfgRaw = qs.get('cfg') || sessionStorage.getItem('cancionero_auth_cfg');
-        const providerName = qs.get('provider') || sessionStorage.getItem('cancionero_auth_prov') || 'google';
-        const redirectScheme = qs.get('redirect') || sessionStorage.getItem('cancionero_auth_redir') || 'cancionero://auth';
-        if (!cfgRaw) throw new Error('Falta configuración de Firebase.');
-        sessionStorage.setItem('cancionero_auth_cfg', cfgRaw);
-        sessionStorage.setItem('cancionero_auth_prov', providerName);
-        sessionStorage.setItem('cancionero_auth_redir', redirectScheme);
+        const cfgRaw = qs.get('cfg') || safeGetStore('cancionero_auth_cfg') || JSON.stringify(DEFAULT_FIREBASE_CONFIG);
+        const hasFbHash = hs.has('access_token') || hs.get('state') === 'cancionero_fb' || qs.get('state') === 'cancionero_fb';
+        const providerName = hasFbHash
+          ? 'facebook'
+          : (qs.get('provider') || safeGetStore('cancionero_auth_prov') || 'google');
+        const redirectScheme = qs.get('redirect') || safeGetStore('cancionero_auth_redir') || 'cancionero://auth';
 
-        const cfg = JSON.parse(cfgRaw);
+        safeSetStore('cancionero_auth_cfg', cfgRaw);
+        safeSetStore('cancionero_auth_prov', providerName);
+        safeSetStore('cancionero_auth_redir', redirectScheme);
+
+        let cfg = DEFAULT_FIREBASE_CONFIG;
+        try { cfg = JSON.parse(cfgRaw); } catch (_) {}
         if (!firebase.apps.length) firebase.initializeApp(cfg);
         const auth = firebase.auth();
 
-        // 1. Verificar si venimos de un redirect previo (sin re-lanzar jamás en bucle)
+        // 1. Retorno directo OAuth 2.0 de Facebook (sin pasar por firebaseapp.com/__/auth/handler ni depender de sessionStorage por pestaña)
+        const fbAccessToken = hs.get('access_token') || '';
+        if (fbAccessToken) {
+          try { history.replaceState(null, '', location.pathname + location.search); } catch (_) {}
+          msgEl.textContent = 'Conectando cuenta de Facebook...';
+          subEl.textContent = 'Verificando credencial segura en Firebase...';
+          let fbUser = null;
+          try {
+            const fbCred = firebase.auth.FacebookAuthProvider.credential(fbAccessToken);
+            const fbRes = await auth.signInWithCredential(fbCred);
+            fbUser = fbRes && fbRes.user ? fbRes.user : null;
+          } catch (credErr) {
+            console.warn('[auth-bridge] signInWithCredential warning:', credErr);
+          }
+          sendBack(redirectScheme, 'facebook', { accessToken: fbAccessToken, idToken: '' }, fbUser);
+          return;
+        }
+
+        const oauthErr = hs.get('error_description') || qs.get('error_description') || hs.get('error') || qs.get('error') || '';
+
+        // 2. Verificar si venimos de un redirect previo de Firebase (sin re-lanzar jamás en bucle)
         let redirRes = null;
         let redirErr = null;
         try {
@@ -78,50 +126,51 @@
           return;
         }
 
-        // 2. Usar signInWithPopup por gesto directo (evita el bloqueo cross-site de cookies/storage en Chrome Android)
+        // 3. Botón por gesto directo
         const labelProv = providerName === 'facebook' ? 'Facebook' : 'Google';
         btnStart.textContent = `Tocar aquí para entrar con ${labelProv}`;
         btnStart.className = providerName === 'facebook' ? 'btn btn-fb' : 'btn';
         btnStart.style.display = 'inline-block';
 
-        if (redirErr) {
+        if (oauthErr) {
+          msgEl.textContent = `No se completó el acceso con ${labelProv}`;
+          subEl.textContent = String(oauthErr);
+        } else if (redirErr) {
           msgEl.textContent = `No se pudo completar con ${labelProv}`;
-          if (String(redirErr.code || '').includes('operation-not-allowed') && providerName === 'facebook') {
-            subEl.textContent = 'Facebook aún no tiene App ID/Secret activado en Firebase Console. Mientras tanto puedes iniciar sesión con Google o con correo.';
-          } else {
-            subEl.textContent = (redirErr && redirErr.message) || String(redirErr);
-          }
+          subEl.textContent = (redirErr && redirErr.message) || String(redirErr);
         } else {
           msgEl.textContent = `Listo para iniciar sesión con ${labelProv}`;
-          subEl.textContent = 'Al tocar el botón se abrirá la ventana segura para cualquier cuenta.';
+          subEl.textContent = 'Al tocar el botón se abrirá el acceso seguro.';
         }
 
         btnStart.onclick = async () => {
           btnStart.disabled = true;
-          subEl.textContent = `Abriendo ventana de ${labelProv}...`;
+          subEl.textContent = `Abriendo ${labelProv}...`;
+
+          // En Android, la app nativa de Facebook abre el callback en una pestaña nueva de Chrome donde sessionStorage está vacío.
+          // Usando OAuth directo hacia auth-bridge.html + localStorage evitamos el error "falta del estado inicial" de firebaseapp.com.
+          if (providerName === 'facebook') {
+            const redirectUri = /^https?:\/\//i.test(location.origin) && /auth-bridge\.html$/i.test(location.pathname)
+              ? (location.origin + location.pathname)
+              : BRIDGE_CANONICAL_URL;
+            const fbUrl = `https://www.facebook.com/v21.0/dialog/oauth?client_id=${encodeURIComponent(FB_CLIENT_ID)}&redirect_uri=${encodeURIComponent(redirectUri)}&response_type=token&scope=public_profile,email&state=cancionero_fb`;
+            location.href = fbUrl;
+            return;
+          }
+
           try {
-            const provider = providerName === 'facebook'
-              ? new firebase.auth.FacebookAuthProvider()
-              : new firebase.auth.GoogleAuthProvider();
-            if (providerName === 'google') {
-              provider.setCustomParameters({ prompt: 'select_account' });
-            }
+            const provider = new firebase.auth.GoogleAuthProvider();
+            provider.setCustomParameters({ prompt: 'select_account' });
             const popRes = await auth.signInWithPopup(provider);
             if (popRes && popRes.credential) {
               sendBack(redirectScheme, providerName, popRes.credential, popRes.user);
               return;
             }
-            throw new Error('No se recibió credencial del proveedor.');
+            throw new Error('No se recibió credencial de Google.');
           } catch (popErr) {
             btnStart.disabled = false;
-            const code = String((popErr && popErr.code) || '');
-            if (code.includes('operation-not-allowed') && providerName === 'facebook') {
-              msgEl.textContent = 'Facebook pendiente de activar en Firebase';
-              subEl.textContent = 'Falta enlazar App ID y App Secret de Meta for Developers en Firebase Authentication. Google y Correo ya funcionan para cualquier cuenta.';
-            } else {
-              msgEl.textContent = `Error al iniciar con ${labelProv}`;
-              subEl.textContent = (popErr && popErr.message) || String(popErr);
-            }
+            msgEl.textContent = `Error al iniciar con ${labelProv}`;
+            subEl.textContent = (popErr && popErr.message) || String(popErr);
           }
         };
       } catch (err) {
