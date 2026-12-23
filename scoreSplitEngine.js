@@ -1082,45 +1082,23 @@
       return;
     }
 
-    // 5. Borrador IA (solo si el usuario lo activó explícitamente con "Ver borrador IA")
-    if (info.allowAiDraft && (info.hasAudioTab && info.audioTex || info.atTracks)) {
+    // 5. Borrador IA (SOLO Guitarra — sin bajo ni batería, sin F1 ni C.XX superpuestos)
+    if (info.allowAiDraft && ((info.hasAudioTab && info.audioTex) || (info.atTracks && info.atTracks.guitar))) {
       mgr.currentScoreMode = 'audioTab';
       mgr.currentBaseOnsetSec = 0;
       mgr.currentTempoScale = 1.0;
       mgr.currentLoopRiff = false;
       mgr.activeTrackIdx = 0;
 
-      const pillsBox = document.getElementById('score-inst-pills');
-      let selectedTex = info.audioTex;
-      if (info.atTracks && typeof info.atTracks === 'object') {
-        const avail = ['guitar', 'bass', 'drums'].filter(k => info.atTracks[k]);
-        if (avail.length > 0) {
-          if (!avail.includes(mgr.activeAtInst)) mgr.activeAtInst = avail[0];
-          const trData = info.atTracks[mgr.activeAtInst];
-          selectedTex = typeof trData === 'string' ? trData : (expandAudioTabToAlphaTex(trData) || info.audioTex);
-          if (pillsBox) {
-            const labels = { guitar: '🎸 Guitarra', bass: '🎸 Bajo', drums: '🥁 Batería' };
-            pillsBox.style.display = 'inline-flex';
-            pillsBox.innerHTML = avail.map(k => `<button type="button" class="score-inst-pill ${k === mgr.activeAtInst ? 'active' : ''}" data-inst="${k}">${labels[k]}</button>`).join('');
-            pillsBox.querySelectorAll('.score-inst-pill').forEach(btn => {
-              btn.onclick = () => {
-                mgr.activeAtInst = btn.dataset.inst || 'guitar';
-                mgr.lastLoadedKey = '';
-                openRealAlphaTab(song, getSongScoreInfo(song));
-              };
-            });
-          }
-        }
-      } else if (pillsBox) {
-        pillsBox.style.display = 'none';
-        pillsBox.innerHTML = '';
-      }
+      const gTrack = (info.atTracks && info.atTracks.guitar) ? info.atTracks.guitar : null;
+      const selectedTex = gTrack
+        ? (typeof gTrack === 'string' ? gTrack : (expandAudioTabToAlphaTex(gTrack) || info.audioTex))
+        : info.audioTex;
 
-      const loadKey = `audiotab:${song.id}:${mgr.activeAtInst}:${(selectedTex || '').length}`;
-      if (badge) {
-        const tagVer = info.atModel === 'tab_ai_v2' ? '🤖 Tab AI v2' : '🤖 Borrador IA';
-        badge.textContent = info.atF1 != null ? `${tagVer} · F1 ${Math.round(info.atF1 * 100)}%` : tagVer;
-      }
+      const loadKey = `audiotab:${song.id}:guitar:${(selectedTex || '').length}`;
+      if (badge) badge.textContent = '🎸 Tab';
+      const expEl = document.getElementById('score-exp-badge');
+      if (expEl) expEl.style.display = 'inline-flex';
       if (selectedTex && mgr.lastLoadedKey !== loadKey) {
         mgr.lastLoadedKey = loadKey;
         mgr.renderedTimeline = null;
