@@ -359,10 +359,53 @@
     }
   }
 
+  function translateAuthErrorEs(e) {
+    const code = String((e && e.code) || '');
+    if (code === 'auth/account-exists-with-different-credential') {
+      return 'Tu correo ya existe con otro proveedor (Google). Inicia sesión con Google una vez para vincular ambas cuentas.';
+    }
+    if (code === 'auth/invalid-credential' || code === 'auth/wrong-password') return 'Correo o contraseña incorrectos.';
+    if (code === 'auth/user-not-found') return 'No existe una cuenta con ese correo.';
+    if (code === 'auth/email-already-in-use') return 'Ese correo ya está registrado. Toca "Entrar".';
+    if (code === 'auth/popup-closed-by-user') return 'Se cerró la ventana antes de completar el acceso.';
+    if (code === 'auth/network-request-failed') return 'Sin conexión a internet para verificar la cuenta.';
+    if (code === 'auth/operation-not-allowed') return 'Este proveedor aún no está habilitado en Firebase.';
+    return (e && e.message) ? String(e.message) : String(e || 'Error de autenticación');
+  }
+
+  function openAccountModalIfPossible() {
+    const m = document.getElementById('modal-account');
+    if (m) {
+      m.classList.add('active');
+      m.setAttribute('aria-hidden', 'false');
+    }
+  }
+
+  async function maybeLinkPendingFacebook(user) {
+    try {
+      const pendingTok = localStorage.getItem('cancionero_pending_fb_link') || '';
+      if (!pendingTok || !user || user.isAnonymous) return false;
+      localStorage.removeItem('cancionero_pending_fb_link');
+      const fbCred = window.firebase.auth.FacebookAuthProvider.credential(pendingTok);
+      await user.linkWithCredential(fbCred);
+      mgr.statusText = 'Conectado (Google y Facebook vinculados en tu misma cuenta)';
+      notifyUI();
+      return true;
+    } catch (linkErr) {
+      const c = String((linkErr && linkErr.code) || '');
+      if (c === 'auth/provider-already-linked' || c === 'auth/credential-already-in-use') {
+        mgr.statusText = 'Conectado (Google y Facebook ya vinculados)';
+        notifyUI();
+        return true;
+      }
+      return false;
+    }
+  }
+
   async function loginWithProvider(providerName) {
     const ok = await initIfConfigured();
     if (!ok) {
-      throw new Error('Configura Firebase primero en "Configuración Firebase".');
+      throw new Error('Firebase aún no está disponible sin conexión.');
     }
     if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === 'function') {
       const cfg = encodeURIComponent(JSON.stringify(getFirebaseConfig()));
@@ -373,10 +416,28 @@
     const provider = providerName === 'facebook'
       ? new window.firebase.auth.FacebookAuthProvider()
       : new window.firebase.auth.GoogleAuthProvider();
-    const res = await mgr.auth.signInWithPopup(provider);
-    mgr.user = res.user;
-    attachUserSyncListeners(res.user);
-    return { user: res.user };
+    if (providerName === 'google') provider.setCustomParameters({ prompt: 'select_account' });
+    try {
+      if (mgr.auth.currentUser && !mgr.auth.currentUser.isAnonymous && providerName === 'facebook') {
+        const linked = await mgr.auth.currentUser.linkWithPopup(provider);
+        mgr.user = linked.user;
+        mgr.statusText = 'Conectado (Google y Facebook vinculados)';
+        notifyUI();
+        return { user: linked.user };
+      }
+      const res = await mgr.auth.signInWithPopup(provider);
+      mgr.user = res.user;
+      if (providerName === 'google') await maybeLinkPendingFacebook(res.user);
+      attachUserSyncListeners(res.user);
+      return { user: res.user };
+    } catch (e) {
+      if (e && e.code === 'auth/account-exists-with-different-credential' && e.credential && providerName === 'facebook') {
+        try {
+          if (e.credential.accessToken) localStorage.setItem('cancionero_pending_fb_link', e.credential.accessToken);
+        } catch (_) {}
+      }
+      throw new Error(translateAuthErrorEs(e));
+    }
   }
 
   async function loginWithEmail(email, password, isRegister = false) {
@@ -484,11 +545,13 @@
 
   // Deep Link callback desde MainActivity Android cuando vuelve del navegador externo
   window.onNativeAuthCallback = async function (deepUrl) {
+    let provider = '';
+    let accessToken = '';
     try {
       const u = new URL(String(deepUrl || ''));
-      const provider = u.searchParams.get('provider') || '';
+      provider = u.searchParams.get('provider') || '';
       const idToken = u.searchParams.get('idToken') || '';
-      const accessToken = u.searchParams.get('accessToken') || '';
+      accessToken = u.searchParams.get('accessToken') || '';
       const ok = await initIfConfigured();
       if (!ok) return;
       let cred = null;
@@ -497,14 +560,48 @@
       } else if (provider === 'google' && (idToken || accessToken)) {
         cred = window.firebase.auth.GoogleAuthProvider.credential(idToken || null, accessToken || null);
       }
-      if (cred) {
-        const res = await mgr.auth.signInWithCredential(cred);
-        mgr.user = res.user;
-        attachUserSyncListeners(res.user);
+      if (!cred) return;
+
+      // Si ya hay una sesión activa con otro proveedor, vincular directamente
+      if (mgr.auth.currentUser && !mgr.auth.currentUser.isAnonymous && provider === 'facebook') {
+        try {
+          const linked = await mgr.auth.currentUser.linkWithCredential(cred);
+          mgr.user = linked.user;
+          mgr.statusText = 'Conectado (Google y Facebook vinculados en tu misma cuenta)';
+          attachUserSyncListeners(linked.user);
+          return;
+        } catch (linkErr) {
+          const lc = String((linkErr && linkErr.code) || '');
+          if (lc === 'auth/provider-already-linked') {
+            mgr.statusText = 'Conectado (Facebook ya está vinculado a tu cuenta)';
+            notifyUI();
+            return;
+          }
+        }
       }
+
+      const res = await mgr.auth.signInWithCredential(cred);
+      mgr.user = res.user;
+      if (provider === 'google') {
+        await maybeLinkPendingFacebook(res.user);
+      }
+      attachUserSyncListeners(res.user);
     } catch (e) {
-      mgr.statusText = 'Error en retorno de autenticación: ' + (e.message || e);
+      const code = String((e && e.code) || '');
+      if (code === 'auth/account-exists-with-different-credential') {
+        if (provider === 'facebook' && accessToken) {
+          try { localStorage.setItem('cancionero_pending_fb_link', accessToken); } catch (_) {}
+          mgr.statusText = 'Tu correo ya tiene cuenta con Google. Toca "Google" una vez para vincular Facebook a esa misma cuenta.';
+        } else {
+          mgr.statusText = 'Tu correo ya existe con otro proveedor. Inicia sesión con ese proveedor para vincular ambas cuentas.';
+        }
+        notifyUI();
+        openAccountModalIfPossible();
+        return;
+      }
+      mgr.statusText = 'Error al conectar: ' + translateAuthErrorEs(e);
       notifyUI();
+      openAccountModalIfPossible();
     }
   };
 

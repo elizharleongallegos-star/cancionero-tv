@@ -105,6 +105,7 @@
     forcedModeForCurrentSong: null, // 'songsterr' | 'alphatab' | null
     api: null,
     activeTrackIdx: 0,
+    activeAtInst: 'guitar', // 'guitar' | 'bass' | 'drums' para meta.atTracks
     currentSong: null,
     currentScoreMode: null, // 'customGp' | 'realGp' | 'asciiRiff' | 'empty'
     allowAiDraftForSongId: null, // solo muestra meta.at si el usuario pulsa "Ver borrador IA"
@@ -314,6 +315,9 @@
       tabStartSec: (meta && Number(meta.tabStartSec)) || gpOffsetSec,
       hasAudioTab,
       audioTex: hasAudioTab ? expandAudioTabToAlphaTex(meta.at) : null,
+      atTracks: (meta && meta.atTracks && typeof meta.atTracks === 'object') ? meta.atTracks : null,
+      atModel: (meta && meta.atModel) || 'legacy',
+      atF1: (meta && meta.atF1 != null) ? Number(meta.atF1) : null,
       songsterrId,
       songsterrUrl,
       songsterrSearchUrl,
@@ -800,13 +804,13 @@
         notationStaffPaddingTop: 2,
         notationStaffPaddingBottom: 2,
         resources: {
-          staffLineColor: '#71717a',
-          barSeparatorColor: '#a1a1aa',
-          barNumberColor: '#9ca3af',
-          mainGlyphColor: '#ffffff',
-          secondaryGlyphColor: '#d4d4d8',
-          scoreInfoColor: '#38bdf8',
-          tablatureFont: '700 13px Arial, sans-serif'
+          staffLineColor: '#475569',
+          barSeparatorColor: '#64748b',
+          barNumberColor: '#38bdf8',
+          mainGlyphColor: '#f8fafc',
+          secondaryGlyphColor: '#cbd5e1',
+          scoreInfoColor: '#7dd3fc',
+          tablatureFont: '800 13.5px Inter, system-ui, sans-serif'
         }
       },
       notation: {
@@ -1079,22 +1083,52 @@
     }
 
     // 5. Borrador IA (solo si el usuario lo activó explícitamente con "Ver borrador IA")
-    if (info.allowAiDraft && info.hasAudioTab && info.audioTex) {
+    if (info.allowAiDraft && (info.hasAudioTab && info.audioTex || info.atTracks)) {
       mgr.currentScoreMode = 'audioTab';
       mgr.currentBaseOnsetSec = 0;
       mgr.currentTempoScale = 1.0;
       mgr.currentLoopRiff = false;
       mgr.activeTrackIdx = 0;
-      const loadKey = `audiotab:${song.id}:${info.audioTex.length}`;
-      if (badge) badge.textContent = '🤖 Borrador IA';
-      if (mgr.lastLoadedKey !== loadKey) {
+
+      const pillsBox = document.getElementById('score-inst-pills');
+      let selectedTex = info.audioTex;
+      if (info.atTracks && typeof info.atTracks === 'object') {
+        const avail = ['guitar', 'bass', 'drums'].filter(k => info.atTracks[k]);
+        if (avail.length > 0) {
+          if (!avail.includes(mgr.activeAtInst)) mgr.activeAtInst = avail[0];
+          const trData = info.atTracks[mgr.activeAtInst];
+          selectedTex = typeof trData === 'string' ? trData : (expandAudioTabToAlphaTex(trData) || info.audioTex);
+          if (pillsBox) {
+            const labels = { guitar: '🎸 Guitarra', bass: '🎸 Bajo', drums: '🥁 Batería' };
+            pillsBox.style.display = 'inline-flex';
+            pillsBox.innerHTML = avail.map(k => `<button type="button" class="score-inst-pill ${k === mgr.activeAtInst ? 'active' : ''}" data-inst="${k}">${labels[k]}</button>`).join('');
+            pillsBox.querySelectorAll('.score-inst-pill').forEach(btn => {
+              btn.onclick = () => {
+                mgr.activeAtInst = btn.dataset.inst || 'guitar';
+                mgr.lastLoadedKey = '';
+                openRealAlphaTab(song, getSongScoreInfo(song));
+              };
+            });
+          }
+        }
+      } else if (pillsBox) {
+        pillsBox.style.display = 'none';
+        pillsBox.innerHTML = '';
+      }
+
+      const loadKey = `audiotab:${song.id}:${mgr.activeAtInst}:${(selectedTex || '').length}`;
+      if (badge) {
+        const tagVer = info.atModel === 'tab_ai_v2' ? '🤖 Tab AI v2' : '🤖 Borrador IA';
+        badge.textContent = info.atF1 != null ? `${tagVer} · F1 ${Math.round(info.atF1 * 100)}%` : tagVer;
+      }
+      if (selectedTex && mgr.lastLoadedKey !== loadKey) {
         mgr.lastLoadedKey = loadKey;
         mgr.renderedTimeline = null;
         const trackSel = document.getElementById('score-track-select');
         const btnTrackCycle = document.getElementById('btn-score-track-cycle');
         if (trackSel) trackSel.style.display = 'none';
         if (btnTrackCycle) btnTrackCycle.style.display = 'none';
-        api.tex(info.audioTex, [0]);
+        api.tex(selectedTex, [0]);
         const scroller = document.getElementById('score-scroll-container');
         if (scroller) scroller.scrollLeft = 0;
       }

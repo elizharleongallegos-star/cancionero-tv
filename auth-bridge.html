@@ -7,7 +7,9 @@
   <style>
     body { background:#0b1120; color:#e2e8f0; font-family:system-ui,-apple-system,sans-serif; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; padding:20px; text-align:center; }
     .card { background:#111827; border:1px solid #334155; border-radius:16px; padding:24px; max-width:390px; width:100%; box-shadow:0 10px 30px rgba(0,0,0,0.45); }
-    .btn { margin-top:14px; padding:13px 18px; border-radius:10px; border:0; background:#2563eb; color:#fff; font-weight:700; font-size:15px; cursor:pointer; width:100%; }
+    .spinner { width:28px; height:28px; margin:12px auto; border-radius:50%; border:3px solid rgba(56,189,248,0.22); border-top-color:#38bdf8; animation:sp 0.75s linear infinite; }
+    @keyframes sp { to { transform:rotate(360deg); } }
+    .btn { margin-top:14px; padding:13px 18px; border-radius:10px; border:0; background:#2563eb; color:#fff; font-weight:700; font-size:15px; cursor:pointer; width:100%; box-sizing:border-box; text-decoration:none; display:block; }
     .btn-fb { background:#1877f2; }
     .btn-ok { background:#059669; }
     .muted { color:#94a3b8; font-size:13px; margin-top:10px; line-height:1.45; }
@@ -16,59 +18,67 @@
 <body>
   <div class="card">
     <h2>🎸 Cancionero Móvil</h2>
-    <p id="msg">Preparando acceso seguro...</p>
-    <button id="btn-start" class="btn" style="display:none;">Continuar</button>
-    <a id="btn-retry" class="btn btn-ok" href="#" style="display:none;text-decoration:none;box-sizing:border-box;">Volver a la App</a>
+    <div id="spin" class="spinner"></div>
+    <p id="msg">Abriendo acceso seguro...</p>
+    <button id="btn-retry-auth" class="btn" style="display:none;">Reintentar</button>
+    <a id="btn-back-app" class="btn btn-ok" href="#" style="display:none;">Volver a la App</a>
     <p class="muted" id="sub"></p>
   </div>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script>
-    (async function () {
+    (function () {
       const FB_CLIENT_ID = '1825332738529073';
+      const GOOGLE_WEB_CLIENT_ID = '577842464807-f5orc71e2stp04vgh5p3ubrip0aihniq.apps.googleusercontent.com';
       const BRIDGE_CANONICAL_URL = 'https://elizharleongallegos-star.github.io/cancionero-tv/auth-bridge.html';
-      const DEFAULT_FIREBASE_CONFIG = {
-        apiKey: "AIzaSyB6dBLSolqDmZvrrzv7lK55BOjhNg0moF0",
-        authDomain: "cancionero-movil.firebaseapp.com",
-        projectId: "cancionero-movil",
-        storageBucket: "cancionero-movil.firebasestorage.app",
-        messagingSenderId: "577842464807",
-        appId: "1:577842464807",
-        measurementId: "G-HTNY787LZB"
-      };
-      DEFAULT_FIREBASE_CONFIG.appId = "1:577842464807:web:9ba40f15ae9ceccd486602";
 
       const qs = new URLSearchParams(location.search);
-      const hashStr = (location.hash || '').replace(/^#/, '');
-      const hs = new URLSearchParams(hashStr);
-
+      const hs = new URLSearchParams((location.hash || '').replace(/^#/, ''));
+      const spinEl = document.getElementById('spin');
       const msgEl = document.getElementById('msg');
       const subEl = document.getElementById('sub');
-      const btnStart = document.getElementById('btn-start');
-      const btnRetry = document.getElementById('btn-retry');
+      const btnRetry = document.getElementById('btn-retry-auth');
+      const btnBack = document.getElementById('btn-back-app');
 
-      function safeGetStore(k) {
+      function safeGet(k) {
         try { return localStorage.getItem(k) || sessionStorage.getItem(k) || ''; } catch (_) { return ''; }
       }
-      function safeSetStore(k, v) {
+      function safeSet(k, v) {
         try { localStorage.setItem(k, v); } catch (_) {}
         try { sessionStorage.setItem(k, v); } catch (_) {}
       }
+      function safeDel(k) {
+        try { localStorage.removeItem(k); } catch (_) {}
+        try { sessionStorage.removeItem(k); } catch (_) {}
+      }
 
-      function sendBack(redirectScheme, providerName, cred, user) {
-        const idTok = (cred && cred.idToken) ? cred.idToken : '';
-        const accTok = (cred && cred.accessToken) ? cred.accessToken : '';
-        const query = `provider=${encodeURIComponent(providerName)}&idToken=${encodeURIComponent(idTok)}&accessToken=${encodeURIComponent(accTok)}`;
+      function getRedirectUri() {
+        return (/^https?:\/\//i.test(location.origin) && /auth-bridge\.html$/i.test(location.pathname))
+          ? (location.origin + location.pathname)
+          : BRIDGE_CANONICAL_URL;
+      }
+
+      function buildOAuthUrl(providerName) {
+        const redirectUri = getRedirectUri();
+        if (providerName === 'facebook') {
+          return `https://www.facebook.com/v21.0/dialog/oauth?client_id=${encodeURIComponent(FB_CLIENT_ID)}&redirect_uri=${encodeURIComponent(redirectUri)}&response_type=token&scope=public_profile,email&state=cancionero_fb`;
+        }
+        const nonce = Math.random().toString(36).slice(2) + Date.now().toString(36);
+        safeSet('cancionero_google_nonce', nonce);
+        return `https://accounts.google.com/o/oauth2/v2/auth?client_id=${encodeURIComponent(GOOGLE_WEB_CLIENT_ID)}&redirect_uri=${encodeURIComponent(redirectUri)}&response_type=id_token%20token&scope=openid%20email%20profile&prompt=select_account&nonce=${encodeURIComponent(nonce)}&state=cancionero_google`;
+      }
+
+      function sendBack(redirectScheme, providerName, idToken, accessToken) {
+        safeDel('cancionero_auth_inflight');
+        const query = `provider=${encodeURIComponent(providerName)}&idToken=${encodeURIComponent(idToken || '')}&accessToken=${encodeURIComponent(accessToken || '')}`;
         const customTarget = `${redirectScheme}?${query}`;
         const isAndroid = /Android/i.test(navigator.userAgent || '');
         const intentTarget = (isAndroid && redirectScheme === 'cancionero://auth')
           ? `intent://auth?${query}#Intent;scheme=cancionero;package=com.elizhar.cancioneromovil;end`
           : customTarget;
-        msgEl.textContent = `¡Sesión iniciada (${(user && (user.email || user.displayName)) || providerName})! Volviendo a Cancionero Móvil...`;
-        subEl.textContent = 'Si la app no se abre automáticamente, toca el botón verde.';
-        btnStart.style.display = 'none';
-        btnRetry.href = intentTarget;
-        btnRetry.style.display = 'block';
+        msgEl.textContent = `¡Listo! Volviendo a Cancionero Móvil...`;
+        subEl.textContent = 'Si la app no se abre sola, toca el botón verde.';
+        btnRetry.style.display = 'none';
+        btnBack.href = intentTarget;
+        btnBack.style.display = 'block';
         try {
           location.replace(intentTarget);
         } catch (_) {
@@ -76,107 +86,63 @@
         }
       }
 
-      try {
-        const cfgRaw = qs.get('cfg') || safeGetStore('cancionero_auth_cfg') || JSON.stringify(DEFAULT_FIREBASE_CONFIG);
-        const hasFbHash = hs.has('access_token') || hs.get('state') === 'cancionero_fb' || qs.get('state') === 'cancionero_fb';
-        const providerName = hasFbHash
-          ? 'facebook'
-          : (qs.get('provider') || safeGetStore('cancionero_auth_prov') || 'google');
-        const redirectScheme = qs.get('redirect') || safeGetStore('cancionero_auth_redir') || 'cancionero://auth';
-
-        safeSetStore('cancionero_auth_cfg', cfgRaw);
-        safeSetStore('cancionero_auth_prov', providerName);
-        safeSetStore('cancionero_auth_redir', redirectScheme);
-
-        let cfg = DEFAULT_FIREBASE_CONFIG;
-        try { cfg = JSON.parse(cfgRaw); } catch (_) {}
-        if (!firebase.apps.length) firebase.initializeApp(cfg);
-        const auth = firebase.auth();
-
-        // 1. Retorno directo OAuth 2.0 de Facebook (sin pasar por firebaseapp.com/__/auth/handler ni depender de sessionStorage por pestaña)
-        const fbAccessToken = hs.get('access_token') || '';
-        if (fbAccessToken) {
-          try { history.replaceState(null, '', location.pathname + location.search); } catch (_) {}
-          msgEl.textContent = 'Conectando cuenta de Facebook...';
-          subEl.textContent = 'Verificando credencial segura en Firebase...';
-          let fbUser = null;
-          try {
-            const fbCred = firebase.auth.FacebookAuthProvider.credential(fbAccessToken);
-            const fbRes = await auth.signInWithCredential(fbCred);
-            fbUser = fbRes && fbRes.user ? fbRes.user : null;
-          } catch (credErr) {
-            console.warn('[auth-bridge] signInWithCredential warning:', credErr);
-          }
-          sendBack(redirectScheme, 'facebook', { accessToken: fbAccessToken, idToken: '' }, fbUser);
-          return;
-        }
-
-        const oauthErr = hs.get('error_description') || qs.get('error_description') || hs.get('error') || qs.get('error') || '';
-
-        // 2. Verificar si venimos de un redirect previo de Firebase (sin re-lanzar jamás en bucle)
-        let redirRes = null;
-        let redirErr = null;
-        try {
-          redirRes = await auth.getRedirectResult();
-        } catch (e) {
-          redirErr = e;
-        }
-        if (redirRes && redirRes.credential) {
-          sendBack(redirectScheme, providerName, redirRes.credential, redirRes.user);
-          return;
-        }
-
-        // 3. Botón por gesto directo
-        const labelProv = providerName === 'facebook' ? 'Facebook' : 'Google';
-        btnStart.textContent = `Tocar aquí para entrar con ${labelProv}`;
-        btnStart.className = providerName === 'facebook' ? 'btn btn-fb' : 'btn';
-        btnStart.style.display = 'inline-block';
-
-        if (oauthErr) {
-          msgEl.textContent = `No se completó el acceso con ${labelProv}`;
-          subEl.textContent = String(oauthErr);
-        } else if (redirErr) {
-          msgEl.textContent = `No se pudo completar con ${labelProv}`;
-          subEl.textContent = (redirErr && redirErr.message) || String(redirErr);
-        } else {
-          msgEl.textContent = `Listo para iniciar sesión con ${labelProv}`;
-          subEl.textContent = 'Al tocar el botón se abrirá el acceso seguro.';
-        }
-
-        btnStart.onclick = async () => {
-          btnStart.disabled = true;
-          subEl.textContent = `Abriendo ${labelProv}...`;
-
-          // En Android, la app nativa de Facebook abre el callback en una pestaña nueva de Chrome donde sessionStorage está vacío.
-          // Usando OAuth directo hacia auth-bridge.html + localStorage evitamos el error "falta del estado inicial" de firebaseapp.com.
-          if (providerName === 'facebook') {
-            const redirectUri = /^https?:\/\//i.test(location.origin) && /auth-bridge\.html$/i.test(location.pathname)
-              ? (location.origin + location.pathname)
-              : BRIDGE_CANONICAL_URL;
-            const fbUrl = `https://www.facebook.com/v21.0/dialog/oauth?client_id=${encodeURIComponent(FB_CLIENT_ID)}&redirect_uri=${encodeURIComponent(redirectUri)}&response_type=token&scope=public_profile,email&state=cancionero_fb`;
-            location.href = fbUrl;
-            return;
-          }
-
-          try {
-            const provider = new firebase.auth.GoogleAuthProvider();
-            provider.setCustomParameters({ prompt: 'select_account' });
-            const popRes = await auth.signInWithPopup(provider);
-            if (popRes && popRes.credential) {
-              sendBack(redirectScheme, providerName, popRes.credential, popRes.user);
-              return;
-            }
-            throw new Error('No se recibió credencial de Google.');
-          } catch (popErr) {
-            btnStart.disabled = false;
-            msgEl.textContent = `Error al iniciar con ${labelProv}`;
-            subEl.textContent = (popErr && popErr.message) || String(popErr);
-          }
+      function showError(labelProv, detail, providerName) {
+        safeDel('cancionero_auth_inflight');
+        spinEl.style.display = 'none';
+        msgEl.textContent = `No se completó el acceso con ${labelProv}`;
+        subEl.textContent = detail;
+        btnRetry.textContent = `Reintentar con ${labelProv}`;
+        btnRetry.className = providerName === 'facebook' ? 'btn btn-fb' : 'btn';
+        btnRetry.style.display = 'block';
+        btnRetry.onclick = () => {
+          safeSet('cancionero_auth_inflight', String(Date.now()));
+          location.replace(buildOAuthUrl(providerName));
         };
-      } catch (err) {
-        msgEl.textContent = 'No se pudo completar el inicio de sesión';
-        subEl.textContent = (err && err.message) || String(err);
       }
+
+      const redirectScheme = qs.get('redirect') || safeGet('cancionero_auth_redir') || 'cancionero://auth';
+      if (qs.get('redirect')) safeSet('cancionero_auth_redir', redirectScheme);
+
+      const stateHash = hs.get('state') || qs.get('state') || '';
+      const idToken = hs.get('id_token') || '';
+      const accessToken = hs.get('access_token') || '';
+      const oauthErr = hs.get('error_description') || qs.get('error_description') || hs.get('error') || qs.get('error') || '';
+
+      const detectedProvider = stateHash === 'cancionero_google' || !!idToken
+        ? 'google'
+        : (stateHash === 'cancionero_fb' || !!accessToken
+            ? 'facebook'
+            : (qs.get('provider') || safeGet('cancionero_auth_prov') || 'google'));
+
+      safeSet('cancionero_auth_prov', detectedProvider);
+      const labelProv = detectedProvider === 'facebook' ? 'Facebook' : 'Google';
+
+      // 1. Retorno con token (Google o Facebook): regresar directo a la app sin pantallas intermedias
+      if (idToken || accessToken) {
+        try { history.replaceState(null, '', location.pathname); } catch (_) {}
+        sendBack(redirectScheme, detectedProvider, idToken, accessToken);
+        return;
+      }
+
+      // 2. Error devuelto por el proveedor: frenar y mostrar botón de reintento (cero bucles)
+      if (oauthErr) {
+        try { history.replaceState(null, '', location.pathname); } catch (_) {}
+        showError(labelProv, String(oauthErr), detectedProvider);
+        return;
+      }
+
+      // 3. Entrada fresca desde la app: redirigir de inmediato al proveedor (SIN pantalla de "Tocar aquí")
+      const inflightTs = parseInt(safeGet('cancionero_auth_inflight') || '0', 10);
+      const isFreshAppCall = qs.has('provider');
+      if (isFreshAppCall || !inflightTs || (Date.now() - inflightTs) > 25000) {
+        safeSet('cancionero_auth_inflight', String(Date.now()));
+        msgEl.textContent = `Conectando con ${labelProv}...`;
+        location.replace(buildOAuthUrl(detectedProvider));
+        return;
+      }
+
+      // 4. Protección anti-bucle si el hash volvió vacío sin token ni error
+      showError(labelProv, 'No se recibió respuesta del proveedor. Toca para intentar de nuevo.', detectedProvider);
     })();
   </script>
 </body>
