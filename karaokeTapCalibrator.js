@@ -189,6 +189,9 @@ class KaraokeSyncController {
                 const typeCode = Number(item[2] !== undefined && item[2] !== null ? item[2] : 0); // 0 = Letra, 1 = Acordes, 2 = Sección/Meta
                 const text = String(item[3] !== undefined && item[3] !== null ? item[3] : '').trim();
                 const wordStarts = Array.isArray(item[4]) ? item[4].map(Number) : [];
+                const vocalStyle = (typeof item[5] === 'string' && item[5]) ? item[5] : 'normal';
+                const screamWordIdxs = Array.isArray(item[6]) ? item[6].map(Number) : [];
+                const outOfSyncFlag = Boolean(item[7] === 'out_of_sync');
 
                 if (typeCode === 0 && wordStarts.length >= 2 && wordStarts[0] < 2.2 && (wordStarts[1] - wordStarts[0]) > 4.0) {
                     wordStarts[0] = Math.max(0, Number((wordStarts[1] - 0.45).toFixed(2)));
@@ -224,6 +227,9 @@ class KaraokeSyncController {
                     start: Number(start.toFixed(2)),
                     end: Number(end.toFixed(2)),
                     words,
+                    vocalStyle,
+                    screamWordIdxs,
+                    outOfSync: outOfSyncFlag,
                     attachedChordsLine: null
                 };
             }
@@ -461,40 +467,40 @@ class KaraokeSyncController {
         const effectiveTime = Math.max(0, (Number(rawCurrentTimeSec) || 0) + (Number(this.globalOffsetSec) || 0));
         let activeIdx = -1;
 
-        // Anticipación de lectura clara: 0.72s línea y 0.40s palabra para que cada palabra se alumbre justo antes de cantarse
-        const WORD_LEAD_SEC = 0.40;
-        const LINE_LEAD_SEC = 0.72;
+        // Anticipación ajustada v4.8: 0.28s línea y 0.18s palabra (elimina entradas adelantadas)
+        const WORD_LEAD_SEC = 0.18;
+        const LINE_LEAD_SEC = 0.28;
         const cantables = this.lines.filter(l => l.cantable);
 
         for (let ci = 0; ci < cantables.length; ci++) {
             const line = cantables[ci];
             const nextLine = ci + 1 < cantables.length ? cantables[ci + 1] : null;
-            // Si la siguiente línea ya entró en su ventana de anticipación y la actual está cerrando (< 0.25s para terminar), avanzar sin demora
-            const nextEntering = nextLine && effectiveTime >= (nextLine.start - LINE_LEAD_SEC) && effectiveTime >= (line.end - 0.22);
-            if (!nextEntering && effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= line.end + 0.15) {
+            // Si la siguiente línea ya entró en su ventana de anticipación y la actual está cerrando, avanzar sin demora
+            const nextEntering = nextLine && effectiveTime >= (nextLine.start - LINE_LEAD_SEC) && effectiveTime >= (line.end - 0.18);
+            if (!nextEntering && effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= line.end + 0.12) {
                 activeIdx = line.index;
                 break;
             }
         }
 
-        // Mantener brevemente resaltado entre pausas cortas (<1.8s), sin bloquear el inicio anticipado del verso siguiente
+        // Retención mínima entre versos cercanos (< 1.2s); NO mantener líneas encendidas durante solos o silencios instrumentales
         let upcomingIdx = -1;
         for (let ci = 0; ci < cantables.length; ci++) {
             const line = cantables[ci];
-            if (line.start > effectiveTime && line.start - effectiveTime <= 2.4 && line.index !== activeIdx) {
+            if (line.start > effectiveTime && line.start - effectiveTime <= 1.8 && line.index !== activeIdx) {
                 upcomingIdx = line.index;
                 break;
             }
         }
         if (activeIdx === -1) {
-            for (let i = this.lines.length - 1; i >= 0; i--) {
-                const line = this.lines[i];
-                if (!line.cantable) continue;
-                if (effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= line.end + 1.8) {
+            for (let ci = 0; ci < cantables.length; ci++) {
+                const line = cantables[ci];
+                const nextLine = ci + 1 < cantables.length ? cantables[ci + 1] : null;
+                const gapToNext = nextLine ? (nextLine.start - line.end) : 99;
+                if (gapToNext <= 1.2 && effectiveTime >= line.start - LINE_LEAD_SEC && effectiveTime <= Math.min(nextLine.start - LINE_LEAD_SEC, line.end + 0.6)) {
                     activeIdx = line.index;
                     break;
                 }
-                if (effectiveTime >= line.start) break;
             }
         }
 
@@ -592,7 +598,10 @@ class KaraokeSyncController {
 
             if (line.type === 'LYRIC') {
                 const row = document.createElement('div');
-                row.className = 'karaoke-node karaoke-line-item karaoke-type-lyric';
+                const isScreamLine = line.vocalStyle === 'scream';
+                row.className = 'karaoke-node karaoke-line-item karaoke-type-lyric' +
+                    (isScreamLine ? ' karaoke-style-scream' : '') +
+                    (line.outOfSync ? ' karaoke-out-of-sync' : '');
                 row.dataset.lineIndex = line.index;
 
                 const lyricWrap = document.createElement('div');
@@ -601,10 +610,18 @@ class KaraokeSyncController {
                 const lyricText = document.createElement('div');
                 lyricText.className = 'karaoke-line-lyrics karaoke-lyric-text';
 
+                if (isScreamLine) {
+                    const scBadge = document.createElement('span');
+                    scBadge.className = 'karaoke-scream-badge';
+                    scBadge.textContent = '🔥 SCREAM';
+                    lyricText.appendChild(scBadge);
+                }
+
                 if (Array.isArray(line.words) && line.words.length > 0) {
+                    const scSet = new Set(Array.isArray(line.screamWordIdxs) ? line.screamWordIdxs : []);
                     line.words.forEach((wItem, wIdx) => {
                         const span = document.createElement('span');
-                        span.className = 'karaoke-word';
+                        span.className = 'karaoke-word' + ((isScreamLine || scSet.has(wIdx)) ? ' karaoke-word-scream' : '');
                         span.textContent = wItem.word + (wIdx < line.words.length - 1 ? ' ' : '');
                         lyricText.appendChild(span);
                     });

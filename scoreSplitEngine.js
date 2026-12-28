@@ -273,18 +273,22 @@
     const hasLiveEditorTab = liveTabBars.length > 0;
     const hasRealGp = !!(meta && meta.gpTex);
     const asciiBarsCount = meta && meta.tex ? (meta.tex.match(/\|/g) || []).length : 0;
-    const hasAudioTab = !!(meta && meta.at && Array.isArray(meta.at.u) && Array.isArray(meta.at.seq) && meta.at.seq.length > 0);
+    const hasAtTracksObj = !!(meta && meta.atTracks && typeof meta.atTracks === 'object' && Object.keys(meta.atTracks).some(k => !!meta.atTracks[k]));
+    const hasAudioTab = hasAtTracksObj || !!(meta && meta.at && Array.isArray(meta.at.u) && Array.isArray(meta.at.seq) && meta.at.seq.length > 0);
     const hasAsciiRiff = !!(meta && meta.tex && (!hasAudioTab || asciiBarsCount >= 24));
-    const preferAudioTab = !!(meta && meta.preferAudioTab && hasAudioTab);
+    const atMetaObj = (meta && meta.atMeta && typeof meta.atMeta === 'object') ? meta.atMeta : null;
+    const isDualTabV48 = !!(meta && meta.atModel && String(meta.atModel).includes('v48'));
+    const requiresManualReview = !!(atMetaObj && atMetaObj.requiresManualReview);
+    const preferAudioTab = !!(meta && meta.preferAudioTab && !hasRealGp && hasAudioTab);
     const songsterrId = meta && meta.sid ? meta.sid : null;
     const songsterrUrl = songsterrId ? `https://www.songsterr.com/a/wa/song?id=${songsterrId}` : null;
     const searchPattern = encodeURIComponent(`${song.artist || ''} ${song.title || ''}`.trim());
     const songsterrSearchUrl = `https://www.songsterr.com/?pattern=${searchPattern}`;
 
-    const allowAiDraft = mgr.allowAiDraftForSongId === song.id;
+    const allowAiDraft = mgr.allowAiDraftForSongId === song.id || isDualTabV48;
     const hasStrictRealLocalTab = hasCustom || hasLiveEditorTab || hasRealGp || hasAsciiRiff;
-    const hasLocalRealTab = hasStrictRealLocalTab || (allowAiDraft && hasAudioTab);
-    const hasAnyRealTab = hasStrictRealLocalTab || !!songsterrUrl;
+    const hasLocalRealTab = hasStrictRealLocalTab || ((allowAiDraft || requiresManualReview) && (hasAudioTab || requiresManualReview));
+    const hasAnyRealTab = hasStrictRealLocalTab || hasAudioTab || requiresManualReview || !!songsterrUrl;
 
     const gpOffsetSec = (meta && meta.gpOffsetSec != null)
       ? Number(meta.gpOffsetSec) || 0
@@ -314,7 +318,10 @@
       tabTex: hasAsciiRiff ? meta.tex : null,
       tabStartSec: (meta && Number(meta.tabStartSec)) || gpOffsetSec,
       hasAudioTab,
-      audioTex: hasAudioTab ? expandAudioTabToAlphaTex(meta.at) : null,
+      isDualTabV48,
+      requiresManualReview,
+      atMeta: atMetaObj,
+      audioTex: (meta && meta.at && Array.isArray(meta.at.u) && Array.isArray(meta.at.seq)) ? expandAudioTabToAlphaTex(meta.at) : null,
       atTracks: (meta && meta.atTracks && typeof meta.atTracks === 'object') ? meta.atTracks : null,
       atModel: (meta && meta.atModel) || 'legacy',
       atF1: (meta && meta.atF1 != null) ? Number(meta.atF1) : null,
@@ -906,6 +913,7 @@
   }
 
   function populateTrackDropdown(score, selectedIdx = 0) {
+    if (mgr.currentScoreMode === 'audioTab') return;
     const sel = document.getElementById('score-track-select');
     const btnCycle = document.getElementById('btn-score-track-cycle');
     if (!score || !Array.isArray(score.tracks) || score.tracks.length <= 1 || mgr.currentScoreMode === 'songsterr') {
@@ -1080,30 +1088,93 @@
       return;
     }
 
-    // 5. Borrador IA (SOLO Guitarra — sin bajo ni batería, sin F1 ni C.XX superpuestos)
-    if (info.allowAiDraft && ((info.hasAudioTab && info.audioTex) || (info.atTracks && info.atTracks.guitar))) {
+    // 5. Dual-Stem v4.8 (Notas Base + Punteo separados, con índice de separabilidad y aviso para electro/distorsión extrema)
+    if (info.requiresManualReview && (!info.atTracks || !Object.keys(info.atTracks).length)) {
+      mgr.currentScoreMode = 'empty';
+      if (badge) badge.textContent = '⚠️ Revisión manual';
+      if (banner) {
+        const sepMsg = (info.atMeta && info.atMeta.notice) || 'Distorsión extrema: separabilidad insuficiente (< 0.40). Requiere revisión manual.';
+        banner.innerHTML = `<div class="score-empty-real-card"><div>${sepMsg}</div></div>`;
+        banner.style.display = 'block';
+      }
+      const scroller = document.getElementById('score-scroll-container');
+      if (scroller) scroller.style.display = 'none';
+      const sel = document.getElementById('score-track-select');
+      if (sel) sel.style.display = 'none';
+      updateToggleButtonForSong(song);
+      return;
+    }
+
+    if (info.allowAiDraft && info.hasAudioTab) {
       mgr.currentScoreMode = 'audioTab';
-      mgr.currentBaseOnsetSec = 0;
+      mgr.currentBaseOnsetSec = (info.atMeta && Number(info.atMeta.onsetSec)) || 0;
       mgr.currentTempoScale = 1.0;
       mgr.currentLoopRiff = false;
       mgr.activeTrackIdx = 0;
 
-      const gTrack = (info.atTracks && info.atTracks.guitar) ? info.atTracks.guitar : null;
-      const selectedTex = gTrack
-        ? (typeof gTrack === 'string' ? gTrack : (expandAudioTabToAlphaTex(gTrack) || info.audioTex))
-        : info.audioTex;
+      // Construir lista ordenada de capas reales separadas (NUNCA mezcladas)
+      const trackEntries = [];
+      if (info.atTracks && typeof info.atTracks === 'object') {
+        const labelMap = {
+          punteo: '🎸 Punteo / Guitarra',
+          notas_base: (info.atMeta && info.atMeta.mode === 'base_only_no_guitar') ? '🎵 Notas Base (Sin guitarra)' : '🎵 Notas Base / Rítmica',
+          guitar: '🎸 Guitarra 1',
+          guitar_2: '🎸 Guitarra 2'
+        };
+        for (const key of ['punteo', 'notas_base', 'guitar', 'guitar_2']) {
+          if (info.atTracks[key]) {
+            trackEntries.push({
+              key,
+              label: labelMap[key] || key,
+              tex: typeof info.atTracks[key] === 'string' ? info.atTracks[key] : (expandAudioTabToAlphaTex(info.atTracks[key]) || '')
+            });
+          }
+        }
+      }
+      if (!trackEntries.length && info.audioTex) {
+        trackEntries.push({ key: 'legacy', label: '🎸 Tab IA', tex: info.audioTex });
+      }
+      mgr.dualTrackEntries = trackEntries;
 
-      const loadKey = `audiotab:${song.id}:guitar:${(selectedTex || '').length}`;
-      if (badge) badge.textContent = '🎸 Tab';
+      if (!trackEntries.some(t => t.key === mgr.activeAtInst)) {
+        mgr.activeAtInst = trackEntries[0] ? trackEntries[0].key : 'guitar';
+      }
+      const chosen = trackEntries.find(t => t.key === mgr.activeAtInst) || trackEntries[0];
+      const selectedTex = chosen ? chosen.tex : '';
+
+      // Mostrar selector único unificado para alternar Punteo / Notas Base en vivo
+      const trackSel = document.getElementById('score-track-select');
+      if (trackSel) {
+        if (trackEntries.length >= 1 && (trackEntries.length > 1 || (info.atMeta && info.atMeta.mode === 'base_only_no_guitar'))) {
+          trackSel.style.display = 'inline-block';
+          trackSel.innerHTML = '';
+          trackEntries.forEach((te, idx) => {
+            const opt = document.createElement('option');
+            opt.value = te.key;
+            opt.textContent = `${idx + 1}/${trackEntries.length} · ${te.label}`;
+            trackSel.appendChild(opt);
+          });
+          trackSel.value = chosen.key;
+          trackSel.title = 'Cambiar capa de partitura (Punteo / Notas Base)';
+        } else {
+          trackSel.style.display = 'none';
+        }
+      }
+
+      if (banner && info.atMeta && info.atMeta.notice) {
+        banner.innerHTML = `<div style="padding:3px 8px;font-size:10.5px;color:#fde68a;background:rgba(120,53,15,0.42);border-bottom:1px solid rgba(251,191,36,0.35);">${info.atMeta.notice}</div>`;
+        banner.style.display = 'block';
+      } else if (banner) {
+        banner.style.display = 'none';
+      }
+
+      const loadKey = `audiotab:${song.id}:${chosen.key}:${selectedTex.length}`;
+      if (badge) badge.textContent = chosen.key === 'notas_base' ? '🎵 Base' : '🎸 Tab';
       const expEl = document.getElementById('score-exp-badge');
       if (expEl) expEl.style.display = 'inline-flex';
       if (selectedTex && mgr.lastLoadedKey !== loadKey) {
         mgr.lastLoadedKey = loadKey;
         mgr.renderedTimeline = null;
-        const trackSel = document.getElementById('score-track-select');
-        const btnTrackCycle = document.getElementById('btn-score-track-cycle');
-        if (trackSel) trackSel.style.display = 'none';
-        if (btnTrackCycle) btnTrackCycle.style.display = 'none';
         api.tex(selectedTex, [0]);
         const scroller = document.getElementById('score-scroll-container');
         if (scroller) scroller.scrollLeft = 0;
@@ -1322,8 +1393,17 @@
     const trackSel = document.getElementById('score-track-select');
     if (trackSel) {
       trackSel.addEventListener('change', () => {
+        const val = trackSel.value;
+        // Capas separadas Dual-Stem v4.8 (punteo / notas_base / guitar / guitar_2)
+        if (mgr.currentScoreMode === 'audioTab' && mgr.currentSong) {
+          mgr.activeAtInst = val;
+          mgr.lastLoadedKey = '';
+          const info = getSongScoreInfo(mgr.currentSong);
+          if (info) openRealAlphaTab(mgr.currentSong, info);
+          return;
+        }
         if (!mgr.api || !mgr.api.score) return;
-        const idx = parseInt(trackSel.value, 10);
+        const idx = parseInt(val, 10);
         const tr = mgr.api.score.tracks[idx];
         if (tr) {
           mgr.activeTrackIdx = idx;

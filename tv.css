@@ -2696,3 +2696,26 @@ body.tv-header-hidden .score-panel-toolbar {
   border-color: #38bdf8;
   color: #7dd3fc;
 }
+
+/* Estilos v4.8: Distinción visual clara entre voz SCREAM y voz Normal en Cancionero TV */
+.karaoke-style-scream {
+  border-left: 4px solid #f97316 !important;
+}
+.karaoke-scream-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 8px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.55em;
+  font-weight: 800;
+  background: rgba(220, 38, 38, 0.25);
+  border: 1px solid rgba(251, 146, 60, 0.8);
+  color: #fdba74;
+  vertical-align: middle;
+}
+.karaoke-word-scream.active-word,
+.karaoke-word-scream.karaoke-word-active {
+  background: linear-gradient(135deg, #dc2626 0%, #ea580c 100%) !important;
+  color: #ffffff !important;
+}

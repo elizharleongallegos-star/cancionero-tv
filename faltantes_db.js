@@ -14694,12 +14694,6 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "palm mute.............................",
-          "lineType": "header",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "     E      E  E  E  E  E  E  E",
           "lineType": "chords",
           "red": true,
@@ -14811,12 +14805,6 @@ window.STANDALONE_FALTANTES = [
         }
       ],
       [
-        {
-          "text": "palm mute.......................................",
-          "lineType": "header",
-          "red": false,
-          "bold": false
-        },
         {
           "text": "  E      E  E  E  E  E  E  E",
           "lineType": "chords",
@@ -15020,12 +15008,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "palm mute.......................................",
-          "lineType": "header",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "  E      E  E  E  E  E  E  E",
           "lineType": "chords",
           "red": true,
@@ -15058,12 +15040,6 @@ window.STANDALONE_FALTANTES = [
       ],
       [
         {
-          "text": "palm mute.......................................",
-          "lineType": "header",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "  E      E  E  E  E  E  E  E",
           "lineType": "chords",
           "red": true,
@@ -15096,12 +15072,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "palm mute.......................................",
-          "lineType": "header",
           "red": false,
           "bold": false
         },
@@ -15138,12 +15108,6 @@ window.STANDALONE_FALTANTES = [
           "bold": false
         },
         {
-          "text": "palm mute.......................................",
-          "lineType": "header",
-          "red": false,
-          "bold": false
-        },
-        {
           "text": "  E      E  E  E  E  E  E  E",
           "lineType": "chords",
           "red": true,
@@ -15176,12 +15140,6 @@ window.STANDALONE_FALTANTES = [
         {
           "text": "",
           "lineType": "empty",
-          "red": false,
-          "bold": false
-        },
-        {
-          "text": "palm mute.......................................",
-          "lineType": "header",
           "red": false,
           "bold": false
         }
@@ -19818,28 +19776,10 @@ window.STANDALONE_FALTANTES = [
     "pages": [
       [
         {
-          "text": "INTRO (00:00)",
-          "lineType": "header",
-          "red": false,
-          "bold": true
-        },
-        {
-          "text": "1era parte                    x1 2da parte                    x3",
-          "lineType": "header",
-          "bold": true,
-          "red": false
-        },
-        {
           "text": "",
           "lineType": "empty",
           "red": false,
           "bold": false
-        },
-        {
-          "text": "GUITARRA (00:18)",
-          "lineType": "header",
-          "bold": true,
-          "red": false
         },
         {
           "text": "",
