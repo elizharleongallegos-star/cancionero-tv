@@ -921,19 +921,17 @@
         const st = tr.staves && tr.staves[0];
         const nStr = (st && st.stringTuning && st.stringTuning.tunings && st.stringTuning.tunings.length) || 0;
         const strSuffix = nStr > 0 ? ` (${nStr}C)` : '';
+        const tName = (tr.name ? tr.name.trim() : `Inst ${idx + 1}`).slice(0, 16);
         const opt = document.createElement('option');
         opt.value = String(idx);
-        opt.textContent = (tr.name ? tr.name.trim() : `Inst ${idx + 1}`) + strSuffix;
+        opt.textContent = `🎸 ${idx + 1}/${score.tracks.length} · ${tName}${strSuffix}`;
         sel.appendChild(opt);
       });
       sel.value = String(clamped);
+      sel.title = `Cambiar instrumento (${clamped + 1}/${score.tracks.length})`;
     }
     if (btnCycle) {
-      const curTr = score.tracks[clamped];
-      const curName = (curTr && curTr.name ? curTr.name.trim() : `Inst ${clamped + 1}`).slice(0, 14);
-      btnCycle.style.display = 'inline-flex';
-      btnCycle.textContent = `🎸 ${clamped + 1}/${score.tracks.length} · ${curName}`;
-      btnCycle.title = `Cambiar instrumento (${clamped + 1}/${score.tracks.length})`;
+      btnCycle.style.display = 'none';
     }
   }
 

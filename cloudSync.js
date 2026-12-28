@@ -179,15 +179,21 @@
     const next = { ...localM };
     for (const [songId, rm] of Object.entries(remoteMarks)) {
       if (!rm || typeof rm !== 'object') continue;
-      const lm = next[songId] || {};
+      const lm = next[songId] || null;
+      const remoteTs = Number(rm.updatedAt) || 0;
+      const localTs = lm ? (Number(lm.updatedAt) || 0) : -1;
+      // Si el cambio local (ej. quitar marca o editar comentario) es más reciente, NO sobrescribirlo con datos antiguos de la nube
+      if (lm && localTs > remoteTs) continue;
       const merged = {
-        fav: Boolean(rm.fav !== undefined ? rm.fav : lm.fav),
-        badChord: Boolean(rm.badChord !== undefined ? rm.badChord : lm.badChord),
-        badLyric: Boolean(rm.badLyric !== undefined ? rm.badLyric : lm.badLyric),
-        badSync: Boolean(rm.badSync !== undefined ? rm.badSync : lm.badSync),
-        badTab: Boolean(rm.badTab !== undefined ? rm.badTab : lm.badTab)
+        fav: Boolean(rm.fav),
+        badChord: Boolean(rm.badChord),
+        badLyric: Boolean(rm.badLyric),
+        badSync: Boolean(rm.badSync),
+        badTab: Boolean(rm.badTab),
+        note: typeof rm.note === 'string' ? rm.note : (lm && typeof lm.note === 'string' ? lm.note : ''),
+        updatedAt: Math.max(remoteTs, localTs > 0 ? localTs : 0)
       };
-      if (JSON.stringify(lm) !== JSON.stringify(merged)) {
+      if (!lm || JSON.stringify(lm) !== JSON.stringify(merged)) {
         next[songId] = merged;
         changed = true;
       }
